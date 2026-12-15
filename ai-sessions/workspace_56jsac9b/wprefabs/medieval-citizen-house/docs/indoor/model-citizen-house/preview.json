@@ -1,0 +1,55 @@
+{
+  "views_checked": [
+    {
+      "name": "exterior_front_side",
+      "file": ".animation-inspections/check-gLFyMg/0-mesh.png",
+      "checks": "front facade with cream stone, royal blue gable roof, balcony, chimney, entrance steps; arched windows with flower boxes, wisteria and warm lanterns; gable round window is a plain warm light without cross or radial rose pattern; side wall has stair windows and climbing vines"
+    },
+    {
+      "name": "living_and_dining",
+      "file": ".animation-inspections/check-gR5mSD/0-mesh.png",
+      "checks": "sofa, blue rug, coffee table and books; open doorway to dining with table, six chairs and chandelier; two-vertical mullion window pattern without central cross; real door opening and clear floor route"
+    },
+    {
+      "name": "living_fireplace",
+      "file": ".animation-inspections/check-U6r2hn/0-mesh.png",
+      "checks": "stone fireplace with mantel, candles, vase, logs, embers and fire; sofa and armchairs face the fireplace with coffee table between; west window and ceiling beams"
+    },
+    {
+      "name": "kitchen_general",
+      "file": ".animation-inspections/check-RstcVI/0-mesh.png",
+      "checks": "rear counter with sink area, cabinets and window; prep table with bowl, vegetables, bottle and knife; pantry cupboard, open shelves, herb pots and hanging pot rack; tiled floor and clear work band"
+    },
+    {
+      "name": "kitchen_stove_storage",
+      "file": ".animation-inspections/check-JCrVRD/0-mesh.png",
+      "checks": "black stove with pot, oven door and stone hood with wood trim; open storage door under the stair with crates and barrel; stair-wall shelves and copper pot; storage route not blocked"
+    },
+    {
+      "name": "master_bedroom",
+      "file": ".animation-inspections/check-r6EQUb/0-mesh.png",
+      "checks": "double bed with blue duvet, pillows, wood posts and gold finials; two-door wardrobe with panels, handles and crown; window with blue curtains, desk and chair; bedroom door open to hall"
+    },
+    {
+      "name": "master_bed_balcony",
+      "file": ".animation-inspections/check-u5lpdH/0-mesh.png",
+      "checks": "headboard, pillows and landscape painting above the bed; bedside table and warm lamp; open balcony door with balcony flower boxes visible; no cross or religious motif"
+    },
+    {
+      "name": "second_bedroom",
+      "file": ".animation-inspections/check-BJfeDr/0-mesh.png",
+      "checks": "single bed with blue bedding and post finials; desk and chair under the rear window; blue curtains and two-vertical window grid; clear floor beside the bed"
+    },
+    {
+      "name": "upper_landing_rail",
+      "file": ".animation-inspections/check-Z9jHzw/0-mesh.png",
+      "checks": "upper stair opening guarded by stone balusters and a wood handrail; gold newel cap; wood plank floor and hall window; rail does not intrude into the stair landing"
+    },
+    {
+      "name": "stair_flight",
+      "file": ".animation-inspections/check-0LIKkI/0-mesh.png",
+      "checks": "eighteen risers with continuous treads from ground to upper floor; wood wall handrail and iron brackets; full stair width clear of furniture; upper floor opening visible at the top"
+    }
+  ],
+  "notes": "Images are renders of the current package and its derived inspection copies. Final model retains the complete roof, walls and balcony."
+}

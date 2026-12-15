@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "prefabId": "medieval-citizen-house",
+  "resourceId": "model-citizen-house",
+  "request": "两层可进入中世纪奇幻民居：奶油白石墙、深宝蓝瓦顶、木构、拱窗、阳台、烟囱、花箱、紫蓝花与藤蔓、暖光灯笼；一层客厅壁炉、厨房、餐厅、储物，二层两间卧室，室内楼梯连通，大门与所有房门真实洞口可通行，家具独立成型；无十字架或宗教符号",
+  "budgetSeconds": 5400,
+  "startedAt": 1795755738253,
+  "stageStartedAt": 1795763803079,
+  "completed": [
+    {
+      "stage": "style",
+      "finishedAt": 1795755852108,
+      "elapsedSeconds": 113.855,
+      "note": "设计与坐标/平面/材料计划已保存"
+    },
+    {
+      "stage": "architecture",
+      "finishedAt": 1795756959742,
+      "elapsedSeconds": 1107.634,
+      "note": "墙体真实洞口、楼板开洞、18级楼梯、双坡蓝瓦屋面、山墙、阳台、烟囱、门廊与门窗木作已完成"
+    },
+    {
+      "stage": "regions",
+      "finishedAt": 1795757005399,
+      "elapsedSeconds": 45.657,
+      "note": "一层客厅/餐厅/厨房/储藏、二层主卧/次卧/过厅/衣柜、室外附属的家具组合、朝向、操作面与通行净宽已保存"
+    },
+    {
+      "stage": "furnish",
+      "finishedAt": 1795763742266,
+      "elapsedSeconds": 6736.867,
+      "note": "全部家具与陈设已并入源码，preview.json 记录 10 个实际渲染视角：外观、客厅/餐厅、壁炉、厨房与储藏、主卧、次卧、二层护栏、楼梯"
+    },
+    {
+      "stage": "critic",
+      "finishedAt": 1795763803079,
+      "elapsedSeconds": 60.813,
+      "note": "已按当前采集复核外观、一层客厅/餐厅/厨房/储藏、二层主卧/次卧/过厅/衣柜、楼梯与护栏；外观 ready，运行时碰撞与寻路列入 limitations"
+    }
+  ],
+  "revisions": [],
+  "capture": {
+    "sourceFingerprint": "b5e2e5076334e2cc6b2815a84acaeba4e821db127f4134909613271426582aea",
+    "modelFingerprint": "4ce94d71788676fce12235d935f91788eec7ea28d14ec7c6d2f6d6c4290f7ee6",
+    "images": [
+      {
+        "file": ".animation-inspections/check-gLFyMg/0-mesh.png",
+        "fingerprint": "2dda3e2f7f979b6a0fa2928f88d04fe9d389f68a024b522431a3a2f9fa9caa74"
+      },
+      {
+        "file": ".animation-inspections/check-gR5mSD/0-mesh.png",
+        "fingerprint": "e20f1e7f3abf9545444ee6edd1888eb17ec12479ad821b3f91c82f3beef99173"
+      },
+      {
+        "file": ".animation-inspections/check-U6r2hn/0-mesh.png",
+        "fingerprint": "9eb0d58593b5ebe097c59cb818acecf0dc73199fad550c1eca6ba7ccdf132862"
+      },
+      {
+        "file": ".animation-inspections/check-RstcVI/0-mesh.png",
+        "fingerprint": "17d3c9654069e02af5e69fcbab49768565109602bcb45a9b72db9a5f77515d22"
+      },
+      {
+        "file": ".animation-inspections/check-JCrVRD/0-mesh.png",
+        "fingerprint": "4ea93f2d238e93289618324d6d8d1648853653307b9bd13bcdf2f277aba1f37f"
+      },
+      {
+        "file": ".animation-inspections/check-r6EQUb/0-mesh.png",
+        "fingerprint": "c12b33eb99be7df4305b08116414285aabe5e8d4b8e3cb2715f5b76598e06410"
+      },
+      {
+        "file": ".animation-inspections/check-u5lpdH/0-mesh.png",
+        "fingerprint": "44cb30a496f11d2cd65a0407908311f7dcfb2742781ae6808d24f0e1478f7fe5"
+      },
+      {
+        "file": ".animation-inspections/check-BJfeDr/0-mesh.png",
+        "fingerprint": "0bc0bb5267a0b6136dd5e502672968e2d5c71c5ce24421f7a8ac980894f14468"
+      },
+      {
+        "file": ".animation-inspections/check-Z9jHzw/0-mesh.png",
+        "fingerprint": "623c07e01da366bf6c676c3e735617dec8a503abbf1413bd075fc5a9b607ee0a"
+      },
+      {
+        "file": ".animation-inspections/check-0LIKkI/0-mesh.png",
+        "fingerprint": "9771769a002e21af29b7fccc9860bc75dc1c71e18d1b13684158d2e881d7bc88"
+      }
+    ]
+  },
+  "reviewStatus": "ready",
+  "reviewedCaptureFingerprint": "c678270792f7022b8f58a91496df32b2ddf2f534cbe4e5928554582fc6085cfa"
+}

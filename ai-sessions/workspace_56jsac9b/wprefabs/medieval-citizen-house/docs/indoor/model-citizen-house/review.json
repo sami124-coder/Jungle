@@ -1,0 +1,69 @@
+{
+  "captureFingerprint": "c678270792f7022b8f58a91496df32b2ddf2f534cbe4e5928554582fc6085cfa",
+  "status": "ready",
+  "summary": "外观保留奶油白石墙、深宝蓝双坡瓦顶、山墙木构、拱窗、石阳台、烟囱、花箱、紫藤与暖光灯笼；一层客厅带真实壁炉与沙发组合，餐厅六椅长桌，厨房 L 形操作台与吊锅，楼梯下储藏；二层两间卧室、步入式衣柜与带护栏的楼梯洞口。所有门为真实洞口，门扇保持开启；18 级楼梯、完整楼板与家具均在同一坐标中成立。窗棂改为双竖棂，山墙圆窗改为纯暖光圆窗，无十字或宗教符号。",
+  "issues": [
+    "外观为程序化几何风格，石墙没有做逐块浮雕或贴图纹理，细部层次比参考图略简洁。",
+    "床品与部分软包为盒状几何加折叠毯表现，近景仍偏硬朗，但不影响用途、朝向或通行。",
+    "储藏间与衣柜内部没有额外点光，当前渲染中门内偏暗；游戏环境光下可见内部搁板与箱桶。",
+    "厨房烟罩为浅石色块，靠深木下沿与暖光条区分，与参考的独立石砌烟罩仍有风格化差异。"
+  ],
+  "views_checked": [
+    {
+      "name": "exterior_front_side",
+      "file": ".animation-inspections/check-gLFyMg/0-mesh.png",
+      "checks": "体量、蓝瓦双坡屋顶、山墙木构、阳台、烟囱、入口石阶；拱窗与花箱、紫藤、灯笼；无十字或玫瑰窗放射条"
+    },
+    {
+      "name": "living_and_dining",
+      "file": ".animation-inspections/check-gR5mSD/0-mesh.png",
+      "checks": "客厅沙发、地毯、茶几与书架；门洞通向餐厅，六椅长桌与吊灯；窗棂为双竖棂无中心十字"
+    },
+    {
+      "name": "living_fireplace",
+      "file": ".animation-inspections/check-U6r2hn/0-mesh.png",
+      "checks": "石壁炉、炉台、烛台、花瓶、木柴、余烬与火焰；沙发与扶手椅朝向壁炉；木梁天花"
+    },
+    {
+      "name": "kitchen_general",
+      "file": ".animation-inspections/check-RstcVI/0-mesh.png",
+      "checks": "后墙操作台、橱柜、水槽区与窗；备餐桌、蔬菜盆、瓶与刀；高柜、搁架、香草盆、吊锅架"
+    },
+    {
+      "name": "kitchen_stove_storage",
+      "file": ".animation-inspections/check-JCrVRD/0-mesh.png",
+      "checks": "黑色灶台、锅、烤箱门、石烟罩与木下沿；楼梯下储藏门、木箱、木桶；入口前不堵塞"
+    },
+    {
+      "name": "master_bedroom",
+      "file": ".animation-inspections/check-r6EQUb/0-mesh.png",
+      "checks": "双人床、蓝被、枕头、床柱金饰；双门衣柜；蓝色窗帘、书桌与椅；卧室门开启"
+    },
+    {
+      "name": "master_bed_balcony",
+      "file": ".animation-inspections/check-u5lpdH/0-mesh.png",
+      "checks": "床头板、枕头、床头上方风景画；床头柜台灯；阳台门与阳台花箱；无宗教符号"
+    },
+    {
+      "name": "second_bedroom",
+      "file": ".animation-inspections/check-BJfeDr/0-mesh.png",
+      "checks": "单人床、蓝白床品、床柱；窗下书桌与椅；蓝色窗帘；床边通行空间"
+    },
+    {
+      "name": "upper_landing_rail",
+      "file": ".animation-inspections/check-Z9jHzw/0-mesh.png",
+      "checks": "楼梯洞口石柱护栏与木扶手、金色柱头；木地板与过厅窗；护栏不侵入梯口"
+    },
+    {
+      "name": "stair_flight",
+      "file": ".animation-inspections/check-0LIKkI/0-mesh.png",
+      "checks": "18 级连续踏步、木扶手与铁支架；梯宽完整；上端楼板洞口可见"
+    }
+  ],
+  "limitations": [
+    "角色碰撞、0.18m 级高步进、NPC 寻路和门洞实际通过性尚未在运行时验证；本次仅完成几何、门洞、楼板开洞和楼梯净宽的建模检查。",
+    "预览图为黑色背景的 GLB 渲染，室内观感受环境光影响；模型本身不含运行时点光，灯笼与炉火使用自发光材质。",
+    "当前 GLB 约 31.4MB，包含约 1100 个保留节点；适合作为单栋英雄建筑，若用于移动端大量复制需要进一步减面或做 LOD。",
+    "衣柜与储藏间内部在无环境光时偏暗，已放壁烛但未配置运行时灯光系统。"
+  ]
+}

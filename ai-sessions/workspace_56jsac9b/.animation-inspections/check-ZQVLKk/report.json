@@ -1,0 +1,1057 @@
+{
+  "schemaVersion": 3,
+  "mode": "nodes",
+  "status": "completed",
+  "createdAt": "2026-11-27T05:17:25.138Z",
+  "source": {
+    "modelPath": "wprefabs/medieval-citizen-house/assets/models/model-citizen-house/package/model.glb",
+    "sha256": "2fea6f3a16874a8a4d36c3c77f714dc01bd6a6b35e7f14996b8b81fff2cadb55",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": null
+  },
+  "request": {
+    "modelPath": "wprefabs/medieval-citizen-house/assets/models/model-citizen-house/package/model.glb",
+    "nodes": true,
+    "view": "tree",
+    "maxDepth": 3
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "not_run"
+    },
+    "warnings": [],
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts.",
+    "tree": {
+      "childCount": 1,
+      "name": "CitizenHouse",
+      "path": "",
+      "children": [
+        {
+          "childCount": 22,
+          "name": "CitizenHouse",
+          "path": "CitizenHouse",
+          "children": [
+            {
+              "childCount": 10,
+              "name": "Architecture",
+              "path": "CitizenHouse/Architecture",
+              "children": [
+                {
+                  "childCount": 4,
+                  "name": "ExteriorWalls",
+                  "path": "CitizenHouse/Architecture/ExteriorWalls"
+                },
+                {
+                  "childCount": 7,
+                  "name": "InteriorWalls",
+                  "path": "CitizenHouse/Architecture/InteriorWalls"
+                },
+                {
+                  "childCount": 0,
+                  "name": "Floors",
+                  "path": "CitizenHouse/Architecture/Floors"
+                },
+                {
+                  "childCount": 2,
+                  "name": "Staircase",
+                  "path": "CitizenHouse/Architecture/Staircase"
+                },
+                {
+                  "childCount": 2,
+                  "name": "Roof",
+                  "path": "CitizenHouse/Architecture/Roof"
+                },
+                {
+                  "childCount": 2,
+                  "name": "Gables",
+                  "path": "CitizenHouse/Architecture/Gables"
+                },
+                {
+                  "childCount": 3,
+                  "name": "Balcony",
+                  "path": "CitizenHouse/Architecture/Balcony"
+                },
+                {
+                  "childCount": 0,
+                  "name": "Entrance",
+                  "path": "CitizenHouse/Architecture/Entrance"
+                },
+                {
+                  "childCount": 0,
+                  "name": "Chimney",
+                  "path": "CitizenHouse/Architecture/Chimney"
+                },
+                {
+                  "childCount": 4,
+                  "name": "FacadeDetails",
+                  "path": "CitizenHouse/Architecture/FacadeDetails"
+                }
+              ]
+            },
+            {
+              "childCount": 9,
+              "name": "Interior",
+              "path": "CitizenHouse/Interior",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "LivingRoom",
+                  "path": "CitizenHouse/Interior/LivingRoom"
+                },
+                {
+                  "childCount": 0,
+                  "name": "DiningRoom",
+                  "path": "CitizenHouse/Interior/DiningRoom"
+                },
+                {
+                  "childCount": 0,
+                  "name": "Kitchen",
+                  "path": "CitizenHouse/Interior/Kitchen"
+                },
+                {
+                  "childCount": 0,
+                  "name": "Storage",
+                  "path": "CitizenHouse/Interior/Storage"
+                },
+                {
+                  "childCount": 0,
+                  "name": "EntryHall",
+                  "path": "CitizenHouse/Interior/EntryHall"
+                },
+                {
+                  "childCount": 0,
+                  "name": "MasterBedroom",
+                  "path": "CitizenHouse/Interior/MasterBedroom"
+                },
+                {
+                  "childCount": 0,
+                  "name": "SecondBedroom",
+                  "path": "CitizenHouse/Interior/SecondBedroom"
+                },
+                {
+                  "childCount": 0,
+                  "name": "UpperLanding",
+                  "path": "CitizenHouse/Interior/UpperLanding"
+                },
+                {
+                  "childCount": 0,
+                  "name": "Closet",
+                  "path": "CitizenHouse/Interior/Closet"
+                }
+              ]
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_0",
+              "path": "CitizenHouse/__optimized_merged_material_0"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_1",
+              "path": "CitizenHouse/__optimized_merged_material_1"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_2",
+              "path": "CitizenHouse/__optimized_merged_material_2"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_3",
+              "path": "CitizenHouse/__optimized_merged_material_3"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_4",
+              "path": "CitizenHouse/__optimized_merged_material_4"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_7",
+              "path": "CitizenHouse/__optimized_merged_material_7"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_8",
+              "path": "CitizenHouse/__optimized_merged_material_8"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_9",
+              "path": "CitizenHouse/__optimized_merged_material_9"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_10",
+              "path": "CitizenHouse/__optimized_merged_material_10"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_11",
+              "path": "CitizenHouse/__optimized_merged_material_11"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_12",
+              "path": "CitizenHouse/__optimized_merged_material_12"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_13",
+              "path": "CitizenHouse/__optimized_merged_material_13"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_6",
+              "path": "CitizenHouse/__optimized_merged_material_6"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_14",
+              "path": "CitizenHouse/__optimized_merged_material_14"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_15",
+              "path": "CitizenHouse/__optimized_merged_material_15"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_16",
+              "path": "CitizenHouse/__optimized_merged_material_16"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_17",
+              "path": "CitizenHouse/__optimized_merged_material_17"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_5",
+              "path": "CitizenHouse/__optimized_merged_material_5"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_18",
+              "path": "CitizenHouse/__optimized_merged_material_18"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_19",
+              "path": "CitizenHouse/__optimized_merged_material_19"
+            }
+          ]
+        }
+      ]
+    },
+    "treeTruncated": false,
+    "nodeNameDiagnostics": null
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-ZQVLKk/report.json",
+    "frames": []
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "request": {
+      "nodePath": "",
+      "view": "tree",
+      "maxDepth": 3
+    },
+    "schemaVersion": 2,
+    "source": {
+      "coordinateSpace": "world",
+      "kind": "model-glb",
+      "filePath": "wprefabs/medieval-citizen-house/assets/models/model-citizen-house/package/model.glb"
+    },
+    "tree": {
+      "childCount": 1,
+      "name": "CitizenHouse",
+      "path": "",
+      "children": [
+        {
+          "childCount": 22,
+          "name": "CitizenHouse",
+          "path": "CitizenHouse",
+          "children": [
+            {
+              "childCount": 10,
+              "name": "Architecture",
+              "path": "CitizenHouse/Architecture",
+              "children": [
+                {
+                  "childCount": 4,
+                  "name": "ExteriorWalls",
+                  "path": "CitizenHouse/Architecture/ExteriorWalls"
+                },
+                {
+                  "childCount": 7,
+                  "name": "InteriorWalls",
+                  "path": "CitizenHouse/Architecture/InteriorWalls"
+                },
+                {
+                  "childCount": 0,
+                  "name": "Floors",
+                  "path": "CitizenHouse/Architecture/Floors"
+                },
+                {
+                  "childCount": 2,
+                  "name": "Staircase",
+                  "path": "CitizenHouse/Architecture/Staircase"
+                },
+                {
+                  "childCount": 2,
+                  "name": "Roof",
+                  "path": "CitizenHouse/Architecture/Roof"
+                },
+                {
+                  "childCount": 2,
+                  "name": "Gables",
+                  "path": "CitizenHouse/Architecture/Gables"
+                },
+                {
+                  "childCount": 3,
+                  "name": "Balcony",
+                  "path": "CitizenHouse/Architecture/Balcony"
+                },
+                {
+                  "childCount": 0,
+                  "name": "Entrance",
+                  "path": "CitizenHouse/Architecture/Entrance"
+                },
+                {
+                  "childCount": 0,
+                  "name": "Chimney",
+                  "path": "CitizenHouse/Architecture/Chimney"
+                },
+                {
+                  "childCount": 4,
+                  "name": "FacadeDetails",
+                  "path": "CitizenHouse/Architecture/FacadeDetails"
+                }
+              ]
+            },
+            {
+              "childCount": 9,
+              "name": "Interior",
+              "path": "CitizenHouse/Interior",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "LivingRoom",
+                  "path": "CitizenHouse/Interior/LivingRoom"
+                },
+                {
+                  "childCount": 0,
+                  "name": "DiningRoom",
+                  "path": "CitizenHouse/Interior/DiningRoom"
+                },
+                {
+                  "childCount": 0,
+                  "name": "Kitchen",
+                  "path": "CitizenHouse/Interior/Kitchen"
+                },
+                {
+                  "childCount": 0,
+                  "name": "Storage",
+                  "path": "CitizenHouse/Interior/Storage"
+                },
+                {
+                  "childCount": 0,
+                  "name": "EntryHall",
+                  "path": "CitizenHouse/Interior/EntryHall"
+                },
+                {
+                  "childCount": 0,
+                  "name": "MasterBedroom",
+                  "path": "CitizenHouse/Interior/MasterBedroom"
+                },
+                {
+                  "childCount": 0,
+                  "name": "SecondBedroom",
+                  "path": "CitizenHouse/Interior/SecondBedroom"
+                },
+                {
+                  "childCount": 0,
+                  "name": "UpperLanding",
+                  "path": "CitizenHouse/Interior/UpperLanding"
+                },
+                {
+                  "childCount": 0,
+                  "name": "Closet",
+                  "path": "CitizenHouse/Interior/Closet"
+                }
+              ]
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_0",
+              "path": "CitizenHouse/__optimized_merged_material_0"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_1",
+              "path": "CitizenHouse/__optimized_merged_material_1"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_2",
+              "path": "CitizenHouse/__optimized_merged_material_2"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_3",
+              "path": "CitizenHouse/__optimized_merged_material_3"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_4",
+              "path": "CitizenHouse/__optimized_merged_material_4"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_7",
+              "path": "CitizenHouse/__optimized_merged_material_7"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_8",
+              "path": "CitizenHouse/__optimized_merged_material_8"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_9",
+              "path": "CitizenHouse/__optimized_merged_material_9"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_10",
+              "path": "CitizenHouse/__optimized_merged_material_10"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_11",
+              "path": "CitizenHouse/__optimized_merged_material_11"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_12",
+              "path": "CitizenHouse/__optimized_merged_material_12"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_13",
+              "path": "CitizenHouse/__optimized_merged_material_13"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_6",
+              "path": "CitizenHouse/__optimized_merged_material_6"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_14",
+              "path": "CitizenHouse/__optimized_merged_material_14"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_15",
+              "path": "CitizenHouse/__optimized_merged_material_15"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_16",
+              "path": "CitizenHouse/__optimized_merged_material_16"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_17",
+              "path": "CitizenHouse/__optimized_merged_material_17"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_5",
+              "path": "CitizenHouse/__optimized_merged_material_5"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_18",
+              "path": "CitizenHouse/__optimized_merged_material_18"
+            },
+            {
+              "childCount": 0,
+              "name": "__optimized_merged_material_19",
+              "path": "CitizenHouse/__optimized_merged_material_19"
+            }
+          ]
+        }
+      ]
+    },
+    "modelPath": "wprefabs/medieval-citizen-house/assets/models/model-citizen-house/package/model.glb",
+    "sourceSha256": "2fea6f3a16874a8a4d36c3c77f714dc01bd6a6b35e7f14996b8b81fff2cadb55",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "CitizenHouse"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "Architecture"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "ExteriorWalls"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "FrontWall"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "FrontDoorOpening"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "FrontLivingWindow"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "FrontKitchenWindow"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "FrontUpperWindow"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "BalconyDoorOpening"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "MainDoorLeft_Pivot"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "MainDoorLeft_Leaf"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "MainDoorRight_Pivot"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "MainDoorRight_Leaf"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "BalconyDoor_Pivot"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "BalconyDoor_Leaf"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "BackWall"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "BackDiningWindow"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "BackKitchenWindow"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "BackBedroomWindow"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "BackHallWindow"
+      },
+      {
+        "nodeIndex": 20,
+        "name": "WestWall"
+      },
+      {
+        "nodeIndex": 21,
+        "name": "WestLivingWindow"
+      },
+      {
+        "nodeIndex": 22,
+        "name": "WestDiningWindow"
+      },
+      {
+        "nodeIndex": 23,
+        "name": "WestMasterWindow"
+      },
+      {
+        "nodeIndex": 24,
+        "name": "EastWall"
+      },
+      {
+        "nodeIndex": 25,
+        "name": "EastStairWindowGround"
+      },
+      {
+        "nodeIndex": 26,
+        "name": "EastStairWindowUpper"
+      },
+      {
+        "nodeIndex": 27,
+        "name": "InteriorWalls"
+      },
+      {
+        "nodeIndex": 28,
+        "name": "GroundCrossWall"
+      },
+      {
+        "nodeIndex": 29,
+        "name": "DiningDoorway"
+      },
+      {
+        "nodeIndex": 30,
+        "name": "DiningDoorway_Door_Pivot"
+      },
+      {
+        "nodeIndex": 31,
+        "name": "DiningDoorway_Door_Leaf"
+      },
+      {
+        "nodeIndex": 32,
+        "name": "KitchenDoorway"
+      },
+      {
+        "nodeIndex": 33,
+        "name": "KitchenDoorway_Door_Pivot"
+      },
+      {
+        "nodeIndex": 34,
+        "name": "KitchenDoorway_Door_Leaf"
+      },
+      {
+        "nodeIndex": 35,
+        "name": "KitchenDiningWall"
+      },
+      {
+        "nodeIndex": 36,
+        "name": "KitchenDiningDoorway"
+      },
+      {
+        "nodeIndex": 37,
+        "name": "KitchenDiningDoorway_Door_Pivot"
+      },
+      {
+        "nodeIndex": 38,
+        "name": "KitchenDiningDoorway_Door_Leaf"
+      },
+      {
+        "nodeIndex": 39,
+        "name": "StairWallGround"
+      },
+      {
+        "nodeIndex": 40,
+        "name": "StorageDoorway"
+      },
+      {
+        "nodeIndex": 41,
+        "name": "StorageDoorway_Door_Pivot"
+      },
+      {
+        "nodeIndex": 42,
+        "name": "StorageDoorway_Door_Leaf"
+      },
+      {
+        "nodeIndex": 43,
+        "name": "UpperCrossWall"
+      },
+      {
+        "nodeIndex": 44,
+        "name": "MasterDoorway"
+      },
+      {
+        "nodeIndex": 45,
+        "name": "MasterDoorway_Door_Pivot"
+      },
+      {
+        "nodeIndex": 46,
+        "name": "MasterDoorway_Door_Leaf"
+      },
+      {
+        "nodeIndex": 47,
+        "name": "SecondBedroomWall"
+      },
+      {
+        "nodeIndex": 48,
+        "name": "SecondBedroomDoorway"
+      },
+      {
+        "nodeIndex": 49,
+        "name": "SecondBedroomDoorway_Door_Pivot"
+      },
+      {
+        "nodeIndex": 50,
+        "name": "SecondBedroomDoorway_Door_Leaf"
+      },
+      {
+        "nodeIndex": 51,
+        "name": "MasterEastWall"
+      },
+      {
+        "nodeIndex": 52,
+        "name": "ClosetDoorway"
+      },
+      {
+        "nodeIndex": 53,
+        "name": "ClosetDoorway_Door_Pivot"
+      },
+      {
+        "nodeIndex": 54,
+        "name": "ClosetDoorway_Door_Leaf"
+      },
+      {
+        "nodeIndex": 55,
+        "name": "ClosetSouthWall"
+      },
+      {
+        "nodeIndex": 56,
+        "name": "Floors"
+      },
+      {
+        "nodeIndex": 57,
+        "name": "Staircase"
+      },
+      {
+        "nodeIndex": 58,
+        "name": "StairFlight"
+      },
+      {
+        "nodeIndex": 59,
+        "name": "UpperStairRail"
+      },
+      {
+        "nodeIndex": 60,
+        "name": "Roof"
+      },
+      {
+        "nodeIndex": 61,
+        "name": "RoofSlopeWest"
+      },
+      {
+        "nodeIndex": 62,
+        "name": "RoofSlopeEast"
+      },
+      {
+        "nodeIndex": 63,
+        "name": "Gables"
+      },
+      {
+        "nodeIndex": 64,
+        "name": "FrontGable_Truss"
+      },
+      {
+        "nodeIndex": 65,
+        "name": "BackGable_Truss"
+      },
+      {
+        "nodeIndex": 66,
+        "name": "Balcony"
+      },
+      {
+        "nodeIndex": 67,
+        "name": "BalconyFrontRail"
+      },
+      {
+        "nodeIndex": 68,
+        "name": "BalconyWestRail"
+      },
+      {
+        "nodeIndex": 69,
+        "name": "BalconyEastRail"
+      },
+      {
+        "nodeIndex": 70,
+        "name": "Entrance"
+      },
+      {
+        "nodeIndex": 71,
+        "name": "Chimney"
+      },
+      {
+        "nodeIndex": 72,
+        "name": "FacadeDetails"
+      },
+      {
+        "nodeIndex": 73,
+        "name": "LanternFrontWest"
+      },
+      {
+        "nodeIndex": 74,
+        "name": "LanternFrontEast"
+      },
+      {
+        "nodeIndex": 75,
+        "name": "LanternBalcony"
+      },
+      {
+        "nodeIndex": 76,
+        "name": "LanternRear"
+      },
+      {
+        "nodeIndex": 77,
+        "name": "Interior"
+      },
+      {
+        "nodeIndex": 78,
+        "name": "LivingRoom"
+      },
+      {
+        "nodeIndex": 79,
+        "name": "DiningRoom"
+      },
+      {
+        "nodeIndex": 80,
+        "name": "Kitchen"
+      },
+      {
+        "nodeIndex": 81,
+        "name": "Storage"
+      },
+      {
+        "nodeIndex": 82,
+        "name": "EntryHall"
+      },
+      {
+        "nodeIndex": 83,
+        "name": "MasterBedroom"
+      },
+      {
+        "nodeIndex": 84,
+        "name": "SecondBedroom"
+      },
+      {
+        "nodeIndex": 85,
+        "name": "UpperLanding"
+      },
+      {
+        "nodeIndex": 86,
+        "name": "Closet"
+      },
+      {
+        "nodeIndex": 87,
+        "name": "__optimized_merged_material_0"
+      },
+      {
+        "nodeIndex": 88,
+        "name": "__optimized_merged_material_1"
+      },
+      {
+        "nodeIndex": 89,
+        "name": "__optimized_merged_material_2"
+      },
+      {
+        "nodeIndex": 90,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 91,
+        "name": "__optimized_merged_material_4"
+      },
+      {
+        "nodeIndex": 92,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 93,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 94,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 95,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 96,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 97,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 98,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 99,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 100,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 101,
+        "name": "__optimized_merged_material_7"
+      },
+      {
+        "nodeIndex": 102,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 103,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 104,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 105,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 106,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 107,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 108,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 109,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 110,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 111,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 112,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 113,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 114,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 115,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 116,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 117,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 118,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 119,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 120,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 121,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 122,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 123,
+        "name": "__optimized_merged_material_8"
+      },
+      {
+        "nodeIndex": 124,
+        "name": "__optimized_merged_material_9"
+      },
+      {
+        "nodeIndex": 125,
+        "name": "__optimized_merged_material_10"
+      },
+      {
+        "nodeIndex": 126,
+        "name": "__optimized_merged_material_11"
+      },
+      {
+        "nodeIndex": 127,
+        "name": "__optimized_merged_material_12"
+      },
+      {
+        "nodeIndex": 128,
+        "name": "__optimized_merged_material_13"
+      },
+      {
+        "nodeIndex": 129,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 130,
+        "name": "__optimized_merged_material_14"
+      },
+      {
+        "nodeIndex": 131,
+        "name": "__optimized_merged_material_15"
+      },
+      {
+        "nodeIndex": 132,
+        "name": "__optimized_merged_material_16"
+      },
+      {
+        "nodeIndex": 133,
+        "name": "__optimized_merged_material_17"
+      },
+      {
+        "nodeIndex": 134,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 135,
+        "name": "__optimized_merged_material_18"
+      },
+      {
+        "nodeIndex": 136,
+        "name": "__optimized_merged_material_19"
+      }
+    ]
+  }
+}

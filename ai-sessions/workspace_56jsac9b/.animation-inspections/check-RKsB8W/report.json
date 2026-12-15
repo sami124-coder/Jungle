@@ -1,0 +1,2871 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-11-27T06:26:50.858Z",
+  "source": {
+    "modelPath": "wprefabs/medieval-citizen-house/assets/models/model-citizen-house/package/model.glb",
+    "sha256": "238d12b9441b6759e09a27850f293a85eff000f551a41a73ad9ea102df45064a",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "238d12b9441b6759e09a27850f293a85eff000f551a41a73ad9ea102df45064a"
+  },
+  "request": {
+    "modelPath": "wprefabs/medieval-citizen-house/assets/models/model-citizen-house/package/model.glb",
+    "render": true,
+    "renderOptions": "{\"views\":[\"+X\"],\"focus\":{\"center\":[1.2,4.35,2.2],\"radius\":0.7}}"
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "images_ready"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "animationCount": 0,
+    "animations": [],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-RKsB8W/report.json",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-RKsB8W/0-mesh.png"
+      }
+    ]
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/medieval-citizen-house/assets/models/model-citizen-house/package/model.glb",
+    "sourceSha256": "238d12b9441b6759e09a27850f293a85eff000f551a41a73ad9ea102df45064a",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "CitizenHouse"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "Architecture"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "ExteriorWalls"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "FrontWall"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "FrontDoorOpening"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "FrontLivingWindow"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "FrontKitchenWindow"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "FrontUpperWindow"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "BalconyDoorOpening"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "MainDoorLeft_Pivot"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "MainDoorLeft_Pivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "MainDoorLeft_Pivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "MainDoorLeft_Pivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "MainDoorRight_Pivot"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "MainDoorRight_Pivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "MainDoorRight_Pivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "MainDoorRight_Pivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "BalconyDoor_Pivot"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "BalconyDoor_Pivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "BalconyDoor_Pivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 20,
+        "name": "BalconyDoor_Pivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 21,
+        "name": "BackWall"
+      },
+      {
+        "nodeIndex": 22,
+        "name": "BackDiningWindow"
+      },
+      {
+        "nodeIndex": 23,
+        "name": "BackKitchenWindow"
+      },
+      {
+        "nodeIndex": 24,
+        "name": "BackBedroomWindow"
+      },
+      {
+        "nodeIndex": 25,
+        "name": "BackHallWindow"
+      },
+      {
+        "nodeIndex": 26,
+        "name": "WestWall"
+      },
+      {
+        "nodeIndex": 27,
+        "name": "WestLivingWindow"
+      },
+      {
+        "nodeIndex": 28,
+        "name": "WestDiningWindow"
+      },
+      {
+        "nodeIndex": 29,
+        "name": "WestMasterWindow"
+      },
+      {
+        "nodeIndex": 30,
+        "name": "EastWall"
+      },
+      {
+        "nodeIndex": 31,
+        "name": "EastStairWindowGround"
+      },
+      {
+        "nodeIndex": 32,
+        "name": "EastStairWindowUpper"
+      },
+      {
+        "nodeIndex": 33,
+        "name": "InteriorWalls"
+      },
+      {
+        "nodeIndex": 34,
+        "name": "GroundCrossWall"
+      },
+      {
+        "nodeIndex": 35,
+        "name": "DiningDoorway"
+      },
+      {
+        "nodeIndex": 36,
+        "name": "DiningDoorway_Door_Pivot"
+      },
+      {
+        "nodeIndex": 37,
+        "name": "DiningDoorway_Door_Pivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 38,
+        "name": "DiningDoorway_Door_Pivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 39,
+        "name": "DiningDoorway_Door_Pivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 40,
+        "name": "KitchenDoorway"
+      },
+      {
+        "nodeIndex": 41,
+        "name": "KitchenDoorway_Door_Pivot"
+      },
+      {
+        "nodeIndex": 42,
+        "name": "KitchenDoorway_Door_Pivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 43,
+        "name": "KitchenDoorway_Door_Pivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 44,
+        "name": "KitchenDoorway_Door_Pivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 45,
+        "name": "KitchenDiningWall"
+      },
+      {
+        "nodeIndex": 46,
+        "name": "KitchenDiningDoorway"
+      },
+      {
+        "nodeIndex": 47,
+        "name": "KitchenDiningDoorway_Door_Pivot"
+      },
+      {
+        "nodeIndex": 48,
+        "name": "KitchenDiningDoorway_Door_Pivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 49,
+        "name": "KitchenDiningDoorway_Door_Pivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 50,
+        "name": "KitchenDiningDoorway_Door_Pivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 51,
+        "name": "StairWallGround"
+      },
+      {
+        "nodeIndex": 52,
+        "name": "StorageDoorway"
+      },
+      {
+        "nodeIndex": 53,
+        "name": "StorageDoorway_Door_Pivot"
+      },
+      {
+        "nodeIndex": 54,
+        "name": "StorageDoorway_Door_Pivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 55,
+        "name": "StorageDoorway_Door_Pivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 56,
+        "name": "StorageDoorway_Door_Pivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 57,
+        "name": "UpperCrossWallPivot"
+      },
+      {
+        "nodeIndex": 58,
+        "name": "MasterDoorway"
+      },
+      {
+        "nodeIndex": 59,
+        "name": "MasterDoorway_Door_Pivot"
+      },
+      {
+        "nodeIndex": 60,
+        "name": "MasterDoorway_Door_Pivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 61,
+        "name": "MasterDoorway_Door_Pivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 62,
+        "name": "MasterDoorway_Door_Pivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 63,
+        "name": "UpperCrossWallPivot_Merged_plaster"
+      },
+      {
+        "nodeIndex": 64,
+        "name": "UpperCrossWallPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 65,
+        "name": "UpperCrossWallPivot_Merged_stoneMid"
+      },
+      {
+        "nodeIndex": 66,
+        "name": "SecondBedroomWallPivot"
+      },
+      {
+        "nodeIndex": 67,
+        "name": "SecondBedroomDoorway"
+      },
+      {
+        "nodeIndex": 68,
+        "name": "SecondBedroomDoorway_Door_Pivot"
+      },
+      {
+        "nodeIndex": 69,
+        "name": "SecondBedroomDoorway_Door_Pivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 70,
+        "name": "SecondBedroomDoorway_Door_Pivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 71,
+        "name": "SecondBedroomDoorway_Door_Pivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 72,
+        "name": "SecondBedroomWallPivot_Merged_plaster"
+      },
+      {
+        "nodeIndex": 73,
+        "name": "SecondBedroomWallPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 74,
+        "name": "SecondBedroomWallPivot_Merged_stoneMid"
+      },
+      {
+        "nodeIndex": 75,
+        "name": "MasterEastWallPivot"
+      },
+      {
+        "nodeIndex": 76,
+        "name": "ClosetDoorway"
+      },
+      {
+        "nodeIndex": 77,
+        "name": "ClosetDoorway_Door_Pivot"
+      },
+      {
+        "nodeIndex": 78,
+        "name": "ClosetDoorway_Door_Pivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 79,
+        "name": "ClosetDoorway_Door_Pivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 80,
+        "name": "ClosetDoorway_Door_Pivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 81,
+        "name": "MasterEastWallPivot_Merged_plaster"
+      },
+      {
+        "nodeIndex": 82,
+        "name": "MasterEastWallPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 83,
+        "name": "MasterEastWallPivot_Merged_stoneMid"
+      },
+      {
+        "nodeIndex": 84,
+        "name": "ClosetSouthWallPivot"
+      },
+      {
+        "nodeIndex": 85,
+        "name": "ClosetSouthWallPivot_Panel"
+      },
+      {
+        "nodeIndex": 86,
+        "name": "Floors"
+      },
+      {
+        "nodeIndex": 87,
+        "name": "UpperFloorPivot"
+      },
+      {
+        "nodeIndex": 88,
+        "name": "UpperFloorPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 89,
+        "name": "UpperFloorPivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 90,
+        "name": "UpperFloorPivot_Merged_woodLight"
+      },
+      {
+        "nodeIndex": 91,
+        "name": "UpperCeilingPivot"
+      },
+      {
+        "nodeIndex": 92,
+        "name": "UpperCeilingPivot_Merged_plasterWarm"
+      },
+      {
+        "nodeIndex": 93,
+        "name": "UpperCeilingPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 94,
+        "name": "StaircasePivot"
+      },
+      {
+        "nodeIndex": 95,
+        "name": "StaircasePivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 96,
+        "name": "StaircasePivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 97,
+        "name": "StaircasePivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 98,
+        "name": "StaircasePivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 99,
+        "name": "StaircasePivot_Merged_stoneLight"
+      },
+      {
+        "nodeIndex": 100,
+        "name": "StaircasePivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 101,
+        "name": "RoofPivot"
+      },
+      {
+        "nodeIndex": 102,
+        "name": "RoofPivot_Merged_roofBlueDark"
+      },
+      {
+        "nodeIndex": 103,
+        "name": "RoofPivot_Merged_roofBlue"
+      },
+      {
+        "nodeIndex": 104,
+        "name": "RoofPivot_Merged_roofBlueLight"
+      },
+      {
+        "nodeIndex": 105,
+        "name": "RoofPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 106,
+        "name": "RoofPivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 107,
+        "name": "RoofPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 108,
+        "name": "GablesPivot"
+      },
+      {
+        "nodeIndex": 109,
+        "name": "GablesPivot_Merged_stoneLight"
+      },
+      {
+        "nodeIndex": 110,
+        "name": "GablesPivot_Merged_glassWarm"
+      },
+      {
+        "nodeIndex": 111,
+        "name": "GablesPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 112,
+        "name": "GablesPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 113,
+        "name": "GablesPivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 114,
+        "name": "GablesPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 115,
+        "name": "BalconyPivot"
+      },
+      {
+        "nodeIndex": 116,
+        "name": "BalconyPivot_Merged_stoneLight"
+      },
+      {
+        "nodeIndex": 117,
+        "name": "BalconyPivot_Merged_stoneMid"
+      },
+      {
+        "nodeIndex": 118,
+        "name": "BalconyPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 119,
+        "name": "BalconyPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 120,
+        "name": "Entrance"
+      },
+      {
+        "nodeIndex": 121,
+        "name": "Chimney"
+      },
+      {
+        "nodeIndex": 122,
+        "name": "FacadeDetails"
+      },
+      {
+        "nodeIndex": 123,
+        "name": "LanternFrontWest"
+      },
+      {
+        "nodeIndex": 124,
+        "name": "LanternFrontEast"
+      },
+      {
+        "nodeIndex": 125,
+        "name": "LanternBalcony"
+      },
+      {
+        "nodeIndex": 126,
+        "name": "LanternRear"
+      },
+      {
+        "nodeIndex": 127,
+        "name": "Interior"
+      },
+      {
+        "nodeIndex": 128,
+        "name": "LivingRoomPivot"
+      },
+      {
+        "nodeIndex": 129,
+        "name": "FireplacePivot"
+      },
+      {
+        "nodeIndex": 130,
+        "name": "FireplacePivot_Merged_stone"
+      },
+      {
+        "nodeIndex": 131,
+        "name": "FireplacePivot_Merged_stoneLight"
+      },
+      {
+        "nodeIndex": 132,
+        "name": "FireplacePivot_Merged_stoneMid"
+      },
+      {
+        "nodeIndex": 133,
+        "name": "FireplacePivot_Merged_stoneDark"
+      },
+      {
+        "nodeIndex": 134,
+        "name": "FireplacePivot_Merged_black"
+      },
+      {
+        "nodeIndex": 135,
+        "name": "FireplacePivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 136,
+        "name": "FireplacePivot_Merged_ember"
+      },
+      {
+        "nodeIndex": 137,
+        "name": "FireplacePivot_Merged_fire"
+      },
+      {
+        "nodeIndex": 138,
+        "name": "FireplacePivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 139,
+        "name": "FireplacePivot_Merged_wax"
+      },
+      {
+        "nodeIndex": 140,
+        "name": "FireplacePivot_Merged_ceramic"
+      },
+      {
+        "nodeIndex": 141,
+        "name": "FireplacePivot_Merged_flowerPurple"
+      },
+      {
+        "nodeIndex": 142,
+        "name": "SofaPivot"
+      },
+      {
+        "nodeIndex": 143,
+        "name": "SofaPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 144,
+        "name": "SofaPivot_Merged_fabricBlue"
+      },
+      {
+        "nodeIndex": 145,
+        "name": "SofaPivot_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 146,
+        "name": "SofaPivot_Merged_fabricNavy"
+      },
+      {
+        "nodeIndex": 147,
+        "name": "ArmchairNorthPivot"
+      },
+      {
+        "nodeIndex": 148,
+        "name": "ArmchairNorthPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 149,
+        "name": "ArmchairNorthPivot_Merged_fabricNavy"
+      },
+      {
+        "nodeIndex": 150,
+        "name": "ArmchairNorthPivot_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 151,
+        "name": "ArmchairSouthPivot"
+      },
+      {
+        "nodeIndex": 152,
+        "name": "ArmchairSouthPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 153,
+        "name": "ArmchairSouthPivot_Merged_fabricBlue"
+      },
+      {
+        "nodeIndex": 154,
+        "name": "ArmchairSouthPivot_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 155,
+        "name": "CoffeeTablePivot"
+      },
+      {
+        "nodeIndex": 156,
+        "name": "CoffeeTablePivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 157,
+        "name": "CoffeeTablePivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 158,
+        "name": "LivingRugPivot"
+      },
+      {
+        "nodeIndex": 159,
+        "name": "LivingRugPivot_Merged_rugBlue"
+      },
+      {
+        "nodeIndex": 160,
+        "name": "LivingRugPivot_Merged_rugCream"
+      },
+      {
+        "nodeIndex": 161,
+        "name": "BookshelfPivot"
+      },
+      {
+        "nodeIndex": 162,
+        "name": "BookshelfPivot_ShelfBooks0"
+      },
+      {
+        "nodeIndex": 163,
+        "name": "BookshelfPivot_ShelfBooks0_Merged_fabricNavy"
+      },
+      {
+        "nodeIndex": 164,
+        "name": "BookshelfPivot_ShelfBooks0_Merged_copper"
+      },
+      {
+        "nodeIndex": 165,
+        "name": "BookshelfPivot_ShelfBooks0_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 166,
+        "name": "BookshelfPivot_ShelfBooks0_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 167,
+        "name": "BookshelfPivot_ShelfBooks0_Merged_rugBlue"
+      },
+      {
+        "nodeIndex": 168,
+        "name": "BookshelfPivot_ShelfBooks0_Merged_paper"
+      },
+      {
+        "nodeIndex": 169,
+        "name": "BookshelfPivot_ShelfBooks1"
+      },
+      {
+        "nodeIndex": 170,
+        "name": "BookshelfPivot_ShelfBooks1_Merged_fabricNavy"
+      },
+      {
+        "nodeIndex": 171,
+        "name": "BookshelfPivot_ShelfBooks1_Merged_copper"
+      },
+      {
+        "nodeIndex": 172,
+        "name": "BookshelfPivot_ShelfBooks1_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 173,
+        "name": "BookshelfPivot_ShelfBooks1_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 174,
+        "name": "BookshelfPivot_ShelfBooks1_Merged_rugBlue"
+      },
+      {
+        "nodeIndex": 175,
+        "name": "BookshelfPivot_ShelfBooks1_Merged_paper"
+      },
+      {
+        "nodeIndex": 176,
+        "name": "BookshelfPivot_ShelfBooks2"
+      },
+      {
+        "nodeIndex": 177,
+        "name": "BookshelfPivot_ShelfBooks2_Merged_fabricNavy"
+      },
+      {
+        "nodeIndex": 178,
+        "name": "BookshelfPivot_ShelfBooks2_Merged_copper"
+      },
+      {
+        "nodeIndex": 179,
+        "name": "BookshelfPivot_ShelfBooks2_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 180,
+        "name": "BookshelfPivot_ShelfBooks2_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 181,
+        "name": "BookshelfPivot_ShelfBooks2_Merged_rugBlue"
+      },
+      {
+        "nodeIndex": 182,
+        "name": "BookshelfPivot_ShelfBooks2_Merged_paper"
+      },
+      {
+        "nodeIndex": 183,
+        "name": "BookshelfPivot_ShelfBooks3"
+      },
+      {
+        "nodeIndex": 184,
+        "name": "BookshelfPivot_ShelfBooks3_Merged_fabricNavy"
+      },
+      {
+        "nodeIndex": 185,
+        "name": "BookshelfPivot_ShelfBooks3_Merged_copper"
+      },
+      {
+        "nodeIndex": 186,
+        "name": "BookshelfPivot_ShelfBooks3_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 187,
+        "name": "BookshelfPivot_ShelfBooks3_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 188,
+        "name": "BookshelfPivot_ShelfBooks3_Merged_rugBlue"
+      },
+      {
+        "nodeIndex": 189,
+        "name": "BookshelfPivot_ShelfBooks3_Merged_paper"
+      },
+      {
+        "nodeIndex": 190,
+        "name": "BookshelfPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 191,
+        "name": "BookshelfPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 192,
+        "name": "LivingPlantPivot"
+      },
+      {
+        "nodeIndex": 193,
+        "name": "LivingPlantPivot_Merged_ceramic"
+      },
+      {
+        "nodeIndex": 194,
+        "name": "LivingPlantPivot_Merged_stoneMid"
+      },
+      {
+        "nodeIndex": 195,
+        "name": "LivingPlantPivot_Merged_soil"
+      },
+      {
+        "nodeIndex": 196,
+        "name": "LivingPlantPivot_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 197,
+        "name": "LivingPlantPivot_Merged_leaf"
+      },
+      {
+        "nodeIndex": 198,
+        "name": "LivingPlantPivot_Merged_flowerPurple"
+      },
+      {
+        "nodeIndex": 199,
+        "name": "SideTablePivot"
+      },
+      {
+        "nodeIndex": 200,
+        "name": "SideTablePivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 201,
+        "name": "SideTablePivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 202,
+        "name": "SideTableLampPivot"
+      },
+      {
+        "nodeIndex": 203,
+        "name": "SideTableLampPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 204,
+        "name": "SideTableLampPivot_Merged_lampShade"
+      },
+      {
+        "nodeIndex": 205,
+        "name": "SideTableLampPivot_Merged_lanternGlow"
+      },
+      {
+        "nodeIndex": 206,
+        "name": "LivingChandelierPivot"
+      },
+      {
+        "nodeIndex": 207,
+        "name": "LivingChandelierPivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 208,
+        "name": "LivingChandelierPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 209,
+        "name": "LivingChandelierPivot_Merged_wax"
+      },
+      {
+        "nodeIndex": 210,
+        "name": "LivingChandelierPivot_Merged_fire"
+      },
+      {
+        "nodeIndex": 211,
+        "name": "EntryConsolePivot"
+      },
+      {
+        "nodeIndex": 212,
+        "name": "EntryConsolePivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 213,
+        "name": "EntryConsolePivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 214,
+        "name": "EntryConsolePivot_Merged_ceramic"
+      },
+      {
+        "nodeIndex": 215,
+        "name": "EntryConsolePivot_Merged_wax"
+      },
+      {
+        "nodeIndex": 216,
+        "name": "EntryConsolePivot_Merged_fire"
+      },
+      {
+        "nodeIndex": 217,
+        "name": "EntryMirrorPivot"
+      },
+      {
+        "nodeIndex": 218,
+        "name": "EntryMirrorPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 219,
+        "name": "EntryMirrorPivot_Merged_paper"
+      },
+      {
+        "nodeIndex": 220,
+        "name": "EntryMirrorPivot_Merged_water"
+      },
+      {
+        "nodeIndex": 221,
+        "name": "EntryMirrorPivot_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 222,
+        "name": "LivingFrontCurtain"
+      },
+      {
+        "nodeIndex": 223,
+        "name": "KitchenFrontCurtain"
+      },
+      {
+        "nodeIndex": 224,
+        "name": "LivingWestCurtain"
+      },
+      {
+        "nodeIndex": 225,
+        "name": "CoffeeBooksPivot"
+      },
+      {
+        "nodeIndex": 226,
+        "name": "CoffeeBooksPivot_Merged_fabricNavy"
+      },
+      {
+        "nodeIndex": 227,
+        "name": "CoffeeBooksPivot_Merged_copper"
+      },
+      {
+        "nodeIndex": 228,
+        "name": "CoffeeBooksPivot_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 229,
+        "name": "CoffeeBooksPivot_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 230,
+        "name": "CoffeeBooksPivot_Merged_rugBlue"
+      },
+      {
+        "nodeIndex": 231,
+        "name": "CoffeeBooksPivot_Merged_paper"
+      },
+      {
+        "nodeIndex": 232,
+        "name": "DiningRoomPivot"
+      },
+      {
+        "nodeIndex": 233,
+        "name": "DiningRugPivot"
+      },
+      {
+        "nodeIndex": 234,
+        "name": "DiningRugPivot_Merged_rugBlue"
+      },
+      {
+        "nodeIndex": 235,
+        "name": "DiningRugPivot_Merged_rugCream"
+      },
+      {
+        "nodeIndex": 236,
+        "name": "DiningTablePivot"
+      },
+      {
+        "nodeIndex": 237,
+        "name": "DiningTablePivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 238,
+        "name": "DiningTablePivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 239,
+        "name": "DiningTablePivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 240,
+        "name": "DiningChairN1Pivot"
+      },
+      {
+        "nodeIndex": 241,
+        "name": "DiningChairN1Pivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 242,
+        "name": "DiningChairN1Pivot_Merged_fabricBlue"
+      },
+      {
+        "nodeIndex": 243,
+        "name": "DiningChairN1Pivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 244,
+        "name": "DiningChairN2Pivot"
+      },
+      {
+        "nodeIndex": 245,
+        "name": "DiningChairN2Pivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 246,
+        "name": "DiningChairN2Pivot_Merged_fabricBlue"
+      },
+      {
+        "nodeIndex": 247,
+        "name": "DiningChairN2Pivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 248,
+        "name": "DiningChairS1Pivot"
+      },
+      {
+        "nodeIndex": 249,
+        "name": "DiningChairS1Pivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 250,
+        "name": "DiningChairS1Pivot_Merged_fabricBlue"
+      },
+      {
+        "nodeIndex": 251,
+        "name": "DiningChairS1Pivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 252,
+        "name": "DiningChairS2Pivot"
+      },
+      {
+        "nodeIndex": 253,
+        "name": "DiningChairS2Pivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 254,
+        "name": "DiningChairS2Pivot_Merged_fabricBlue"
+      },
+      {
+        "nodeIndex": 255,
+        "name": "DiningChairS2Pivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 256,
+        "name": "DiningChairW1Pivot"
+      },
+      {
+        "nodeIndex": 257,
+        "name": "DiningChairW1Pivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 258,
+        "name": "DiningChairW1Pivot_Merged_fabricNavy"
+      },
+      {
+        "nodeIndex": 259,
+        "name": "DiningChairW1Pivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 260,
+        "name": "DiningChairE1Pivot"
+      },
+      {
+        "nodeIndex": 261,
+        "name": "DiningChairE1Pivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 262,
+        "name": "DiningChairE1Pivot_Merged_fabricNavy"
+      },
+      {
+        "nodeIndex": 263,
+        "name": "DiningChairE1Pivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 264,
+        "name": "DiningCandleW"
+      },
+      {
+        "nodeIndex": 265,
+        "name": "DiningCandleE"
+      },
+      {
+        "nodeIndex": 266,
+        "name": "DiningPlate0"
+      },
+      {
+        "nodeIndex": 267,
+        "name": "DiningPlate1"
+      },
+      {
+        "nodeIndex": 268,
+        "name": "DiningPlate2"
+      },
+      {
+        "nodeIndex": 269,
+        "name": "DiningPlate3"
+      },
+      {
+        "nodeIndex": 270,
+        "name": "DiningPlate4"
+      },
+      {
+        "nodeIndex": 271,
+        "name": "DiningPlate5"
+      },
+      {
+        "nodeIndex": 272,
+        "name": "SideboardPivot"
+      },
+      {
+        "nodeIndex": 273,
+        "name": "SideboardPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 274,
+        "name": "SideboardPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 275,
+        "name": "SideboardPivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 276,
+        "name": "SideboardPivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 277,
+        "name": "SideboardPivot_Merged_ceramic"
+      },
+      {
+        "nodeIndex": 278,
+        "name": "SideboardPivot_Merged_paper"
+      },
+      {
+        "nodeIndex": 279,
+        "name": "SideboardPivot_Merged_wax"
+      },
+      {
+        "nodeIndex": 280,
+        "name": "SideboardPivot_Merged_fire"
+      },
+      {
+        "nodeIndex": 281,
+        "name": "DiningPaintingPivot"
+      },
+      {
+        "nodeIndex": 282,
+        "name": "DiningPaintingPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 283,
+        "name": "DiningPaintingPivot_Merged_paper"
+      },
+      {
+        "nodeIndex": 284,
+        "name": "DiningPaintingPivot_Merged_fabricBlue"
+      },
+      {
+        "nodeIndex": 285,
+        "name": "DiningPaintingPivot_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 286,
+        "name": "DiningPaintingPivot_Merged_leaf"
+      },
+      {
+        "nodeIndex": 287,
+        "name": "DiningPaintingPivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 288,
+        "name": "DiningChandelierPivot"
+      },
+      {
+        "nodeIndex": 289,
+        "name": "DiningChandelierPivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 290,
+        "name": "DiningChandelierPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 291,
+        "name": "DiningChandelierPivot_Merged_wax"
+      },
+      {
+        "nodeIndex": 292,
+        "name": "DiningChandelierPivot_Merged_fire"
+      },
+      {
+        "nodeIndex": 293,
+        "name": "DiningBackCurtain"
+      },
+      {
+        "nodeIndex": 294,
+        "name": "DiningWestCurtain"
+      },
+      {
+        "nodeIndex": 295,
+        "name": "KitchenPivot"
+      },
+      {
+        "nodeIndex": 296,
+        "name": "KitchenCounterPivot"
+      },
+      {
+        "nodeIndex": 297,
+        "name": "KitchenCounterPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 298,
+        "name": "KitchenCounterPivot_Merged_stoneLight"
+      },
+      {
+        "nodeIndex": 299,
+        "name": "KitchenCounterPivot_Merged_stone"
+      },
+      {
+        "nodeIndex": 300,
+        "name": "KitchenCounterPivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 301,
+        "name": "KitchenCounterPivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 302,
+        "name": "KitchenCounterPivot_Merged_stoneDark"
+      },
+      {
+        "nodeIndex": 303,
+        "name": "KitchenCounterPivot_Merged_black"
+      },
+      {
+        "nodeIndex": 304,
+        "name": "KitchenCounterPivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 305,
+        "name": "KitchenStovePivot"
+      },
+      {
+        "nodeIndex": 306,
+        "name": "KitchenStovePivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 307,
+        "name": "KitchenStovePivot_Merged_black"
+      },
+      {
+        "nodeIndex": 308,
+        "name": "KitchenStovePivot_Merged_glassWarm"
+      },
+      {
+        "nodeIndex": 309,
+        "name": "KitchenStovePivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 310,
+        "name": "KitchenHoodPivot"
+      },
+      {
+        "nodeIndex": 311,
+        "name": "KitchenHoodPivot_Merged_stoneLight"
+      },
+      {
+        "nodeIndex": 312,
+        "name": "KitchenHoodPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 313,
+        "name": "KitchenHoodPivot_Merged_stoneMid"
+      },
+      {
+        "nodeIndex": 314,
+        "name": "KitchenShelfLeftPivot"
+      },
+      {
+        "nodeIndex": 315,
+        "name": "KitchenShelfLeftPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 316,
+        "name": "KitchenShelfLeftPivot_Merged_ceramic"
+      },
+      {
+        "nodeIndex": 317,
+        "name": "KitchenShelfLeftPivot_Merged_paper"
+      },
+      {
+        "nodeIndex": 318,
+        "name": "KitchenShelfLeftPivot_Merged_copper"
+      },
+      {
+        "nodeIndex": 319,
+        "name": "KitchenShelfRightPivot"
+      },
+      {
+        "nodeIndex": 320,
+        "name": "KitchenShelfRightPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 321,
+        "name": "KitchenShelfRightPivot_Merged_copper"
+      },
+      {
+        "nodeIndex": 322,
+        "name": "KitchenPantryPivot"
+      },
+      {
+        "nodeIndex": 323,
+        "name": "KitchenPantryPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 324,
+        "name": "KitchenPantryPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 325,
+        "name": "KitchenPantryPivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 326,
+        "name": "KitchenPantryPivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 327,
+        "name": "KitchenPantryPivot_Merged_ceramic"
+      },
+      {
+        "nodeIndex": 328,
+        "name": "KitchenPrepTablePivot"
+      },
+      {
+        "nodeIndex": 329,
+        "name": "KitchenPrepTablePivot_Merged_woodLight"
+      },
+      {
+        "nodeIndex": 330,
+        "name": "KitchenPrepTablePivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 331,
+        "name": "KitchenPrepTablePivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 332,
+        "name": "KitchenPrepProps"
+      },
+      {
+        "nodeIndex": 333,
+        "name": "PrepCandle"
+      },
+      {
+        "nodeIndex": 334,
+        "name": "KitchenPotRackPivot"
+      },
+      {
+        "nodeIndex": 335,
+        "name": "KitchenPotRackPivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 336,
+        "name": "KitchenPotRackPivot_Merged_copper"
+      },
+      {
+        "nodeIndex": 337,
+        "name": "KitchenHerb1Pivot"
+      },
+      {
+        "nodeIndex": 338,
+        "name": "KitchenHerb1Pivot_Merged_ceramic"
+      },
+      {
+        "nodeIndex": 339,
+        "name": "KitchenHerb1Pivot_Merged_stoneMid"
+      },
+      {
+        "nodeIndex": 340,
+        "name": "KitchenHerb1Pivot_Merged_soil"
+      },
+      {
+        "nodeIndex": 341,
+        "name": "KitchenHerb1Pivot_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 342,
+        "name": "KitchenHerb1Pivot_Merged_leaf"
+      },
+      {
+        "nodeIndex": 343,
+        "name": "KitchenHerb1Pivot_Merged_flowerWhite"
+      },
+      {
+        "nodeIndex": 344,
+        "name": "KitchenHerb2Pivot"
+      },
+      {
+        "nodeIndex": 345,
+        "name": "KitchenHerb2Pivot_Merged_ceramic"
+      },
+      {
+        "nodeIndex": 346,
+        "name": "KitchenHerb2Pivot_Merged_stoneMid"
+      },
+      {
+        "nodeIndex": 347,
+        "name": "KitchenHerb2Pivot_Merged_soil"
+      },
+      {
+        "nodeIndex": 348,
+        "name": "KitchenHerb2Pivot_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 349,
+        "name": "KitchenHerb2Pivot_Merged_leaf"
+      },
+      {
+        "nodeIndex": 350,
+        "name": "KitchenHerb2Pivot_Merged_flowerPurple"
+      },
+      {
+        "nodeIndex": 351,
+        "name": "KitchenHerb3Pivot"
+      },
+      {
+        "nodeIndex": 352,
+        "name": "KitchenHerb3Pivot_Merged_ceramic"
+      },
+      {
+        "nodeIndex": 353,
+        "name": "KitchenHerb3Pivot_Merged_stoneMid"
+      },
+      {
+        "nodeIndex": 354,
+        "name": "KitchenHerb3Pivot_Merged_soil"
+      },
+      {
+        "nodeIndex": 355,
+        "name": "KitchenHerb3Pivot_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 356,
+        "name": "KitchenHerb3Pivot_Merged_leaf"
+      },
+      {
+        "nodeIndex": 357,
+        "name": "KitchenHerb3Pivot_Merged_flowerBlue"
+      },
+      {
+        "nodeIndex": 358,
+        "name": "KitchenBarrelPivot"
+      },
+      {
+        "nodeIndex": 359,
+        "name": "KitchenBarrelPivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 360,
+        "name": "KitchenBarrelPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 361,
+        "name": "KitchenBarrelPivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 362,
+        "name": "KitchenBarrelPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 363,
+        "name": "KitchenCratePivot"
+      },
+      {
+        "nodeIndex": 364,
+        "name": "KitchenCratePivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 365,
+        "name": "KitchenCratePivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 366,
+        "name": "KitchenCrate2Pivot"
+      },
+      {
+        "nodeIndex": 367,
+        "name": "KitchenCrate2Pivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 368,
+        "name": "KitchenCrate2Pivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 369,
+        "name": "KitchenBackCurtain"
+      },
+      {
+        "nodeIndex": 370,
+        "name": "StoragePivot"
+      },
+      {
+        "nodeIndex": 371,
+        "name": "StorageShelfPivot"
+      },
+      {
+        "nodeIndex": 372,
+        "name": "StorageShelfPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 373,
+        "name": "StorageShelfPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 374,
+        "name": "StorageShelfPivot_Merged_ceramic"
+      },
+      {
+        "nodeIndex": 375,
+        "name": "StorageShelfPivot_Merged_copper"
+      },
+      {
+        "nodeIndex": 376,
+        "name": "StorageShelfPivot_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 377,
+        "name": "StorageShelfPivot_Merged_fabricGrey"
+      },
+      {
+        "nodeIndex": 378,
+        "name": "StorageShelfPivot_Merged_paper"
+      },
+      {
+        "nodeIndex": 379,
+        "name": "StorageCratePivot"
+      },
+      {
+        "nodeIndex": 380,
+        "name": "StorageCratePivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 381,
+        "name": "StorageCratePivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 382,
+        "name": "StorageCrate2Pivot"
+      },
+      {
+        "nodeIndex": 383,
+        "name": "StorageCrate2Pivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 384,
+        "name": "StorageCrate2Pivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 385,
+        "name": "StorageSackPivot"
+      },
+      {
+        "nodeIndex": 386,
+        "name": "StorageSackPivot_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 387,
+        "name": "StorageSackPivot_Merged_fabricGrey"
+      },
+      {
+        "nodeIndex": 388,
+        "name": "StorageSackPivot_Merged_paper"
+      },
+      {
+        "nodeIndex": 389,
+        "name": "StorageBarrelPivot"
+      },
+      {
+        "nodeIndex": 390,
+        "name": "StorageBarrelPivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 391,
+        "name": "StorageBarrelPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 392,
+        "name": "StorageBarrelPivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 393,
+        "name": "StorageBarrelPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 394,
+        "name": "StorageBroomPivot"
+      },
+      {
+        "nodeIndex": 395,
+        "name": "StorageBroomPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 396,
+        "name": "StorageBroomPivot_Merged_wax"
+      },
+      {
+        "nodeIndex": 397,
+        "name": "EntryHallPivot"
+      },
+      {
+        "nodeIndex": 398,
+        "name": "MasterBedroomPivot"
+      },
+      {
+        "nodeIndex": 399,
+        "name": "MasterRugPivot"
+      },
+      {
+        "nodeIndex": 400,
+        "name": "MasterRugPivot_Merged_rugBlue"
+      },
+      {
+        "nodeIndex": 401,
+        "name": "MasterRugPivot_Merged_rugCream"
+      },
+      {
+        "nodeIndex": 402,
+        "name": "MasterBedPivot"
+      },
+      {
+        "nodeIndex": 403,
+        "name": "MasterBedPivot_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 404,
+        "name": "MasterBedPivot_Merged_fabricBlue"
+      },
+      {
+        "nodeIndex": 405,
+        "name": "MasterBedPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 406,
+        "name": "MasterBedPivot_Merged_fabricNavy"
+      },
+      {
+        "nodeIndex": 407,
+        "name": "MasterBedPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 408,
+        "name": "MasterBedPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 409,
+        "name": "MasterWardrobePivot"
+      },
+      {
+        "nodeIndex": 410,
+        "name": "MasterWardrobePivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 411,
+        "name": "MasterWardrobePivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 412,
+        "name": "MasterWardrobePivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 413,
+        "name": "MasterWardrobePivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 414,
+        "name": "MasterWardrobePivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 415,
+        "name": "MasterNightstandLPivot"
+      },
+      {
+        "nodeIndex": 416,
+        "name": "MasterNightstandLPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 417,
+        "name": "MasterNightstandLPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 418,
+        "name": "MasterNightstandLPivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 419,
+        "name": "MasterNightstandLPivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 420,
+        "name": "MasterNightstandRPivot"
+      },
+      {
+        "nodeIndex": 421,
+        "name": "MasterNightstandRPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 422,
+        "name": "MasterNightstandRPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 423,
+        "name": "MasterNightstandRPivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 424,
+        "name": "MasterNightstandRPivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 425,
+        "name": "MasterLampLPivot"
+      },
+      {
+        "nodeIndex": 426,
+        "name": "MasterLampLPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 427,
+        "name": "MasterLampLPivot_Merged_lampShade"
+      },
+      {
+        "nodeIndex": 428,
+        "name": "MasterLampLPivot_Merged_lanternGlow"
+      },
+      {
+        "nodeIndex": 429,
+        "name": "MasterLampRPivot"
+      },
+      {
+        "nodeIndex": 430,
+        "name": "MasterLampRPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 431,
+        "name": "MasterLampRPivot_Merged_lampShade"
+      },
+      {
+        "nodeIndex": 432,
+        "name": "MasterLampRPivot_Merged_lanternGlow"
+      },
+      {
+        "nodeIndex": 433,
+        "name": "MasterDeskPivot"
+      },
+      {
+        "nodeIndex": 434,
+        "name": "MasterDeskPivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 435,
+        "name": "MasterDeskPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 436,
+        "name": "MasterDeskPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 437,
+        "name": "MasterDeskChairPivot"
+      },
+      {
+        "nodeIndex": 438,
+        "name": "MasterDeskChairPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 439,
+        "name": "MasterDeskChairPivot_Merged_fabricBlue"
+      },
+      {
+        "nodeIndex": 440,
+        "name": "MasterDeskChairPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 441,
+        "name": "MasterDeskBooks"
+      },
+      {
+        "nodeIndex": 442,
+        "name": "MasterDeskCandle"
+      },
+      {
+        "nodeIndex": 443,
+        "name": "MasterPlantPivot"
+      },
+      {
+        "nodeIndex": 444,
+        "name": "MasterPlantPivot_Merged_ceramic"
+      },
+      {
+        "nodeIndex": 445,
+        "name": "MasterPlantPivot_Merged_stoneMid"
+      },
+      {
+        "nodeIndex": 446,
+        "name": "MasterPlantPivot_Merged_soil"
+      },
+      {
+        "nodeIndex": 447,
+        "name": "MasterPlantPivot_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 448,
+        "name": "MasterPlantPivot_Merged_leaf"
+      },
+      {
+        "nodeIndex": 449,
+        "name": "MasterPlantPivot_Merged_flowerPurple"
+      },
+      {
+        "nodeIndex": 450,
+        "name": "MasterDresserPivot"
+      },
+      {
+        "nodeIndex": 451,
+        "name": "MasterDresserPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 452,
+        "name": "MasterDresserPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 453,
+        "name": "MasterDresserPivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 454,
+        "name": "MasterDresserPivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 455,
+        "name": "MasterMirrorPivot"
+      },
+      {
+        "nodeIndex": 456,
+        "name": "MasterMirrorPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 457,
+        "name": "MasterMirrorPivot_Merged_paper"
+      },
+      {
+        "nodeIndex": 458,
+        "name": "MasterMirrorPivot_Merged_water"
+      },
+      {
+        "nodeIndex": 459,
+        "name": "MasterMirrorPivot_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 460,
+        "name": "MasterPaintingPivot"
+      },
+      {
+        "nodeIndex": 461,
+        "name": "MasterPaintingPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 462,
+        "name": "MasterPaintingPivot_Merged_paper"
+      },
+      {
+        "nodeIndex": 463,
+        "name": "MasterPaintingPivot_Merged_fabricBlue"
+      },
+      {
+        "nodeIndex": 464,
+        "name": "MasterPaintingPivot_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 465,
+        "name": "MasterPaintingPivot_Merged_leaf"
+      },
+      {
+        "nodeIndex": 466,
+        "name": "MasterPaintingPivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 467,
+        "name": "MasterFrontCurtain"
+      },
+      {
+        "nodeIndex": 468,
+        "name": "MasterBalconyCurtain"
+      },
+      {
+        "nodeIndex": 469,
+        "name": "MasterWestCurtain"
+      },
+      {
+        "nodeIndex": 470,
+        "name": "ClosetShelfPivot"
+      },
+      {
+        "nodeIndex": 471,
+        "name": "ClosetShelfPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 472,
+        "name": "ClosetShelfPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 473,
+        "name": "ClosetBox1"
+      },
+      {
+        "nodeIndex": 474,
+        "name": "ClosetBox2"
+      },
+      {
+        "nodeIndex": 475,
+        "name": "ClosetMirrorPivot"
+      },
+      {
+        "nodeIndex": 476,
+        "name": "ClosetMirrorPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 477,
+        "name": "ClosetMirrorPivot_Merged_paper"
+      },
+      {
+        "nodeIndex": 478,
+        "name": "ClosetMirrorPivot_Merged_water"
+      },
+      {
+        "nodeIndex": 479,
+        "name": "ClosetMirrorPivot_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 480,
+        "name": "SecondBedroomPivot"
+      },
+      {
+        "nodeIndex": 481,
+        "name": "SecondRugPivot"
+      },
+      {
+        "nodeIndex": 482,
+        "name": "SecondRugPivot_Merged_rugCream"
+      },
+      {
+        "nodeIndex": 483,
+        "name": "SecondRugPivot_Merged_rugBlue"
+      },
+      {
+        "nodeIndex": 484,
+        "name": "SecondBedPivot"
+      },
+      {
+        "nodeIndex": 485,
+        "name": "SecondBedPivot_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 486,
+        "name": "SecondBedPivot_Merged_fabricBlue"
+      },
+      {
+        "nodeIndex": 487,
+        "name": "SecondBedPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 488,
+        "name": "SecondBedPivot_Merged_fabricNavy"
+      },
+      {
+        "nodeIndex": 489,
+        "name": "SecondBedPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 490,
+        "name": "SecondBedPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 491,
+        "name": "SecondWardrobePivot"
+      },
+      {
+        "nodeIndex": 492,
+        "name": "SecondWardrobePivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 493,
+        "name": "SecondWardrobePivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 494,
+        "name": "SecondWardrobePivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 495,
+        "name": "SecondWardrobePivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 496,
+        "name": "SecondWardrobePivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 497,
+        "name": "SecondNightstandPivot"
+      },
+      {
+        "nodeIndex": 498,
+        "name": "SecondNightstandPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 499,
+        "name": "SecondNightstandPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 500,
+        "name": "SecondNightstandPivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 501,
+        "name": "SecondNightstandPivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 502,
+        "name": "SecondLampPivot"
+      },
+      {
+        "nodeIndex": 503,
+        "name": "SecondLampPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 504,
+        "name": "SecondLampPivot_Merged_lampShade"
+      },
+      {
+        "nodeIndex": 505,
+        "name": "SecondLampPivot_Merged_lanternGlow"
+      },
+      {
+        "nodeIndex": 506,
+        "name": "SecondDeskPivot"
+      },
+      {
+        "nodeIndex": 507,
+        "name": "SecondDeskPivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 508,
+        "name": "SecondDeskPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 509,
+        "name": "SecondDeskPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 510,
+        "name": "SecondDeskChairPivot"
+      },
+      {
+        "nodeIndex": 511,
+        "name": "SecondDeskChairPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 512,
+        "name": "SecondDeskChairPivot_Merged_fabricBlue"
+      },
+      {
+        "nodeIndex": 513,
+        "name": "SecondDeskChairPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 514,
+        "name": "SecondBookshelfPivot"
+      },
+      {
+        "nodeIndex": 515,
+        "name": "SecondBookshelfPivot_ShelfBooks0"
+      },
+      {
+        "nodeIndex": 516,
+        "name": "SecondBookshelfPivot_ShelfBooks0_Merged_fabricNavy"
+      },
+      {
+        "nodeIndex": 517,
+        "name": "SecondBookshelfPivot_ShelfBooks0_Merged_copper"
+      },
+      {
+        "nodeIndex": 518,
+        "name": "SecondBookshelfPivot_ShelfBooks0_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 519,
+        "name": "SecondBookshelfPivot_ShelfBooks0_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 520,
+        "name": "SecondBookshelfPivot_ShelfBooks0_Merged_rugBlue"
+      },
+      {
+        "nodeIndex": 521,
+        "name": "SecondBookshelfPivot_ShelfBooks0_Merged_paper"
+      },
+      {
+        "nodeIndex": 522,
+        "name": "SecondBookshelfPivot_ShelfBooks1"
+      },
+      {
+        "nodeIndex": 523,
+        "name": "SecondBookshelfPivot_ShelfBooks1_Merged_fabricNavy"
+      },
+      {
+        "nodeIndex": 524,
+        "name": "SecondBookshelfPivot_ShelfBooks1_Merged_copper"
+      },
+      {
+        "nodeIndex": 525,
+        "name": "SecondBookshelfPivot_ShelfBooks1_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 526,
+        "name": "SecondBookshelfPivot_ShelfBooks1_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 527,
+        "name": "SecondBookshelfPivot_ShelfBooks1_Merged_rugBlue"
+      },
+      {
+        "nodeIndex": 528,
+        "name": "SecondBookshelfPivot_ShelfBooks1_Merged_paper"
+      },
+      {
+        "nodeIndex": 529,
+        "name": "SecondBookshelfPivot_ShelfBooks2"
+      },
+      {
+        "nodeIndex": 530,
+        "name": "SecondBookshelfPivot_ShelfBooks2_Merged_fabricNavy"
+      },
+      {
+        "nodeIndex": 531,
+        "name": "SecondBookshelfPivot_ShelfBooks2_Merged_copper"
+      },
+      {
+        "nodeIndex": 532,
+        "name": "SecondBookshelfPivot_ShelfBooks2_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 533,
+        "name": "SecondBookshelfPivot_ShelfBooks2_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 534,
+        "name": "SecondBookshelfPivot_ShelfBooks2_Merged_rugBlue"
+      },
+      {
+        "nodeIndex": 535,
+        "name": "SecondBookshelfPivot_ShelfBooks2_Merged_paper"
+      },
+      {
+        "nodeIndex": 536,
+        "name": "SecondBookshelfPivot_ShelfBooks3"
+      },
+      {
+        "nodeIndex": 537,
+        "name": "SecondBookshelfPivot_ShelfBooks3_Merged_fabricNavy"
+      },
+      {
+        "nodeIndex": 538,
+        "name": "SecondBookshelfPivot_ShelfBooks3_Merged_copper"
+      },
+      {
+        "nodeIndex": 539,
+        "name": "SecondBookshelfPivot_ShelfBooks3_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 540,
+        "name": "SecondBookshelfPivot_ShelfBooks3_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 541,
+        "name": "SecondBookshelfPivot_ShelfBooks3_Merged_rugBlue"
+      },
+      {
+        "nodeIndex": 542,
+        "name": "SecondBookshelfPivot_ShelfBooks3_Merged_paper"
+      },
+      {
+        "nodeIndex": 543,
+        "name": "SecondBookshelfPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 544,
+        "name": "SecondBookshelfPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 545,
+        "name": "SecondDeskBooks"
+      },
+      {
+        "nodeIndex": 546,
+        "name": "SecondPlantPivot"
+      },
+      {
+        "nodeIndex": 547,
+        "name": "SecondPlantPivot_Merged_ceramic"
+      },
+      {
+        "nodeIndex": 548,
+        "name": "SecondPlantPivot_Merged_stoneMid"
+      },
+      {
+        "nodeIndex": 549,
+        "name": "SecondPlantPivot_Merged_soil"
+      },
+      {
+        "nodeIndex": 550,
+        "name": "SecondPlantPivot_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 551,
+        "name": "SecondPlantPivot_Merged_leaf"
+      },
+      {
+        "nodeIndex": 552,
+        "name": "SecondPlantPivot_Merged_flowerBlue"
+      },
+      {
+        "nodeIndex": 553,
+        "name": "SecondPaintingPivot"
+      },
+      {
+        "nodeIndex": 554,
+        "name": "SecondPaintingPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 555,
+        "name": "SecondPaintingPivot_Merged_paper"
+      },
+      {
+        "nodeIndex": 556,
+        "name": "SecondPaintingPivot_Merged_fabricBlue"
+      },
+      {
+        "nodeIndex": 557,
+        "name": "SecondPaintingPivot_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 558,
+        "name": "SecondPaintingPivot_Merged_leaf"
+      },
+      {
+        "nodeIndex": 559,
+        "name": "SecondPaintingPivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 560,
+        "name": "SecondBackCurtain"
+      },
+      {
+        "nodeIndex": 561,
+        "name": "UpperLandingPivot"
+      },
+      {
+        "nodeIndex": 562,
+        "name": "HallRunnerPivot"
+      },
+      {
+        "nodeIndex": 563,
+        "name": "HallRunnerPivot_Merged_rugBlue"
+      },
+      {
+        "nodeIndex": 564,
+        "name": "HallRunnerPivot_Merged_rugCream"
+      },
+      {
+        "nodeIndex": 565,
+        "name": "HallConsolePivot"
+      },
+      {
+        "nodeIndex": 566,
+        "name": "HallConsolePivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 567,
+        "name": "HallConsolePivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 568,
+        "name": "HallConsolePivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 569,
+        "name": "HallConsoleCandle"
+      },
+      {
+        "nodeIndex": 570,
+        "name": "HallMirrorPivot"
+      },
+      {
+        "nodeIndex": 571,
+        "name": "HallMirrorPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 572,
+        "name": "HallMirrorPivot_Merged_paper"
+      },
+      {
+        "nodeIndex": 573,
+        "name": "HallMirrorPivot_Merged_water"
+      },
+      {
+        "nodeIndex": 574,
+        "name": "HallMirrorPivot_Merged_fabricCream"
+      },
+      {
+        "nodeIndex": 575,
+        "name": "HallCabinetPivot"
+      },
+      {
+        "nodeIndex": 576,
+        "name": "HallCabinetPivot_Merged_woodMid"
+      },
+      {
+        "nodeIndex": 577,
+        "name": "HallCabinetPivot_Merged_woodDark"
+      },
+      {
+        "nodeIndex": 578,
+        "name": "HallCabinetPivot_Merged_woodWarm"
+      },
+      {
+        "nodeIndex": 579,
+        "name": "HallCabinetPivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 580,
+        "name": "HallCabinetPivot_Merged_iron"
+      },
+      {
+        "nodeIndex": 581,
+        "name": "HallSconce1"
+      },
+      {
+        "nodeIndex": 582,
+        "name": "HallSconce2"
+      },
+      {
+        "nodeIndex": 583,
+        "name": "HallPaintingPivot"
+      },
+      {
+        "nodeIndex": 584,
+        "name": "HallPaintingPivot_Merged_gold"
+      },
+      {
+        "nodeIndex": 585,
+        "name": "HallPaintingPivot_Merged_paper"
+      },
+      {
+        "nodeIndex": 586,
+        "name": "HallPaintingPivot_Merged_fabricBlue"
+      },
+      {
+        "nodeIndex": 587,
+        "name": "HallPaintingPivot_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 588,
+        "name": "HallPaintingPivot_Merged_leaf"
+      },
+      {
+        "nodeIndex": 589,
+        "name": "HallPaintingPivot_Merged_goldBright"
+      },
+      {
+        "nodeIndex": 590,
+        "name": "HallPlantPivot"
+      },
+      {
+        "nodeIndex": 591,
+        "name": "HallPlantPivot_Merged_ceramic"
+      },
+      {
+        "nodeIndex": 592,
+        "name": "HallPlantPivot_Merged_stoneMid"
+      },
+      {
+        "nodeIndex": 593,
+        "name": "HallPlantPivot_Merged_soil"
+      },
+      {
+        "nodeIndex": 594,
+        "name": "HallPlantPivot_Merged_leafDark"
+      },
+      {
+        "nodeIndex": 595,
+        "name": "HallPlantPivot_Merged_leaf"
+      },
+      {
+        "nodeIndex": 596,
+        "name": "HallPlantPivot_Merged_flowerBlue"
+      },
+      {
+        "nodeIndex": 597,
+        "name": "ClosetPivot"
+      },
+      {
+        "nodeIndex": 598,
+        "name": "ExteriorDecor"
+      },
+      {
+        "nodeIndex": 599,
+        "name": "FrontWestFlowerBed"
+      },
+      {
+        "nodeIndex": 600,
+        "name": "FrontEastFlowerBed"
+      },
+      {
+        "nodeIndex": 601,
+        "name": "BackDiningFlowerBed"
+      },
+      {
+        "nodeIndex": 602,
+        "name": "BackKitchenFlowerBed"
+      },
+      {
+        "nodeIndex": 603,
+        "name": "UpperWestFlowerBed"
+      },
+      {
+        "nodeIndex": 604,
+        "name": "BalconyPlanterWestFlowers"
+      },
+      {
+        "nodeIndex": 605,
+        "name": "BalconyPlanterEastFlowers"
+      },
+      {
+        "nodeIndex": 606,
+        "name": "BalconyPlanterMidFlowers"
+      },
+      {
+        "nodeIndex": 607,
+        "name": "UrnWestFlowers"
+      },
+      {
+        "nodeIndex": 608,
+        "name": "UrnEastFlowers"
+      },
+      {
+        "nodeIndex": 609,
+        "name": "WisteriaBalcony1"
+      },
+      {
+        "nodeIndex": 610,
+        "name": "WisteriaBalcony2"
+      },
+      {
+        "nodeIndex": 611,
+        "name": "WisteriaBalcony3"
+      },
+      {
+        "nodeIndex": 612,
+        "name": "WisteriaBalcony4"
+      },
+      {
+        "nodeIndex": 613,
+        "name": "WisteriaFrontWest"
+      },
+      {
+        "nodeIndex": 614,
+        "name": "WisteriaWestCorner"
+      },
+      {
+        "nodeIndex": 615,
+        "name": "IvyBackCorner"
+      },
+      {
+        "nodeIndex": 616,
+        "name": "__optimized_merged_material_0"
+      },
+      {
+        "nodeIndex": 617,
+        "name": "__optimized_merged_material_1"
+      },
+      {
+        "nodeIndex": 618,
+        "name": "__optimized_merged_material_2"
+      },
+      {
+        "nodeIndex": 619,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 620,
+        "name": "__optimized_merged_material_4"
+      },
+      {
+        "nodeIndex": 621,
+        "name": "__optimized_merged_material_7"
+      },
+      {
+        "nodeIndex": 622,
+        "name": "__optimized_merged_material_11"
+      },
+      {
+        "nodeIndex": 623,
+        "name": "__optimized_merged_material_12"
+      },
+      {
+        "nodeIndex": 624,
+        "name": "__optimized_merged_material_13"
+      },
+      {
+        "nodeIndex": 625,
+        "name": "__optimized_merged_material_10"
+      },
+      {
+        "nodeIndex": 626,
+        "name": "__optimized_merged_material_14"
+      },
+      {
+        "nodeIndex": 627,
+        "name": "__optimized_merged_material_18"
+      },
+      {
+        "nodeIndex": 628,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 629,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 630,
+        "name": "__optimized_merged_material_19"
+      },
+      {
+        "nodeIndex": 631,
+        "name": "__optimized_merged_material_14"
+      },
+      {
+        "nodeIndex": 632,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 633,
+        "name": "__optimized_merged_material_25"
+      },
+      {
+        "nodeIndex": 634,
+        "name": "__optimized_merged_material_27"
+      },
+      {
+        "nodeIndex": 635,
+        "name": "__optimized_merged_material_18"
+      },
+      {
+        "nodeIndex": 636,
+        "name": "__optimized_merged_material_27"
+      },
+      {
+        "nodeIndex": 637,
+        "name": "__optimized_merged_material_23"
+      },
+      {
+        "nodeIndex": 638,
+        "name": "__optimized_merged_material_22"
+      },
+      {
+        "nodeIndex": 639,
+        "name": "__optimized_merged_material_18"
+      },
+      {
+        "nodeIndex": 640,
+        "name": "__optimized_merged_material_37"
+      },
+      {
+        "nodeIndex": 641,
+        "name": "__optimized_merged_material_32"
+      },
+      {
+        "nodeIndex": 642,
+        "name": "__optimized_merged_material_14"
+      },
+      {
+        "nodeIndex": 643,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 644,
+        "name": "__optimized_merged_material_25"
+      },
+      {
+        "nodeIndex": 645,
+        "name": "__optimized_merged_material_18"
+      },
+      {
+        "nodeIndex": 646,
+        "name": "__optimized_merged_material_34"
+      },
+      {
+        "nodeIndex": 647,
+        "name": "__optimized_merged_material_8"
+      },
+      {
+        "nodeIndex": 648,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 649,
+        "name": "__optimized_merged_material_23"
+      },
+      {
+        "nodeIndex": 650,
+        "name": "__optimized_merged_material_22"
+      },
+      {
+        "nodeIndex": 651,
+        "name": "__optimized_merged_material_14"
+      },
+      {
+        "nodeIndex": 652,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 653,
+        "name": "__optimized_merged_material_25"
+      },
+      {
+        "nodeIndex": 654,
+        "name": "__optimized_merged_material_27"
+      },
+      {
+        "nodeIndex": 655,
+        "name": "__optimized_merged_material_31"
+      },
+      {
+        "nodeIndex": 656,
+        "name": "__optimized_merged_material_27"
+      },
+      {
+        "nodeIndex": 657,
+        "name": "__optimized_merged_material_30"
+      },
+      {
+        "nodeIndex": 658,
+        "name": "__optimized_merged_material_31"
+      },
+      {
+        "nodeIndex": 659,
+        "name": "__optimized_merged_material_26"
+      },
+      {
+        "nodeIndex": 660,
+        "name": "__optimized_merged_material_28"
+      },
+      {
+        "nodeIndex": 661,
+        "name": "__optimized_merged_material_32"
+      },
+      {
+        "nodeIndex": 662,
+        "name": "__optimized_merged_material_23"
+      },
+      {
+        "nodeIndex": 663,
+        "name": "__optimized_merged_material_22"
+      },
+      {
+        "nodeIndex": 664,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 665,
+        "name": "__optimized_merged_material_14"
+      },
+      {
+        "nodeIndex": 666,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 667,
+        "name": "__optimized_merged_material_25"
+      },
+      {
+        "nodeIndex": 668,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 669,
+        "name": "__optimized_merged_material_24"
+      },
+      {
+        "nodeIndex": 670,
+        "name": "__optimized_merged_material_8"
+      },
+      {
+        "nodeIndex": 671,
+        "name": "__optimized_merged_material_27"
+      },
+      {
+        "nodeIndex": 672,
+        "name": "__optimized_merged_material_30"
+      },
+      {
+        "nodeIndex": 673,
+        "name": "__optimized_merged_material_31"
+      },
+      {
+        "nodeIndex": 674,
+        "name": "__optimized_merged_material_26"
+      },
+      {
+        "nodeIndex": 675,
+        "name": "__optimized_merged_material_28"
+      },
+      {
+        "nodeIndex": 676,
+        "name": "__optimized_merged_material_32"
+      },
+      {
+        "nodeIndex": 677,
+        "name": "__optimized_merged_material_14"
+      },
+      {
+        "nodeIndex": 678,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 679,
+        "name": "__optimized_merged_material_25"
+      },
+      {
+        "nodeIndex": 680,
+        "name": "__optimized_merged_material_24"
+      },
+      {
+        "nodeIndex": 681,
+        "name": "__optimized_merged_material_34"
+      },
+      {
+        "nodeIndex": 682,
+        "name": "__optimized_merged_material_18"
+      },
+      {
+        "nodeIndex": 683,
+        "name": "__optimized_merged_material_24"
+      },
+      {
+        "nodeIndex": 684,
+        "name": "__optimized_merged_material_23"
+      },
+      {
+        "nodeIndex": 685,
+        "name": "__optimized_merged_material_22"
+      },
+      {
+        "nodeIndex": 686,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 687,
+        "name": "__optimized_merged_material_14"
+      },
+      {
+        "nodeIndex": 688,
+        "name": "__optimized_merged_material_33"
+      },
+      {
+        "nodeIndex": 689,
+        "name": "__optimized_merged_material_34"
+      },
+      {
+        "nodeIndex": 690,
+        "name": "__optimized_merged_material_24"
+      },
+      {
+        "nodeIndex": 691,
+        "name": "__optimized_merged_material_37"
+      },
+      {
+        "nodeIndex": 692,
+        "name": "__optimized_merged_material_31"
+      },
+      {
+        "nodeIndex": 693,
+        "name": "__optimized_merged_material_38"
+      }
+    ],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "sampledSha256": "238d12b9441b6759e09a27850f293a85eff000f551a41a73ad9ea102df45064a",
+    "animations": [],
+    "warnings": [],
+    "views": [
+      "+X"
+    ],
+    "renderOptions": {
+      "views": [
+        "+X"
+      ],
+      "focus": {
+        "center": [
+          1.2,
+          4.35,
+          2.2
+        ],
+        "radius": 0.7
+      }
+    },
+    "framing": "Fixed model-space focus; inspect the full model separately.",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-RKsB8W/0-mesh.png"
+      }
+    ]
+  }
+}
