@@ -1,0 +1,38 @@
+{
+  "modelPath": "wprefabs/stylized-forest-tree/assets/models/model-forest-tree/topology/model.glb",
+  "sourceSha256": "80d8a06eed0148e18e97c569e41ba9bc78d8873cc4e6d8797905d32ccd375731",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "model"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "80d8a06eed0148e18e97c569e41ba9bc78d8873cc4e6d8797905d32ccd375731",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+Y",
+    "oblique"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+Y",
+      "oblique"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-dHEMz4/0-mesh.png"
+    }
+  ]
+}
