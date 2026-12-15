@@ -1,0 +1,38 @@
+{
+  "modelPath": "wprefabs/clay-adventurer/assets/models/model-clay-adventurer/topology/model.glb",
+  "sourceSha256": "8a6d92eda99e9b3ee19b6d2ede4b9ba45a7f02bc4d44d6d36f6d3298bea9a587",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "model"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "8a6d92eda99e9b3ee19b6d2ede4b9ba45a7f02bc4d44d6d36f6d3298bea9a587",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-0ieevt/0-mesh.png"
+    }
+  ]
+}

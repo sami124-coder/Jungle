@@ -1,0 +1,10 @@
+{
+  "status": "error",
+  "createdAt": "2026-11-22T06:38:41.959Z",
+  "error": {
+    "code": "INVALID_JSON",
+    "message": "Unexpected token 'h', ...\"observe\":[head.x],\"a\"... is not valid JSON",
+    "name": "SyntaxError",
+    "stack": "SyntaxError: Unexpected token 'h', ...\"observe\":[head.x],\"a\"... is not valid JSON\n    at JSON.parse (<anonymous>)\n    at #inspect (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:518:90)\n    at async ModelInspectionCli.run (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:485:7)\n    at async file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:638:3"
+  }
+}

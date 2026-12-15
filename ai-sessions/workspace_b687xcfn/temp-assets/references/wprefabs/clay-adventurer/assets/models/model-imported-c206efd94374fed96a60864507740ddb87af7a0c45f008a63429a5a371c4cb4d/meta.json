@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 4,
+  "resourceId": "model-imported-c206efd94374fed96a60864507740ddb87af7a0c45f008a63429a5a371c4cb4d",
+  "displayName": "黏土风冒险家角色",
+  "summary": "按四视图参考还原的黏土质感冒险家，含帽子、围巾、背心、背包、睡袋与背后武器，具备人形完整骨骼蒙皮及 Idle、Walk、Run、Jump、Fall 五套动作。"
+}

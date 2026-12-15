@@ -1,0 +1,871 @@
+{
+  "modelPath": "wprefabs/clay-adventurer/assets/models/model-clay-adventurer/topology/model.glb",
+  "sourceSha256": "5fee417e40bcae7c3063c1fecc315b6cec0c09f138c2194d2241d462816b22cf",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "head.x"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "neck.x"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "hand.l"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "forearm_stretch.l"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "arm_stretch.l"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "shoulder.l"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "hand.r"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "forearm_stretch.r"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "arm_stretch.r"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "shoulder.r"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "spine_03.x"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "spine_02.x"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "spine_01.x"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "toes_01.l"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "foot.l"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "leg_stretch.l"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "thigh_stretch.l"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "toes_01.r"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "foot.r"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "leg_stretch.r"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "thigh_stretch.r"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "root.x"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "model"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "Armature"
+    }
+  ],
+  "rigging": {
+    "status": "bound",
+    "skinCount": 1,
+    "jointCount": 22,
+    "activeSkinCount": 1,
+    "issues": []
+  },
+  "animationSource": "wprefabs/clay-adventurer/assets/models/model-clay-adventurer/topology/animation.js",
+  "animationSourceSha256": "304054a420e27c08892115d02c2d28fe16da2f5efcef025f4bc10acfab307b04",
+  "sampledSha256": "a328de68e93c3342e2d0635c2662b6c78a33c44decc73004cea612901261df40",
+  "animations": [
+    {
+      "animationIndex": 0,
+      "animationName": "Idle",
+      "duration": 4,
+      "channels": [
+        {
+          "nodeIndex": 21,
+          "nodeName": "root.x",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "root.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 12,
+          "nodeName": "spine_01.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "spine_02.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "spine_03.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "neck.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "head.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "shoulder.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "arm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "forearm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "hand.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "shoulder.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 8,
+          "nodeName": "arm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "forearm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 6,
+          "nodeName": "hand.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 16,
+          "nodeName": "thigh_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 15,
+          "nodeName": "leg_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 14,
+          "nodeName": "foot.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 13,
+          "nodeName": "toes_01.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "thigh_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 19,
+          "nodeName": "leg_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 18,
+          "nodeName": "foot.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 17,
+          "nodeName": "toes_01.r",
+          "path": "rotation"
+        }
+      ],
+      "name": "Idle"
+    },
+    {
+      "animationIndex": 1,
+      "animationName": "Walk",
+      "duration": 1,
+      "channels": [
+        {
+          "nodeIndex": 21,
+          "nodeName": "root.x",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "root.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 12,
+          "nodeName": "spine_01.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "spine_02.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "spine_03.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "neck.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "head.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "shoulder.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "arm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "forearm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "hand.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "shoulder.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 8,
+          "nodeName": "arm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "forearm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 6,
+          "nodeName": "hand.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 16,
+          "nodeName": "thigh_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 15,
+          "nodeName": "leg_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 14,
+          "nodeName": "foot.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 13,
+          "nodeName": "toes_01.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "thigh_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 19,
+          "nodeName": "leg_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 18,
+          "nodeName": "foot.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 17,
+          "nodeName": "toes_01.r",
+          "path": "rotation"
+        }
+      ],
+      "name": "Walk"
+    },
+    {
+      "animationIndex": 2,
+      "animationName": "Run",
+      "duration": 0.7200000286102295,
+      "channels": [
+        {
+          "nodeIndex": 21,
+          "nodeName": "root.x",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "root.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 12,
+          "nodeName": "spine_01.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "spine_02.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "spine_03.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "neck.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "head.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "shoulder.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "arm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "forearm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "hand.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "shoulder.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 8,
+          "nodeName": "arm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "forearm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 6,
+          "nodeName": "hand.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 16,
+          "nodeName": "thigh_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 15,
+          "nodeName": "leg_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 14,
+          "nodeName": "foot.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 13,
+          "nodeName": "toes_01.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "thigh_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 19,
+          "nodeName": "leg_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 18,
+          "nodeName": "foot.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 17,
+          "nodeName": "toes_01.r",
+          "path": "rotation"
+        }
+      ],
+      "name": "Run"
+    },
+    {
+      "animationIndex": 3,
+      "animationName": "Jump",
+      "duration": 1.2999999523162842,
+      "channels": [
+        {
+          "nodeIndex": 21,
+          "nodeName": "root.x",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "root.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 12,
+          "nodeName": "spine_01.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "spine_02.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "spine_03.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "neck.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "head.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "shoulder.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "arm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "forearm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "hand.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "shoulder.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 8,
+          "nodeName": "arm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "forearm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 6,
+          "nodeName": "hand.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 16,
+          "nodeName": "thigh_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 15,
+          "nodeName": "leg_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 14,
+          "nodeName": "foot.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 13,
+          "nodeName": "toes_01.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "thigh_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 19,
+          "nodeName": "leg_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 18,
+          "nodeName": "foot.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 17,
+          "nodeName": "toes_01.r",
+          "path": "rotation"
+        }
+      ],
+      "name": "Jump"
+    },
+    {
+      "animationIndex": 4,
+      "animationName": "Fall",
+      "duration": 1.149999976158142,
+      "channels": [
+        {
+          "nodeIndex": 21,
+          "nodeName": "root.x",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "root.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 12,
+          "nodeName": "spine_01.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "spine_02.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "spine_03.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "neck.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "head.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "shoulder.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "arm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "forearm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "hand.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "shoulder.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 8,
+          "nodeName": "arm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "forearm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 6,
+          "nodeName": "hand.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 16,
+          "nodeName": "thigh_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 15,
+          "nodeName": "leg_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 14,
+          "nodeName": "foot.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 13,
+          "nodeName": "toes_01.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "thigh_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 19,
+          "nodeName": "leg_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 18,
+          "nodeName": "foot.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 17,
+          "nodeName": "toes_01.r",
+          "path": "rotation"
+        }
+      ],
+      "name": "Fall"
+    }
+  ],
+  "warnings": [],
+  "duration": 1.149999976158142,
+  "animation": {
+    "name": "Fall",
+    "times": [
+      0.18,
+      0.45,
+      0.78,
+      1.149999976158142
+    ]
+  },
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "time": 0.18,
+      "mesh": ".animation-inspections/check-BBhUIF/0-mesh.png",
+      "skeleton": ".animation-inspections/check-BBhUIF/0-skeleton.png",
+      "skinContinuity": {
+        "weightTolerance": 0.0001,
+        "poseEvaluated": true,
+        "meshes": [
+          {
+            "meshNodeIndex": 22,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12283,
+            "positionTolerance": 0.000002662399442239913,
+            "separationTolerance": 0.000026623993209068337,
+            "candidatePairCount": 5888,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "samples": [],
+        "samplesTruncated": false,
+        "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+      }
+    },
+    {
+      "time": 0.45,
+      "mesh": ".animation-inspections/check-BBhUIF/1-mesh.png",
+      "skeleton": ".animation-inspections/check-BBhUIF/1-skeleton.png",
+      "skinContinuity": {
+        "weightTolerance": 0.0001,
+        "poseEvaluated": true,
+        "meshes": [
+          {
+            "meshNodeIndex": 22,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12283,
+            "positionTolerance": 0.000002662399442239913,
+            "separationTolerance": 0.000026623993209068337,
+            "candidatePairCount": 5888,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "samples": [],
+        "samplesTruncated": false,
+        "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+      }
+    },
+    {
+      "time": 0.78,
+      "mesh": ".animation-inspections/check-BBhUIF/2-mesh.png",
+      "skeleton": ".animation-inspections/check-BBhUIF/2-skeleton.png",
+      "skinContinuity": {
+        "weightTolerance": 0.0001,
+        "poseEvaluated": true,
+        "meshes": [
+          {
+            "meshNodeIndex": 22,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12283,
+            "positionTolerance": 0.000002662399442239913,
+            "separationTolerance": 0.000026623993209068337,
+            "candidatePairCount": 5888,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "samples": [],
+        "samplesTruncated": false,
+        "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+      }
+    },
+    {
+      "time": 1.149999976158142,
+      "mesh": ".animation-inspections/check-BBhUIF/3-mesh.png",
+      "skeleton": ".animation-inspections/check-BBhUIF/3-skeleton.png",
+      "skinContinuity": {
+        "weightTolerance": 0.0001,
+        "poseEvaluated": true,
+        "meshes": [
+          {
+            "meshNodeIndex": 22,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12283,
+            "positionTolerance": 0.000002662399442239913,
+            "separationTolerance": 0.000026623993209068337,
+            "candidatePairCount": 5888,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "samples": [],
+        "samplesTruncated": false,
+        "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+      }
+    }
+  ]
+}

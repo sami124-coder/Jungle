@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-11-22T06:36:29.438Z",
+  "source": {
+    "modelPath": "wprefabs/clay-adventurer/assets/models/model-clay-adventurer/topology/model.glb",
+    "sha256": "5fee417e40bcae7c3063c1fecc315b6cec0c09f138c2194d2241d462816b22cf",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "5fee417e40bcae7c3063c1fecc315b6cec0c09f138c2194d2241d462816b22cf"
+  },
+  "request": {
+    "modelPath": "wprefabs/clay-adventurer/assets/models/model-clay-adventurer/topology/model.glb",
+    "checkSkin": true
+  },
+  "summary": {
+    "findings": "no_numeric_findings",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "completed",
+      "selfIntersections": "not_run",
+      "visual": "not_run"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "bound",
+      "skinCount": 1,
+      "jointCount": 22,
+      "activeSkinCount": 1,
+      "issues": []
+    },
+    "animationCount": 0,
+    "animations": [],
+    "animationsTruncated": false,
+    "skin": {
+      "candidatePairs": 5888,
+      "weightMismatchPairs": 0,
+      "sourceSeparatedPairs": 0,
+      "peakSeparatedPairs": null,
+      "maximumSeparation": null,
+      "meshCount": 1,
+      "meshesTruncated": false,
+      "meshes": [
+        {
+          "nodeIndex": 22,
+          "name": "model",
+          "candidatePairCount": 5888,
+          "weightMismatchPairCount": 0,
+          "separationTolerance": 0.000026623993209068337
+        }
+      ]
+    },
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-0s5okc/report.json",
+    "frames": []
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/clay-adventurer/assets/models/model-clay-adventurer/topology/model.glb",
+    "sourceSha256": "5fee417e40bcae7c3063c1fecc315b6cec0c09f138c2194d2241d462816b22cf",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "head.x"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "neck.x"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "hand.l"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "forearm_stretch.l"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "arm_stretch.l"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "shoulder.l"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "hand.r"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "forearm_stretch.r"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "arm_stretch.r"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "shoulder.r"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "spine_03.x"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "spine_02.x"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "spine_01.x"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "toes_01.l"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "foot.l"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "leg_stretch.l"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "thigh_stretch.l"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "toes_01.r"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "foot.r"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "leg_stretch.r"
+      },
+      {
+        "nodeIndex": 20,
+        "name": "thigh_stretch.r"
+      },
+      {
+        "nodeIndex": 21,
+        "name": "root.x"
+      },
+      {
+        "nodeIndex": 22,
+        "name": "model"
+      },
+      {
+        "nodeIndex": 23,
+        "name": "Armature"
+      }
+    ],
+    "rigging": {
+      "status": "bound",
+      "skinCount": 1,
+      "jointCount": 22,
+      "activeSkinCount": 1,
+      "issues": []
+    },
+    "sampledSha256": "5fee417e40bcae7c3063c1fecc315b6cec0c09f138c2194d2241d462816b22cf",
+    "animations": [],
+    "warnings": [],
+    "skinContinuity": {
+      "weightTolerance": 0.0001,
+      "poseEvaluated": false,
+      "meshes": [
+        {
+          "meshNodeIndex": 22,
+          "meshIndex": 0,
+          "skinIndex": 0,
+          "vertexCount": 12283,
+          "positionTolerance": 0.000002662399442239913,
+          "separationTolerance": 0.000026623993209068337,
+          "candidatePairCount": 5888,
+          "weightMismatchPairCount": 0,
+          "sourceSeparatedPairCount": 0,
+          "maxWeightL1Difference": 0,
+          "maxSourceSeparation": 0
+        }
+      ],
+      "samples": [],
+      "samplesTruncated": false,
+      "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+    }
+  }
+}
