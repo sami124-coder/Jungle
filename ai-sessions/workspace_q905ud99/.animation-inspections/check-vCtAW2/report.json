@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-11-27T07:39:13.893Z",
+  "source": {
+    "modelPath": "wprefabs/royal-mountain-staircase/assets/models/model-royal-staircase-hd/package/model.glb",
+    "sha256": "306267578e52974db90e6bee2141bdde4998c9099e9ae205b3d9738b0d03bbee",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "306267578e52974db90e6bee2141bdde4998c9099e9ae205b3d9738b0d03bbee"
+  },
+  "request": {
+    "modelPath": "wprefabs/royal-mountain-staircase/assets/models/model-royal-staircase-hd/package/model.glb",
+    "render": true,
+    "renderOptions": "{\"views\":[\"+Z\"],\"focus\":{\"center\":[0.4,1.1,4.4],\"radius\":1.2}}"
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "images_ready"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "animationCount": 0,
+    "animations": [],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-vCtAW2/report.json",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-vCtAW2/0-mesh.png"
+      }
+    ]
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/royal-mountain-staircase/assets/models/model-royal-staircase-hd/package/model.glb",
+    "sourceSha256": "306267578e52974db90e6bee2141bdde4998c9099e9ae205b3d9738b0d03bbee",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "ModelRoot"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "Structure"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "Balustrade"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "Decor"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "RockBase"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "__optimized_merged_material_0"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "__optimized_merged_material_1"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "__optimized_merged_material_2"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "__optimized_merged_material_4"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "__optimized_merged_material_7"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "__optimized_merged_material_8"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "__optimized_merged_material_9"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "__optimized_merged_material_10"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "__optimized_merged_material_11"
+      }
+    ],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "sampledSha256": "306267578e52974db90e6bee2141bdde4998c9099e9ae205b3d9738b0d03bbee",
+    "animations": [],
+    "warnings": [],
+    "views": [
+      "+Z"
+    ],
+    "renderOptions": {
+      "views": [
+        "+Z"
+      ],
+      "focus": {
+        "center": [
+          0.4,
+          1.1,
+          4.4
+        ],
+        "radius": 1.2
+      }
+    },
+    "framing": "Fixed model-space focus; inspect the full model separately.",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-vCtAW2/0-mesh.png"
+      }
+    ]
+  }
+}

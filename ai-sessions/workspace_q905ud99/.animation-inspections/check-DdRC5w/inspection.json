@@ -1,0 +1,38 @@
+{
+  "modelPath": "wprefabs/royal-mountain-staircase/assets/models/model-royal-mountain-staircase/topology/model.glb",
+  "sourceSha256": "dd229460f374a3e9e91d09fad2f96b401d4787159eeb5741384b243b26603f41",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "model"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "dd229460f374a3e9e91d09fad2f96b401d4787159eeb5741384b243b26603f41",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Y",
+    "oblique"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Y",
+      "oblique"
+    ],
+    "doubleSided": true
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-DdRC5w/0-mesh.png",
+      "surfaceDiagnostic": ".animation-inspections/check-DdRC5w/0-surfaceDiagnostic.png"
+    }
+  ]
+}

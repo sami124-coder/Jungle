@@ -1,0 +1,100 @@
+{
+  "modelPath": "wprefabs/royal-mountain-staircase/assets/models/model-royal-staircase-hd/package/model.glb",
+  "sourceSha256": "02270efd83834bee6f148b1f675e75ee92f250cddd487ed9a2d0f70e4db18e7c",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "ModelRoot"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "Structure"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "Balustrade"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "Decor"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "RockBase"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "__optimized_merged_material_6"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "__optimized_merged_material_7"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "__optimized_merged_material_8"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "__optimized_merged_material_9"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "__optimized_merged_material_10"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "__optimized_merged_material_11"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "02270efd83834bee6f148b1f675e75ee92f250cddd487ed9a2d0f70e4db18e7c",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "oblique"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "oblique"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-J301Tm/0-mesh.png"
+    }
+  ]
+}
