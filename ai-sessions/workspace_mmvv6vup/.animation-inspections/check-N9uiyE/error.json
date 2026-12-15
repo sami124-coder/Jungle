@@ -1,0 +1,10 @@
+{
+  "status": "error",
+  "createdAt": "2026-12-11T12:23:51.075Z",
+  "error": {
+    "code": "INSPECTION_FAILED",
+    "message": "Topology animation requires an active skinned mesh",
+    "name": "Error",
+    "stack": "Error: Topology animation requires an active skinned mesh\n    at TopologySkeleton.read (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/lib/cli/chunk-LI4PFFYL.mjs:257:13)\n    at TopologySkeleton.inspect (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/lib/cli/chunk-LI4PFFYL.mjs:139:27)\n    at WorldplayAnimationTools.inspectTopology (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/lib/cli/worldplay-animation-tools-E64WB6C4.mjs:244:41)\n    at #inspect (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:524:40)\n    at async ModelInspectionCli.run (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:485:7)\n    at async file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:638:3"
+  }
+}

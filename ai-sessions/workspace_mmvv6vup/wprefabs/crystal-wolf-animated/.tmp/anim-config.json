@@ -1,0 +1,23 @@
+{
+  "prefabId": "crystal-wolf-animated",
+  "nodeHandle": "n1",
+  "localClips": [
+    {"name": "Idle", "loop": true},
+    {"name": "Walk", "loop": true},
+    {"name": "Run", "loop": true},
+    {"name": "Sprint", "loop": true},
+    {"name": "LookAround", "loop": false},
+    {"name": "Howl", "loop": false},
+    {"name": "Alert", "loop": false},
+    {"name": "Growl", "loop": false},
+    {"name": "Bite", "loop": false},
+    {"name": "Pounce", "loop": false},
+    {"name": "Jump", "loop": false},
+    {"name": "HitReaction", "loop": false},
+    {"name": "Defeat", "loop": false},
+    {"name": "Sleep", "loop": true}
+  ],
+  "options": {
+    "defaultStateName": "Idle"
+  }
+}

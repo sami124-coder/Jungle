@@ -1,0 +1,38 @@
+{
+  "modelPath": "wprefabs/crystal-wolf/assets/models/model-crystal-wolf/package/model.glb",
+  "sourceSha256": "d130d95095818648ace232c9727e1ed7fa5f32c929dddb95a2b924adf636b8c8",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "126590472194"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "d130d95095818648ace232c9727e1ed7fa5f32c929dddb95a2b924adf636b8c8",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-FduVfb/0-mesh.png"
+    }
+  ]
+}

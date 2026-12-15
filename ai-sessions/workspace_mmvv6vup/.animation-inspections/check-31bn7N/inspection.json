@@ -1,0 +1,147 @@
+{
+  "modelPath": "wprefabs/crystal-wolf-animated/assets/models/model-crystal-wolf/blender/rigged.glb",
+  "sourceSha256": "42e30d04d2961bca1ccca8237e350e8b8c0b63c7ea90091e723f994476e37aac",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "hind_paw.L"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "hind_lower_leg.L"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "hind_upper_leg.L"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "hind_paw.R"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "hind_lower_leg.R"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "hind_upper_leg.R"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "front_paw.L"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "front_lower_leg.L"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "front_upper_leg.L"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "front_paw.R"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "front_lower_leg.R"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "front_upper_leg.R"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "ear.L"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "ear.R"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "jaw"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "head"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "neck"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "chest"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "spine_02"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "spine_01"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "tail_04"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "tail_03"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "tail_02"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "tail_01"
+    },
+    {
+      "nodeIndex": 24,
+      "name": "pelvis"
+    },
+    {
+      "nodeIndex": 25,
+      "name": "root"
+    },
+    {
+      "nodeIndex": 26,
+      "name": "CrystalWolfMesh"
+    },
+    {
+      "nodeIndex": 27,
+      "name": "CrystalWolfRig"
+    }
+  ],
+  "rigging": {
+    "status": "bound",
+    "skinCount": 1,
+    "jointCount": 26,
+    "activeSkinCount": 1,
+    "issues": []
+  },
+  "sampledSha256": "42e30d04d2961bca1ccca8237e350e8b8c0b63c7ea90091e723f994476e37aac",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-31bn7N/0-mesh.png",
+      "skeleton": ".animation-inspections/check-31bn7N/0-skeleton.png"
+    }
+  ]
+}

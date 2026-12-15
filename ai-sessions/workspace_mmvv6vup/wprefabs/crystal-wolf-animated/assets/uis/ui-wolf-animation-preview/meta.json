@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 4,
+  "resourceId": "ui-wolf-animation-preview",
+  "displayName": "水晶狼动作预览",
+  "summary": "屏幕顶部的水晶狼动画测试面板，包含 14 个动作按钮与当前动作状态显示。"
+}

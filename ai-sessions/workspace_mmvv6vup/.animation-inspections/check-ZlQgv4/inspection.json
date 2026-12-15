@@ -1,0 +1,33 @@
+{
+  "prefabId": "crystal-wolf",
+  "resourceId": "model-crystal-wolf",
+  "modelPath": "wprefabs/crystal-wolf/assets/models/model-crystal-wolf/topology/model.glb",
+  "changed": true,
+  "rotate": [
+    0,
+    -90,
+    0
+  ],
+  "rootNodeIndices": [
+    0
+  ],
+  "applied": false,
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-ZlQgv4/0-mesh.png"
+    }
+  ]
+}

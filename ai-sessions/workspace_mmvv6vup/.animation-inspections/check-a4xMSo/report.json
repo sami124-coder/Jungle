@@ -1,0 +1,3475 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-12-11T12:30:11.650Z",
+  "source": {
+    "modelPath": "wprefabs/crystal-wolf-animated/assets/models/model-crystal-wolf/blender/rigged.glb",
+    "sha256": "2a4477bb428aac10190983cfe7af0d4d1579da2c7e0f8bc691a1b2658b95eb21",
+    "animationSource": "wprefabs/crystal-wolf-animated/assets/models/model-crystal-wolf/topology/animation.js",
+    "animationSourceSha256": "e90b44d5ba8e5cce926d3ce7868155fd3032bcc452f86e2f34201670620f7b24",
+    "sampledSha256": "3476c276bf778f62c49fe2ab3391a14e119429add9ccadc1842ee3a6b232f0bc"
+  },
+  "request": {
+    "modelPath": "wprefabs/crystal-wolf-animated/assets/models/model-crystal-wolf/blender/rigged.glb",
+    "animationSource": "wprefabs/crystal-wolf-animated/assets/models/model-crystal-wolf/topology/animation.js"
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "not_run"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "bound",
+      "skinCount": 1,
+      "jointCount": 26,
+      "activeSkinCount": 1,
+      "issues": []
+    },
+    "animationCount": 14,
+    "animations": [
+      {
+        "name": "Idle",
+        "duration": 3,
+        "channelCount": 26,
+        "targets": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          }
+        ],
+        "targetsTruncated": true
+      },
+      {
+        "name": "Walk",
+        "duration": 1.2000000476837158,
+        "channelCount": 26,
+        "targets": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          }
+        ],
+        "targetsTruncated": true
+      },
+      {
+        "name": "Run",
+        "duration": 0.699999988079071,
+        "channelCount": 26,
+        "targets": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          }
+        ],
+        "targetsTruncated": true
+      },
+      {
+        "name": "Sprint",
+        "duration": 0.5,
+        "channelCount": 26,
+        "targets": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          }
+        ],
+        "targetsTruncated": true
+      },
+      {
+        "name": "LookAround",
+        "duration": 3,
+        "channelCount": 26,
+        "targets": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          }
+        ],
+        "targetsTruncated": true
+      },
+      {
+        "name": "Howl",
+        "duration": 3,
+        "channelCount": 26,
+        "targets": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          }
+        ],
+        "targetsTruncated": true
+      },
+      {
+        "name": "Alert",
+        "duration": 1,
+        "channelCount": 26,
+        "targets": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          }
+        ],
+        "targetsTruncated": true
+      },
+      {
+        "name": "Growl",
+        "duration": 2,
+        "channelCount": 26,
+        "targets": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          }
+        ],
+        "targetsTruncated": true
+      },
+      {
+        "name": "Bite",
+        "duration": 0.800000011920929,
+        "channelCount": 26,
+        "targets": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          }
+        ],
+        "targetsTruncated": true
+      },
+      {
+        "name": "Pounce",
+        "duration": 1.2000000476837158,
+        "channelCount": 26,
+        "targets": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          }
+        ],
+        "targetsTruncated": true
+      },
+      {
+        "name": "Jump",
+        "duration": 1,
+        "channelCount": 26,
+        "targets": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          }
+        ],
+        "targetsTruncated": true
+      },
+      {
+        "name": "HitReaction",
+        "duration": 0.5,
+        "channelCount": 26,
+        "targets": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          }
+        ],
+        "targetsTruncated": true
+      },
+      {
+        "name": "Defeat",
+        "duration": 2,
+        "channelCount": 26,
+        "targets": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          }
+        ],
+        "targetsTruncated": true
+      },
+      {
+        "name": "Sleep",
+        "duration": 5,
+        "channelCount": 26,
+        "targets": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          }
+        ],
+        "targetsTruncated": true
+      }
+    ],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-a4xMSo/report.json",
+    "frames": []
+  },
+  "history": {
+    "actions": [
+      {
+        "name": "Idle",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "Walk",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "Run",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "Sprint",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "LookAround",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "Howl",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "Alert",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "Growl",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "Bite",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "Pounce",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "Jump",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "HitReaction",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "Defeat",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "Sleep",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      }
+    ],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/crystal-wolf-animated/assets/models/model-crystal-wolf/blender/rigged.glb",
+    "sourceSha256": "2a4477bb428aac10190983cfe7af0d4d1579da2c7e0f8bc691a1b2658b95eb21",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "hind_paw.L"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "hind_lower_leg.L"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "hind_upper_leg.L"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "hind_paw.R"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "hind_lower_leg.R"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "hind_upper_leg.R"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "front_paw.L"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "front_lower_leg.L"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "front_upper_leg.L"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "front_paw.R"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "front_lower_leg.R"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "front_upper_leg.R"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "ear.L"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "ear.R"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "jaw"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "head"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "neck"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "chest"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "spine_02"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "spine_01"
+      },
+      {
+        "nodeIndex": 20,
+        "name": "tail_04"
+      },
+      {
+        "nodeIndex": 21,
+        "name": "tail_03"
+      },
+      {
+        "nodeIndex": 22,
+        "name": "tail_02"
+      },
+      {
+        "nodeIndex": 23,
+        "name": "tail_01"
+      },
+      {
+        "nodeIndex": 24,
+        "name": "pelvis"
+      },
+      {
+        "nodeIndex": 25,
+        "name": "root"
+      },
+      {
+        "nodeIndex": 26,
+        "name": "CrystalWolfMesh"
+      },
+      {
+        "nodeIndex": 27,
+        "name": "CrystalWolfRig"
+      }
+    ],
+    "rigging": {
+      "status": "bound",
+      "skinCount": 1,
+      "jointCount": 26,
+      "activeSkinCount": 1,
+      "issues": []
+    },
+    "animationSource": "wprefabs/crystal-wolf-animated/assets/models/model-crystal-wolf/topology/animation.js",
+    "animationSourceSha256": "e90b44d5ba8e5cce926d3ce7868155fd3032bcc452f86e2f34201670620f7b24",
+    "sampledSha256": "3476c276bf778f62c49fe2ab3391a14e119429add9ccadc1842ee3a6b232f0bc",
+    "animations": [
+      {
+        "animationIndex": 0,
+        "animationName": "Idle",
+        "duration": 3,
+        "channels": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "front_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 15,
+            "nodeName": "head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 12,
+            "nodeName": "ear.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 13,
+            "nodeName": "ear.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 14,
+            "nodeName": "jaw",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "tail_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "tail_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "tail_03",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "tail_04",
+            "path": "rotation"
+          }
+        ],
+        "name": "Idle"
+      },
+      {
+        "animationIndex": 1,
+        "animationName": "Walk",
+        "duration": 1.2000000476837158,
+        "channels": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "front_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 15,
+            "nodeName": "head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 12,
+            "nodeName": "ear.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 13,
+            "nodeName": "ear.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 14,
+            "nodeName": "jaw",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "tail_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "tail_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "tail_03",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "tail_04",
+            "path": "rotation"
+          }
+        ],
+        "name": "Walk"
+      },
+      {
+        "animationIndex": 2,
+        "animationName": "Run",
+        "duration": 0.699999988079071,
+        "channels": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "front_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 15,
+            "nodeName": "head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 12,
+            "nodeName": "ear.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 13,
+            "nodeName": "ear.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 14,
+            "nodeName": "jaw",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "tail_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "tail_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "tail_03",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "tail_04",
+            "path": "rotation"
+          }
+        ],
+        "name": "Run"
+      },
+      {
+        "animationIndex": 3,
+        "animationName": "Sprint",
+        "duration": 0.5,
+        "channels": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "front_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 15,
+            "nodeName": "head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 12,
+            "nodeName": "ear.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 13,
+            "nodeName": "ear.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 14,
+            "nodeName": "jaw",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "tail_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "tail_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "tail_03",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "tail_04",
+            "path": "rotation"
+          }
+        ],
+        "name": "Sprint"
+      },
+      {
+        "animationIndex": 4,
+        "animationName": "LookAround",
+        "duration": 3,
+        "channels": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "front_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 15,
+            "nodeName": "head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 12,
+            "nodeName": "ear.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 13,
+            "nodeName": "ear.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 14,
+            "nodeName": "jaw",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "tail_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "tail_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "tail_03",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "tail_04",
+            "path": "rotation"
+          }
+        ],
+        "name": "LookAround"
+      },
+      {
+        "animationIndex": 5,
+        "animationName": "Howl",
+        "duration": 3,
+        "channels": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "front_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 15,
+            "nodeName": "head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 12,
+            "nodeName": "ear.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 13,
+            "nodeName": "ear.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 14,
+            "nodeName": "jaw",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "tail_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "tail_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "tail_03",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "tail_04",
+            "path": "rotation"
+          }
+        ],
+        "name": "Howl"
+      },
+      {
+        "animationIndex": 6,
+        "animationName": "Alert",
+        "duration": 1,
+        "channels": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "front_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 15,
+            "nodeName": "head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 12,
+            "nodeName": "ear.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 13,
+            "nodeName": "ear.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 14,
+            "nodeName": "jaw",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "tail_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "tail_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "tail_03",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "tail_04",
+            "path": "rotation"
+          }
+        ],
+        "name": "Alert"
+      },
+      {
+        "animationIndex": 7,
+        "animationName": "Growl",
+        "duration": 2,
+        "channels": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "front_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 15,
+            "nodeName": "head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 12,
+            "nodeName": "ear.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 13,
+            "nodeName": "ear.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 14,
+            "nodeName": "jaw",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "tail_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "tail_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "tail_03",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "tail_04",
+            "path": "rotation"
+          }
+        ],
+        "name": "Growl"
+      },
+      {
+        "animationIndex": 8,
+        "animationName": "Bite",
+        "duration": 0.800000011920929,
+        "channels": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "front_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 15,
+            "nodeName": "head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 12,
+            "nodeName": "ear.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 13,
+            "nodeName": "ear.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 14,
+            "nodeName": "jaw",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "tail_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "tail_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "tail_03",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "tail_04",
+            "path": "rotation"
+          }
+        ],
+        "name": "Bite"
+      },
+      {
+        "animationIndex": 9,
+        "animationName": "Pounce",
+        "duration": 1.2000000476837158,
+        "channels": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "front_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 15,
+            "nodeName": "head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 12,
+            "nodeName": "ear.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 13,
+            "nodeName": "ear.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 14,
+            "nodeName": "jaw",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "tail_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "tail_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "tail_03",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "tail_04",
+            "path": "rotation"
+          }
+        ],
+        "name": "Pounce"
+      },
+      {
+        "animationIndex": 10,
+        "animationName": "Jump",
+        "duration": 1,
+        "channels": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "front_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 15,
+            "nodeName": "head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 12,
+            "nodeName": "ear.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 13,
+            "nodeName": "ear.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 14,
+            "nodeName": "jaw",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "tail_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "tail_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "tail_03",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "tail_04",
+            "path": "rotation"
+          }
+        ],
+        "name": "Jump"
+      },
+      {
+        "animationIndex": 11,
+        "animationName": "HitReaction",
+        "duration": 0.5,
+        "channels": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "front_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 15,
+            "nodeName": "head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 12,
+            "nodeName": "ear.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 13,
+            "nodeName": "ear.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 14,
+            "nodeName": "jaw",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "tail_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "tail_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "tail_03",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "tail_04",
+            "path": "rotation"
+          }
+        ],
+        "name": "HitReaction"
+      },
+      {
+        "animationIndex": 12,
+        "animationName": "Defeat",
+        "duration": 2,
+        "channels": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "front_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 15,
+            "nodeName": "head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 12,
+            "nodeName": "ear.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 13,
+            "nodeName": "ear.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 14,
+            "nodeName": "jaw",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "tail_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "tail_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "tail_03",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "tail_04",
+            "path": "rotation"
+          }
+        ],
+        "name": "Defeat"
+      },
+      {
+        "animationIndex": 13,
+        "animationName": "Sleep",
+        "duration": 5,
+        "channels": [
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "pelvis",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "hind_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "hind_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "hind_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 5,
+            "nodeName": "hind_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "hind_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "hind_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "spine_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "spine_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "front_upper_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "front_lower_leg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 6,
+            "nodeName": "front_paw.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 11,
+            "nodeName": "front_upper_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "front_lower_leg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "front_paw.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 15,
+            "nodeName": "head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 12,
+            "nodeName": "ear.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 13,
+            "nodeName": "ear.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 14,
+            "nodeName": "jaw",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "tail_01",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "tail_02",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "tail_03",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "tail_04",
+            "path": "rotation"
+          }
+        ],
+        "name": "Sleep"
+      }
+    ],
+    "warnings": []
+  }
+}
