@@ -1,0 +1,130 @@
+{
+  "modelPath": "wprefabs/fairy-gatehouse/assets/models/model-castle-gate/package/model.glb",
+  "sourceSha256": "45ad8831bd54a6c5a337aca8e173f51f25bc22a4714da26bed919d4b8797be2c",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "CastleGate"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "LeftDoorPivot"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "LeftDoor"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "LatchPivot"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "RightDoorPivot"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "RightDoor"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "Threshold"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "__optimized_merged_material_6"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "__optimized_merged_material_7"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "__optimized_merged_material_6"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "__optimized_merged_material_5"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "45ad8831bd54a6c5a337aca8e173f51f25bc22a4714da26bed919d4b8797be2c",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-76xQkC/0-mesh.png"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "views_checked": [
+    {
+      "name": "exterior",
+      "file": "wprefabs/fairy-gatehouse/docs/indoor/model-fairy-gatehouse/exterior-oblique.png",
+      "checks": "体量：双圆塔夹中央步道且塔高明显高于平台；拱门券石环与拱心石、两侧壁灯；塔身环带、拱窗暖光、蓝灰旗幔；上层平台铺装、正面石柱木栏与内侧矮护墙"
+    },
+    {
+      "name": "passage",
+      "file": "wprefabs/fairy-gatehouse/docs/indoor/model-fairy-gatehouse/passage-front.png",
+      "checks": "拱洞真实贯穿到后立面（尽头为开放门洞）；桶形拱顶与横向拱肋；吊灯、壁灯、通道旗幔、两侧石凳与木桶；石铺地与券石层次"
+    },
+    {
+      "name": "stair",
+      "file": "wprefabs/fairy-gatehouse/docs/indoor/model-fairy-gatehouse/stair-top.png",
+      "checks": "26 级细踏步连续（模型空间 0.141 级高 / 0.16 踏面，按 1.5 倍交付即 0.21 / 0.24）；楼梯井洞口收短后仍与平台齐平、可从洞口登出；洞口石护沿与木扶手、铁立柱"
+    }
+  ]
+}

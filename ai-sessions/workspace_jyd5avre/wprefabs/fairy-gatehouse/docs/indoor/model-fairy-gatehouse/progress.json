@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "prefabId": "fairy-gatehouse",
+  "resourceId": "model-fairy-gatehouse",
+  "request": "童话风中小型城堡门楼：双圆塔+中央拱门可穿过，内部拱廊与两侧小室，楼梯通向上层城墙平台，平台与塔顶有护墙垛口，浅米白砂岩+蓝灰旗幔点缀，入口完成面局部Y=0，正面朝+Z，适合放在道路入口。",
+  "budgetSeconds": 2400,
+  "startedAt": 1795683733142,
+  "stageStartedAt": 1795688010928,
+  "completed": [
+    {
+      "stage": "style",
+      "finishedAt": 1795683786034,
+      "elapsedSeconds": 52.892,
+      "note": "设计与入口约定已保存到 design.md：+Z 正面、Y=0 入口完成面、拱门 2.4x3.4、步道 3.6、塔顶 6.45、楼梯 20 级。"
+    },
+    {
+      "stage": "architecture",
+      "finishedAt": 1795684573857,
+      "elapsedSeconds": 787.823,
+      "note": "结构源码已完成：真实拱洞、桶形拱顶+拱肋、两侧房间与门洞、18级楼梯、楼梯井洞口、平台、护墙、双塔与垛口；已打包渲染确认。"
+    },
+    {
+      "stage": "regions",
+      "finishedAt": 1795684574126,
+      "elapsedSeconds": 0.269,
+      "note": "区域布局已保存：门前台基/主通道/左楼梯间/右守卫室/上层平台/塔顶，含通行关系与留白说明。"
+    },
+    {
+      "stage": "furnish",
+      "finishedAt": 1795686049696,
+      "elapsedSeconds": 0.297,
+      "note": "编码整理后重新打包并沿用同批三视图（几何与上一版一致）。"
+    },
+    {
+      "stage": "critic",
+      "finishedAt": 1795688010928,
+      "elapsedSeconds": 1961.232,
+      "note": "复核 ready：当前采集指纹 1f9a9b8e 已写入，楼梯与洞口关系、外观与通道均确认；1.5 倍交付步进列入 limitations。"
+    }
+  ],
+  "revisions": [
+    {
+      "stage": "furnish",
+      "at": 1795685410308,
+      "note": "为整体放大做准备：楼梯改为 26 级细踏步（模型空间 0.141/0.16，1.5 倍实例下为 0.21/0.24），楼梯井洞口相应收短，其余结构不变。",
+      "invalidated": [
+        "furnish",
+        "critic"
+      ]
+    },
+    {
+      "stage": "furnish",
+      "at": 1795686049399,
+      "note": "源码注释编码统一为纯 ASCII 并重新打包，几何未变；需重新采集并复核。",
+      "invalidated": [
+        "furnish",
+        "critic"
+      ]
+    }
+  ],
+  "capture": {
+    "sourceFingerprint": "4257fa84aa8f58664d425c8c6cc4fb6f4889174f7de64d8e32160a4e37f003f4",
+    "modelFingerprint": "47d93d5616716fd0d5a72405b359b8afddd13d7ec5aba7ba759a4ce7b2b81750",
+    "images": [
+      {
+        "file": "wprefabs/fairy-gatehouse/docs/indoor/model-fairy-gatehouse/exterior-oblique.png",
+        "fingerprint": "7bbea5ceeb2840cc3099b7af9b0f09b66c23a50621efadb9b0bc5a67f04a4b06"
+      },
+      {
+        "file": "wprefabs/fairy-gatehouse/docs/indoor/model-fairy-gatehouse/passage-front.png",
+        "fingerprint": "6d488d6541190d5e97411078a669ab204a4d03fe41d5b60e68fb7c6adccf90d2"
+      },
+      {
+        "file": "wprefabs/fairy-gatehouse/docs/indoor/model-fairy-gatehouse/stair-top.png",
+        "fingerprint": "7c2cd5f860bc835f37c57b035bda9baa530eb1c813a624a82acc0f6b66007e3c"
+      }
+    ]
+  },
+  "reviewStatus": "ready",
+  "reviewedCaptureFingerprint": "1f9a9b8e9f6b8d9ec2a5afaa6e43ded0f393b633cd3973af66bd787597bb8345"
+}

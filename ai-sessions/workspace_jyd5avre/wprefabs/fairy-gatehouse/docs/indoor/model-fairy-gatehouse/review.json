@@ -1,0 +1,32 @@
+{
+  "captureFingerprint": "1f9a9b8e9f6b8d9ec2a5afaa6e43ded0f393b633cd3973af66bd787597bb8345",
+  "status": "ready",
+  "summary": "本轮按三视图重新复核当前版本：外观体量、拱洞、券石与旗幔、平台与栏杆均与上一版一致；楼梯改为 26 级细踏步（模型空间级高 0.141 / 踏面 0.16），俯视图中踏步连续、楼梯井洞口相应收短并与平台齐平，洞口护沿与扶手仍在。以 1.5 倍实例交付时，级高 0.21 / 踏面 0.24，符合登顶需要。",
+  "issues": [
+    "门洞中段在无环境光的检查渲染中偏暗（仅保留极低自发光保底），实际观感受场景光源影响。",
+    "塔基花藤为小体量散点，远景偏碎。",
+    "守卫室位于拱洞侧后方，本次采图仍未直接拍到其内部，仅通过门洞几何与陈设坐标核对。"
+  ],
+  "views_checked": [
+    {
+      "file": "wprefabs/fairy-gatehouse/docs/indoor/model-fairy-gatehouse/exterior-oblique.png",
+      "name": "exterior",
+      "checks": "双塔+中央步道比例、券石环与拱心石、塔身环带与拱窗、旗幔、平台铺装、正面栏杆与内侧护墙与上一版一致"
+    },
+    {
+      "file": "wprefabs/fairy-gatehouse/docs/indoor/model-fairy-gatehouse/passage-front.png",
+      "name": "passage",
+      "checks": "拱洞贯穿（远端为开口）、桶形拱顶+拱肋、吊灯与壁灯、通道旗幔、石凳与木桶、石铺地；洞口厚度与券石层次成立"
+    },
+    {
+      "file": "wprefabs/fairy-gatehouse/docs/indoor/model-fairy-gatehouse/stair-top.png",
+      "name": "stair",
+      "checks": "俯视可见 26 级细踏步连续、楼梯井洞口收短且与平台面齐平、洞口护沿与扶手、平台铺装与栏杆"
+    }
+  ],
+  "limitations": [
+    "角色碰撞、步进高度、爬梯与防坠未运行验证；交付实例为 1.5 倍缩放，级高 0.21，需要在运行时确认可正常步进。",
+    "塔顶平台（模型空间 Y 5.40，实例 8.10）无通路，属纯视觉体量。",
+    "拱洞中段照明依赖运行场景的环境光与光源。"
+  ]
+}

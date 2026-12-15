@@ -1,0 +1,232 @@
+{
+  "modelPath": "wprefabs/fairy-gatehouse/assets/models/model-fairy-gatehouse/package/model.glb",
+  "sourceSha256": "d19fe701d5ae919feb847e7cb53cd1c7e3bb6731b31f448217a926470b920f54",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "FairyGatehouse"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "Plinth"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "Floors"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "Facades"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "Partitions"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "Vault"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "Stairwell"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "GuardRoom"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "GuardBenchSeat"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "Towers"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "TowerLeft"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "TowerLeftWindow1"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "TowerLeftWindow2"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "TowerLeftWindow3"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "TowerRight"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "TowerRightWindow1"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "TowerRightWindow2"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "TowerRightWindow3"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "WallWalk"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "WalkLantern1"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "WalkLantern2"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "ArchDetails"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "Fixtures"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "FacadeLantern1"
+    },
+    {
+      "nodeIndex": 24,
+      "name": "FacadeLantern2"
+    },
+    {
+      "nodeIndex": 25,
+      "name": "PassageLantern1"
+    },
+    {
+      "nodeIndex": 26,
+      "name": "PassageLantern2"
+    },
+    {
+      "nodeIndex": 27,
+      "name": "GuardLantern"
+    },
+    {
+      "nodeIndex": 28,
+      "name": "BannerTowerLeft"
+    },
+    {
+      "nodeIndex": 29,
+      "name": "BannerTowerRight"
+    },
+    {
+      "nodeIndex": 30,
+      "name": "PassageBannerLeftA"
+    },
+    {
+      "nodeIndex": 31,
+      "name": "PassageBannerLeftB"
+    },
+    {
+      "nodeIndex": 32,
+      "name": "PassageBannerRightA"
+    },
+    {
+      "nodeIndex": 33,
+      "name": "PassageBannerRightB"
+    },
+    {
+      "nodeIndex": 34,
+      "name": "Props"
+    },
+    {
+      "nodeIndex": 35,
+      "name": "Plants"
+    },
+    {
+      "nodeIndex": 36,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 37,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 38,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 39,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 40,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 41,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 42,
+      "name": "__optimized_merged_material_6"
+    },
+    {
+      "nodeIndex": 43,
+      "name": "__optimized_merged_material_7"
+    },
+    {
+      "nodeIndex": 44,
+      "name": "__optimized_merged_material_8"
+    },
+    {
+      "nodeIndex": 45,
+      "name": "__optimized_merged_material_9"
+    },
+    {
+      "nodeIndex": 46,
+      "name": "__optimized_merged_material_10"
+    },
+    {
+      "nodeIndex": 47,
+      "name": "__optimized_merged_material_11"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "d19fe701d5ae919feb847e7cb53cd1c7e3bb6731b31f448217a926470b920f54",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "oblique",
+    "+Y"
+  ],
+  "renderOptions": {
+    "views": [
+      "oblique",
+      "+Y"
+    ],
+    "focus": {
+      "center": [
+        0,
+        3.2,
+        0
+      ],
+      "radius": 9
+    }
+  },
+  "framing": "Fixed model-space focus; inspect the full model separately.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-dwa0YJ/0-mesh.png"
+    }
+  ]
+}
