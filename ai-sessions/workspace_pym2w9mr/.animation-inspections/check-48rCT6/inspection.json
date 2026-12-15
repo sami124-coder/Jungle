@@ -1,0 +1,1126 @@
+{
+  "modelPath": "wprefabs/fairy-main-castle/assets/models/model-main-castle/package/model.glb",
+  "sourceSha256": "0f97090003f24f2fa70b600ddacd3d1e079295a4f1d84973901fd53873b5a485",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "FairyMainCastle"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "Structure"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "Foundation"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "KeepWalls"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "KeepFrontWall"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "BalconyDoor"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "FrontL2WindowW"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "FrontL2WindowE"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "FrontL3Window"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "FrontL3WindowW"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "FrontL3WindowE"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "FrontL1WindowW"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "FrontL1WindowE"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "KeepFrontWall_DoorTrim0"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "KeepBackWall"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "BackL2WindowW"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "BackL2WindowE"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "BackL3WindowW"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "BackL3WindowE"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "KeepWestWall"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "WestL2Door"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "WestRampartDoor"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "WestL3WindowA"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "WestL3WindowB"
+    },
+    {
+      "nodeIndex": 24,
+      "name": "KeepWestWall_DoorTrim0"
+    },
+    {
+      "nodeIndex": 25,
+      "name": "KeepEastWall"
+    },
+    {
+      "nodeIndex": 26,
+      "name": "EastL2Door"
+    },
+    {
+      "nodeIndex": 27,
+      "name": "EastRampartDoor"
+    },
+    {
+      "nodeIndex": 28,
+      "name": "EastL3WindowA"
+    },
+    {
+      "nodeIndex": 29,
+      "name": "EastL3WindowB"
+    },
+    {
+      "nodeIndex": 30,
+      "name": "KeepEastWall_DoorTrim0"
+    },
+    {
+      "nodeIndex": 31,
+      "name": "WingWalls"
+    },
+    {
+      "nodeIndex": 32,
+      "name": "WingWestOuter"
+    },
+    {
+      "nodeIndex": 33,
+      "name": "WWOutL1A"
+    },
+    {
+      "nodeIndex": 34,
+      "name": "WWOutL1B"
+    },
+    {
+      "nodeIndex": 35,
+      "name": "WWOutL2A"
+    },
+    {
+      "nodeIndex": 36,
+      "name": "WWOutL2B"
+    },
+    {
+      "nodeIndex": 37,
+      "name": "WWOutL2C"
+    },
+    {
+      "nodeIndex": 38,
+      "name": "WingEastOuter"
+    },
+    {
+      "nodeIndex": 39,
+      "name": "WEOutL1A"
+    },
+    {
+      "nodeIndex": 40,
+      "name": "WEOutL1B"
+    },
+    {
+      "nodeIndex": 41,
+      "name": "WEOutL2A"
+    },
+    {
+      "nodeIndex": 42,
+      "name": "WEOutL2B"
+    },
+    {
+      "nodeIndex": 43,
+      "name": "WEOutL2C"
+    },
+    {
+      "nodeIndex": 44,
+      "name": "WingFrontWest"
+    },
+    {
+      "nodeIndex": 45,
+      "name": "WingFrontEast"
+    },
+    {
+      "nodeIndex": 46,
+      "name": "WingBackWest"
+    },
+    {
+      "nodeIndex": 47,
+      "name": "WingBackEast"
+    },
+    {
+      "nodeIndex": 48,
+      "name": "Gatehouse"
+    },
+    {
+      "nodeIndex": 49,
+      "name": "GateFrontWall"
+    },
+    {
+      "nodeIndex": 50,
+      "name": "GateWinLowW"
+    },
+    {
+      "nodeIndex": 51,
+      "name": "GateWinLowE"
+    },
+    {
+      "nodeIndex": 52,
+      "name": "GateFrontWall_DoorTrim0"
+    },
+    {
+      "nodeIndex": 53,
+      "name": "GateBalconyFront"
+    },
+    {
+      "nodeIndex": 54,
+      "name": "GateBalconyWest"
+    },
+    {
+      "nodeIndex": 55,
+      "name": "GateBalconyEast"
+    },
+    {
+      "nodeIndex": 56,
+      "name": "GateBalconyUrnW"
+    },
+    {
+      "nodeIndex": 57,
+      "name": "GateBalconyUrnE"
+    },
+    {
+      "nodeIndex": 58,
+      "name": "GateTurretWindowW"
+    },
+    {
+      "nodeIndex": 59,
+      "name": "GateTurretWindowE"
+    },
+    {
+      "nodeIndex": 60,
+      "name": "GateDoorLeafW"
+    },
+    {
+      "nodeIndex": 61,
+      "name": "GateDoorLeafE"
+    },
+    {
+      "nodeIndex": 62,
+      "name": "Towers"
+    },
+    {
+      "nodeIndex": 63,
+      "name": "FrontTowerWest_DoorL2"
+    },
+    {
+      "nodeIndex": 64,
+      "name": "FrontTowerWest_DoorTop"
+    },
+    {
+      "nodeIndex": 65,
+      "name": "FrontTowerWest_Flag"
+    },
+    {
+      "nodeIndex": 66,
+      "name": "FrontTowerWest_Win0_0"
+    },
+    {
+      "nodeIndex": 67,
+      "name": "FrontTowerWest_Win0_1"
+    },
+    {
+      "nodeIndex": 68,
+      "name": "FrontTowerWest_Win1_0"
+    },
+    {
+      "nodeIndex": 69,
+      "name": "FrontTowerWest_Win1_1"
+    },
+    {
+      "nodeIndex": 70,
+      "name": "FrontTowerWest_Win2_0"
+    },
+    {
+      "nodeIndex": 71,
+      "name": "FrontTowerWest_Win2_1"
+    },
+    {
+      "nodeIndex": 72,
+      "name": "FrontTowerWest_Win3_0"
+    },
+    {
+      "nodeIndex": 73,
+      "name": "FrontTowerWest_Win3_1"
+    },
+    {
+      "nodeIndex": 74,
+      "name": "FrontTowerEast_Flag"
+    },
+    {
+      "nodeIndex": 75,
+      "name": "FrontTowerEast_Win0_0"
+    },
+    {
+      "nodeIndex": 76,
+      "name": "FrontTowerEast_Win0_1"
+    },
+    {
+      "nodeIndex": 77,
+      "name": "FrontTowerEast_Win1_0"
+    },
+    {
+      "nodeIndex": 78,
+      "name": "FrontTowerEast_Win1_1"
+    },
+    {
+      "nodeIndex": 79,
+      "name": "FrontTowerEast_Win2_0"
+    },
+    {
+      "nodeIndex": 80,
+      "name": "FrontTowerEast_Win2_1"
+    },
+    {
+      "nodeIndex": 81,
+      "name": "FrontTowerEast_Win3_0"
+    },
+    {
+      "nodeIndex": 82,
+      "name": "FrontTowerEast_Win3_1"
+    },
+    {
+      "nodeIndex": 83,
+      "name": "RearTowerWest_Flag"
+    },
+    {
+      "nodeIndex": 84,
+      "name": "RearTowerWest_Win0_0"
+    },
+    {
+      "nodeIndex": 85,
+      "name": "RearTowerWest_Win0_1"
+    },
+    {
+      "nodeIndex": 86,
+      "name": "RearTowerWest_Win1_0"
+    },
+    {
+      "nodeIndex": 87,
+      "name": "RearTowerWest_Win1_1"
+    },
+    {
+      "nodeIndex": 88,
+      "name": "RearTowerWest_Win2_0"
+    },
+    {
+      "nodeIndex": 89,
+      "name": "RearTowerWest_Win2_1"
+    },
+    {
+      "nodeIndex": 90,
+      "name": "RearTowerEast_Flag"
+    },
+    {
+      "nodeIndex": 91,
+      "name": "RearTowerEast_Win0_0"
+    },
+    {
+      "nodeIndex": 92,
+      "name": "RearTowerEast_Win0_1"
+    },
+    {
+      "nodeIndex": 93,
+      "name": "RearTowerEast_Win1_0"
+    },
+    {
+      "nodeIndex": 94,
+      "name": "RearTowerEast_Win1_1"
+    },
+    {
+      "nodeIndex": 95,
+      "name": "RearTowerEast_Win2_0"
+    },
+    {
+      "nodeIndex": 96,
+      "name": "RearTowerEast_Win2_1"
+    },
+    {
+      "nodeIndex": 97,
+      "name": "Roofs"
+    },
+    {
+      "nodeIndex": 98,
+      "name": "RoseBackFleur"
+    },
+    {
+      "nodeIndex": 99,
+      "name": "RoseFleur"
+    },
+    {
+      "nodeIndex": 100,
+      "name": "GableFleur"
+    },
+    {
+      "nodeIndex": 101,
+      "name": "Dormer0"
+    },
+    {
+      "nodeIndex": 102,
+      "name": "Dormer1"
+    },
+    {
+      "nodeIndex": 103,
+      "name": "Ramparts"
+    },
+    {
+      "nodeIndex": 104,
+      "name": "RampartWestOuter"
+    },
+    {
+      "nodeIndex": 105,
+      "name": "RampartEastOuter"
+    },
+    {
+      "nodeIndex": 106,
+      "name": "RampartWestFront"
+    },
+    {
+      "nodeIndex": 107,
+      "name": "RampartEastFront"
+    },
+    {
+      "nodeIndex": 108,
+      "name": "RampartWestBack"
+    },
+    {
+      "nodeIndex": 109,
+      "name": "RampartEastBack"
+    },
+    {
+      "nodeIndex": 110,
+      "name": "RampartUrnW"
+    },
+    {
+      "nodeIndex": 111,
+      "name": "RampartFlagW"
+    },
+    {
+      "nodeIndex": 112,
+      "name": "RampartUrnE"
+    },
+    {
+      "nodeIndex": 113,
+      "name": "RampartFlagE"
+    },
+    {
+      "nodeIndex": 114,
+      "name": "Terrace"
+    },
+    {
+      "nodeIndex": 115,
+      "name": "TerraceWest"
+    },
+    {
+      "nodeIndex": 116,
+      "name": "TerraceEast"
+    },
+    {
+      "nodeIndex": 117,
+      "name": "TerraceFrontW"
+    },
+    {
+      "nodeIndex": 118,
+      "name": "TerraceFrontE"
+    },
+    {
+      "nodeIndex": 119,
+      "name": "TerraceUrnW"
+    },
+    {
+      "nodeIndex": 120,
+      "name": "TerraceUrnE"
+    },
+    {
+      "nodeIndex": 121,
+      "name": "FacadeTrim"
+    },
+    {
+      "nodeIndex": 122,
+      "name": "BalconyDoorLeafW"
+    },
+    {
+      "nodeIndex": 123,
+      "name": "BalconyDoorLeafE"
+    },
+    {
+      "nodeIndex": 124,
+      "name": "Interior"
+    },
+    {
+      "nodeIndex": 125,
+      "name": "L2Floor"
+    },
+    {
+      "nodeIndex": 126,
+      "name": "L3Floor"
+    },
+    {
+      "nodeIndex": 127,
+      "name": "SpiralStair"
+    },
+    {
+      "nodeIndex": 128,
+      "name": "GrandStair"
+    },
+    {
+      "nodeIndex": 129,
+      "name": "Gallery"
+    },
+    {
+      "nodeIndex": 130,
+      "name": "GalleryVoidBack"
+    },
+    {
+      "nodeIndex": 131,
+      "name": "GalleryVoidWest"
+    },
+    {
+      "nodeIndex": 132,
+      "name": "GalleryVoidEast"
+    },
+    {
+      "nodeIndex": 133,
+      "name": "GalleryVoidFront"
+    },
+    {
+      "nodeIndex": 134,
+      "name": "StairWellFront"
+    },
+    {
+      "nodeIndex": 135,
+      "name": "StairWellEast"
+    },
+    {
+      "nodeIndex": 136,
+      "name": "InteriorTrim"
+    },
+    {
+      "nodeIndex": 137,
+      "name": "L3Partition"
+    },
+    {
+      "nodeIndex": 138,
+      "name": "L3Partition_DoorTrim0"
+    },
+    {
+      "nodeIndex": 139,
+      "name": "Furnishing"
+    },
+    {
+      "nodeIndex": 140,
+      "name": "GreatHallDecor"
+    },
+    {
+      "nodeIndex": 141,
+      "name": "HallBannerW1"
+    },
+    {
+      "nodeIndex": 142,
+      "name": "HallBannerW1_Fleur"
+    },
+    {
+      "nodeIndex": 143,
+      "name": "HallBannerW2"
+    },
+    {
+      "nodeIndex": 144,
+      "name": "HallBannerW2_Fleur"
+    },
+    {
+      "nodeIndex": 145,
+      "name": "HallBannerE1"
+    },
+    {
+      "nodeIndex": 146,
+      "name": "HallBannerE1_Fleur"
+    },
+    {
+      "nodeIndex": 147,
+      "name": "HallBannerE2"
+    },
+    {
+      "nodeIndex": 148,
+      "name": "HallBannerE2_Fleur"
+    },
+    {
+      "nodeIndex": 149,
+      "name": "HallUrnW"
+    },
+    {
+      "nodeIndex": 150,
+      "name": "HallUrnE"
+    },
+    {
+      "nodeIndex": 151,
+      "name": "HallBenchW"
+    },
+    {
+      "nodeIndex": 152,
+      "name": "HallBenchW_Seat"
+    },
+    {
+      "nodeIndex": 153,
+      "name": "HallBenchE"
+    },
+    {
+      "nodeIndex": 154,
+      "name": "HallBenchE_Seat"
+    },
+    {
+      "nodeIndex": 155,
+      "name": "HallCarpet"
+    },
+    {
+      "nodeIndex": 156,
+      "name": "Library"
+    },
+    {
+      "nodeIndex": 157,
+      "name": "LibraryRug"
+    },
+    {
+      "nodeIndex": 158,
+      "name": "LibraryTable"
+    },
+    {
+      "nodeIndex": 159,
+      "name": "LibraryChairA"
+    },
+    {
+      "nodeIndex": 160,
+      "name": "LibraryChairA_Seat"
+    },
+    {
+      "nodeIndex": 161,
+      "name": "LibraryChairA_SeatTrim"
+    },
+    {
+      "nodeIndex": 162,
+      "name": "LibraryChairB"
+    },
+    {
+      "nodeIndex": 163,
+      "name": "LibraryChairB_Seat"
+    },
+    {
+      "nodeIndex": 164,
+      "name": "LibraryChairB_SeatTrim"
+    },
+    {
+      "nodeIndex": 165,
+      "name": "LibraryChairC"
+    },
+    {
+      "nodeIndex": 166,
+      "name": "LibraryChairC_Seat"
+    },
+    {
+      "nodeIndex": 167,
+      "name": "LibraryChairC_SeatTrim"
+    },
+    {
+      "nodeIndex": 168,
+      "name": "LibraryChairD"
+    },
+    {
+      "nodeIndex": 169,
+      "name": "LibraryChairD_Seat"
+    },
+    {
+      "nodeIndex": 170,
+      "name": "LibraryChairD_SeatTrim"
+    },
+    {
+      "nodeIndex": 171,
+      "name": "LibraryShelfA"
+    },
+    {
+      "nodeIndex": 172,
+      "name": "LibraryShelfB"
+    },
+    {
+      "nodeIndex": 173,
+      "name": "LibraryShelfC"
+    },
+    {
+      "nodeIndex": 174,
+      "name": "LibraryGlobe"
+    },
+    {
+      "nodeIndex": 175,
+      "name": "LibraryCurtainA"
+    },
+    {
+      "nodeIndex": 176,
+      "name": "LibraryCurtainB"
+    },
+    {
+      "nodeIndex": 177,
+      "name": "LibrarySideTable"
+    },
+    {
+      "nodeIndex": 178,
+      "name": "Lounge"
+    },
+    {
+      "nodeIndex": 179,
+      "name": "LoungeRug"
+    },
+    {
+      "nodeIndex": 180,
+      "name": "LoungeFireplace"
+    },
+    {
+      "nodeIndex": 181,
+      "name": "LoungeSofa"
+    },
+    {
+      "nodeIndex": 182,
+      "name": "LoungeSofa_Seat"
+    },
+    {
+      "nodeIndex": 183,
+      "name": "LoungeChairA"
+    },
+    {
+      "nodeIndex": 184,
+      "name": "LoungeChairA_Seat"
+    },
+    {
+      "nodeIndex": 185,
+      "name": "LoungeChairB"
+    },
+    {
+      "nodeIndex": 186,
+      "name": "LoungeChairB_Seat"
+    },
+    {
+      "nodeIndex": 187,
+      "name": "LoungeLowTable"
+    },
+    {
+      "nodeIndex": 188,
+      "name": "LoungeSideboard"
+    },
+    {
+      "nodeIndex": 189,
+      "name": "LoungeCurtainA"
+    },
+    {
+      "nodeIndex": 190,
+      "name": "Storage"
+    },
+    {
+      "nodeIndex": 191,
+      "name": "CrateA"
+    },
+    {
+      "nodeIndex": 192,
+      "name": "CrateB"
+    },
+    {
+      "nodeIndex": 193,
+      "name": "CrateC"
+    },
+    {
+      "nodeIndex": 194,
+      "name": "BarrelA"
+    },
+    {
+      "nodeIndex": 195,
+      "name": "BarrelB"
+    },
+    {
+      "nodeIndex": 196,
+      "name": "BarrelC"
+    },
+    {
+      "nodeIndex": 197,
+      "name": "GuardRoom"
+    },
+    {
+      "nodeIndex": 198,
+      "name": "GuardTable"
+    },
+    {
+      "nodeIndex": 199,
+      "name": "GuardBenchA"
+    },
+    {
+      "nodeIndex": 200,
+      "name": "GuardBenchA_Seat"
+    },
+    {
+      "nodeIndex": 201,
+      "name": "GuardBenchB"
+    },
+    {
+      "nodeIndex": 202,
+      "name": "GuardBenchB_Seat"
+    },
+    {
+      "nodeIndex": 203,
+      "name": "GuardChair"
+    },
+    {
+      "nodeIndex": 204,
+      "name": "GuardChair_Seat"
+    },
+    {
+      "nodeIndex": 205,
+      "name": "GuardChair_SeatTrim"
+    },
+    {
+      "nodeIndex": 206,
+      "name": "GuardRack"
+    },
+    {
+      "nodeIndex": 207,
+      "name": "GuardCrateA"
+    },
+    {
+      "nodeIndex": 208,
+      "name": "GuardCrateB"
+    },
+    {
+      "nodeIndex": 209,
+      "name": "GuardBarrel"
+    },
+    {
+      "nodeIndex": 210,
+      "name": "Solar"
+    },
+    {
+      "nodeIndex": 211,
+      "name": "SolarRug"
+    },
+    {
+      "nodeIndex": 212,
+      "name": "SolarTable"
+    },
+    {
+      "nodeIndex": 213,
+      "name": "SolarChairA"
+    },
+    {
+      "nodeIndex": 214,
+      "name": "SolarChairA_Seat"
+    },
+    {
+      "nodeIndex": 215,
+      "name": "SolarChairA_SeatTrim"
+    },
+    {
+      "nodeIndex": 216,
+      "name": "SolarChairB"
+    },
+    {
+      "nodeIndex": 217,
+      "name": "SolarChairB_Seat"
+    },
+    {
+      "nodeIndex": 218,
+      "name": "SolarChairB_SeatTrim"
+    },
+    {
+      "nodeIndex": 219,
+      "name": "SolarChairC"
+    },
+    {
+      "nodeIndex": 220,
+      "name": "SolarChairC_Seat"
+    },
+    {
+      "nodeIndex": 221,
+      "name": "SolarChairC_SeatTrim"
+    },
+    {
+      "nodeIndex": 222,
+      "name": "SolarChairD"
+    },
+    {
+      "nodeIndex": 223,
+      "name": "SolarChairD_Seat"
+    },
+    {
+      "nodeIndex": 224,
+      "name": "SolarChairD_SeatTrim"
+    },
+    {
+      "nodeIndex": 225,
+      "name": "SolarChairE"
+    },
+    {
+      "nodeIndex": 226,
+      "name": "SolarChairE_Seat"
+    },
+    {
+      "nodeIndex": 227,
+      "name": "SolarChairE_SeatTrim"
+    },
+    {
+      "nodeIndex": 228,
+      "name": "SolarChairF"
+    },
+    {
+      "nodeIndex": 229,
+      "name": "SolarChairF_Seat"
+    },
+    {
+      "nodeIndex": 230,
+      "name": "SolarChairF_SeatTrim"
+    },
+    {
+      "nodeIndex": 231,
+      "name": "SolarBannerW"
+    },
+    {
+      "nodeIndex": 232,
+      "name": "SolarBannerW_Fleur"
+    },
+    {
+      "nodeIndex": 233,
+      "name": "SolarBannerE"
+    },
+    {
+      "nodeIndex": 234,
+      "name": "SolarBannerE_Fleur"
+    },
+    {
+      "nodeIndex": 235,
+      "name": "SolarSideboard"
+    },
+    {
+      "nodeIndex": 236,
+      "name": "Study"
+    },
+    {
+      "nodeIndex": 237,
+      "name": "StudyRug"
+    },
+    {
+      "nodeIndex": 238,
+      "name": "StudyDesk"
+    },
+    {
+      "nodeIndex": 239,
+      "name": "StudyChair"
+    },
+    {
+      "nodeIndex": 240,
+      "name": "StudyChair_Seat"
+    },
+    {
+      "nodeIndex": 241,
+      "name": "StudyChair_SeatTrim"
+    },
+    {
+      "nodeIndex": 242,
+      "name": "StudyShelfA"
+    },
+    {
+      "nodeIndex": 243,
+      "name": "StudyShelfB"
+    },
+    {
+      "nodeIndex": 244,
+      "name": "StudyShelfC"
+    },
+    {
+      "nodeIndex": 245,
+      "name": "StudyGlobe"
+    },
+    {
+      "nodeIndex": 246,
+      "name": "Decor"
+    },
+    {
+      "nodeIndex": 247,
+      "name": "GateBannerW"
+    },
+    {
+      "nodeIndex": 248,
+      "name": "GateBannerW_Fleur"
+    },
+    {
+      "nodeIndex": 249,
+      "name": "GateBannerE"
+    },
+    {
+      "nodeIndex": 250,
+      "name": "GateBannerE_Fleur"
+    },
+    {
+      "nodeIndex": 251,
+      "name": "GateCrest"
+    },
+    {
+      "nodeIndex": 252,
+      "name": "GateCrest_Fleur"
+    },
+    {
+      "nodeIndex": 253,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 254,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 255,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 256,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 257,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 258,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 259,
+      "name": "__optimized_merged_material_6"
+    },
+    {
+      "nodeIndex": 260,
+      "name": "__optimized_merged_material_7"
+    },
+    {
+      "nodeIndex": 261,
+      "name": "__optimized_merged_material_8"
+    },
+    {
+      "nodeIndex": 262,
+      "name": "__optimized_merged_material_9"
+    },
+    {
+      "nodeIndex": 263,
+      "name": "__optimized_merged_material_10"
+    },
+    {
+      "nodeIndex": 264,
+      "name": "__optimized_merged_material_11"
+    },
+    {
+      "nodeIndex": 265,
+      "name": "__optimized_merged_material_12"
+    },
+    {
+      "nodeIndex": 266,
+      "name": "__optimized_merged_material_13"
+    },
+    {
+      "nodeIndex": 267,
+      "name": "__optimized_merged_material_14"
+    },
+    {
+      "nodeIndex": 268,
+      "name": "__optimized_merged_material_15"
+    },
+    {
+      "nodeIndex": 269,
+      "name": "__optimized_merged_material_16"
+    },
+    {
+      "nodeIndex": 270,
+      "name": "__optimized_merged_material_17"
+    },
+    {
+      "nodeIndex": 271,
+      "name": "__optimized_merged_material_18"
+    },
+    {
+      "nodeIndex": 272,
+      "name": "__optimized_merged_material_19"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "0f97090003f24f2fa70b600ddacd3d1e079295a4f1d84973901fd53873b5a485",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-48rCT6/0-mesh.png"
+    }
+  ]
+}

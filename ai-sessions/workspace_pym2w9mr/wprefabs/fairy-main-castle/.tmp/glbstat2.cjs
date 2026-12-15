@@ -1,0 +1,20 @@
+﻿const fs = require('fs');
+const buf = fs.readFileSync('wprefabs/fairy-main-castle/assets/models/model-main-castle/package/model.glb');
+const jsonLen = buf.readUInt32LE(12);
+const json = JSON.parse(buf.slice(20, 20 + jsonLen).toString('utf8'));
+console.log('json bytes', jsonLen, 'bin bytes', buf.length - 20 - jsonLen);
+console.log('images', (json.images||[]).length, 'textures', (json.textures||[]).length, 'animations', (json.animations||[]).length);
+const accByType = {};
+let totalBytes = 0;
+(json.accessors||[]).forEach((a, i) => {
+  const bv = json.bufferViews[a.bufferView];
+  const key = a.componentType + '/' + a.type + '/' + (a.normalized ? 'n' : '');
+  accByType[key] = accByType[key] || { count: 0, bytes: 0, accessors: 0 };
+  accByType[key].count += a.count;
+  accByType[key].bytes += bv ? bv.byteLength : 0;
+  accByType[key].accessors += 1;
+});
+console.log(accByType);
+console.log('total bufferView bytes', (json.bufferViews||[]).reduce((s,b)=>s+b.byteLength,0));
+console.log('attrs per prim:', Object.keys(json.meshes[0].primitives[0].attributes));
+console.log('extensionsUsed', json.extensionsUsed);

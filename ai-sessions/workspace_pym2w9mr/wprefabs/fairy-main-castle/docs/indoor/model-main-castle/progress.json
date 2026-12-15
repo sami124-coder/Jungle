@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "prefabId": "fairy-main-castle",
+  "resourceId": "model-main-castle",
+  "request": "Large enterable fairy-tale main castle: cream stone walls, blue-grey conical roofs, gothic arched windows, round towers + central keep + battlements; front main entrance; multi-level interior with great hall, gallery, rooms; grand staircase and tower spiral stair; walkable ramparts; balconies, platforms, railings. Reference image: upload/references/fc98fc3820d3879b.png",
+  "budgetSeconds": 5400,
+  "startedAt": 1795700942439,
+  "stageStartedAt": 1795700942439,
+  "completed": [],
+  "revisions": []
+}
