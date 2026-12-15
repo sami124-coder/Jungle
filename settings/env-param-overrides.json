@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "overrides": {
+    "official": {
+      "env_dusk": {
+        "params": {
+          "skyboxTextureUri": {
+            "type": "cubeimage",
+            "uri": "hamlet-ugc/aigc_editor/MarsWorld_sky01_Sunset01.tga"
+          },
+          "skyboxRotationX": 0,
+          "skyboxRotationY": 270,
+          "skyboxRotationZ": 0,
+          "flareEnable": true,
+          "flareAsset": 3,
+          "mainLightColor": "#ffbf85",
+          "mainLightStrength": 2.75,
+          "mainLightPitch": 23.72,
+          "mainLightYaw": 115,
+          "shadowStrength": 1,
+          "characterAmbientEnable": true,
+          "characterAmbient": "#c58083",
+          "enableCharacterLight": true,
+          "characterLightColor": "#FFEEE1",
+          "characterStrenght": 3.4,
+          "characterPitch": 26.04,
+          "characterYaw": 99,
+          "characterCubemapEnable": true,
+          "reflectionTextureUri": {
+            "type": "cubeimage",
+            "uri": "hamlet-ugc/aigc_editor/MarsWorld_sky01_Sunset01.tga"
+          },
+          "fogEnable": true,
+          "fogColor": "#f3b891",
+          "startFog": 30,
+          "endFog": 700,
+          "enablePostProcess": true,
+          "bloomEnabled": true,
+          "bloomColor": "#FFFFFF",
+          "bloomThreshold": 1.1,
+          "bloomIntensity": 0.5,
+          "bloomScatter": 0.7,
+          "vignette": true,
+          "vignetteColor": "#24110B",
+          "vignetteAmount": 0.147,
+          "vignetteSoftness": 0.399,
+          "flarePitch": 165,
+          "flareCustomPosition": true,
+          "flareYaw": -63,
+          "weatherEffectEnable": false,
+          "weatherParticleType": 1,
+          "weatherParticleColor": "#FFFFFF",
+          "weatherIntensity": 1,
+          "weatherFallSpeed": 1,
+          "weatherTiltAngle": 0,
+          "weatherParticleSize": 1,
+          "weatherDynamicChangeEnable": false,
+          "weatherParticleSizeRange": [
+            1,
+            1.5
+          ],
+          "weatherIntensityRange": [
+            1,
+            1.5
+          ],
+          "weatherDynamicTransitionDurationRange": [
+            3,
+            10
+          ],
+          "weatherDynamicHoldDurationRange": [
+            5,
+            20
+          ],
+          "weatherFallSpeedRange": [
+            1,
+            1.5
+          ]
+        },
+        "updatedAt": 1788229817594
+      }
+    },
+    "user": {}
+  }
+}

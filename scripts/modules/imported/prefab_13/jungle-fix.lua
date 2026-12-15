@@ -1,0 +1,311 @@
+---@id 26b1676b-0700-4dd1-9992-9e07eb9c5c9d
+---@referenceName jungle-fix.lua
+-- 修正出生/重生与隐形空气墙，并记录角色抖动数据；只影响运行时，可整组移除
+---@displayName 丛林移动与重生修正
+
+local UnityEngine = CS.UnityEngine
+local Vector3 = CS.UnityEngine.Vector3
+local Time = CS.UnityEngine.Time
+local DouyinActorService = CS.DouyinActorService
+local Logger = require("official.core.logger")
+
+local logger = Logger.create("jungle-fix")
+
+local SAFE_X = 128.0
+local SAFE_Z = 116.0
+local SAFE_Y_FALLBACK = 35.4
+local BAD_SPAWN_X = 16.0
+local BAD_SPAWN_Z = 16.0
+local BAD_SPAWN_Y = 100.0
+local RESPAWN_HEIGHT = -100
+
+local actor = nil
+local actorOffset = -0.28
+local lastTeleportAt = -100
+local lastLogAt = -100
+local respawnCount = 0
+local worldRootFixes = 0
+local airWallFixed = false
+local airWallCount = 0
+local worldRootAttempts = 0
+local lastPos = nil
+local maxFrameDelta = 0
+local maxVisualDelta = 0
+local visual = nil
+local lastVisualPos = nil
+local lastRepairAt = -100
+
+local function safePosition()
+  local y = SAFE_Y_FALLBACK
+  local ok, terrain = pcall(function()
+    return UnityEngine.Terrain.activeTerrain
+  end)
+  if ok and terrain ~= nil then
+    local okHeight, height = pcall(function()
+      return terrain:SampleHeight(Vector3(SAFE_X, 0, SAFE_Z))
+    end)
+    if okHeight and type(height) == "number" then
+      y = height + terrain.transform.position.y + actorOffset
+    end
+  end
+  return Vector3(SAFE_X, y, SAFE_Z)
+end
+
+local function resolveActor()
+  if actor ~= nil then
+    return actor
+  end
+  local localActor = DouyinActorService.GetLocalActor()
+  if localActor ~= nil and localActor.isLocal then
+    actor = localActor
+    local ok, collider = pcall(function()
+      return actor.gameObject:GetComponent(typeof(UnityEngine.Collider))
+    end)
+    if ok and collider ~= nil then
+      local okBounds, bounds = pcall(function()
+        return collider.bounds
+      end)
+      if okBounds and bounds ~= nil then
+        actorOffset = actor.position.y - bounds.min.y
+      end
+    end
+    return actor
+  end
+  return nil
+end
+
+local function fixWorldRoot()
+  worldRootAttempts = worldRootAttempts + 1
+  local ok, roots = pcall(function()
+    return UnityEngine.Resources.FindObjectsOfTypeAll(typeof(CS.DouyinWorldRoot))
+  end)
+  if not ok or roots == nil then
+    return false
+  end
+  local fixed = 0
+  for index = 0, roots.Length - 1 do
+    local root = roots[index]
+    if root ~= nil then
+      local target = safePosition()
+      pcall(function()
+        root.RespawnHeighY = RESPAWN_HEIGHT
+      end)
+      pcall(function()
+        root.RespawnHeightY = RESPAWN_HEIGHT
+      end)
+      pcall(function()
+        local field = root:GetType():GetField("RespawnHeighY")
+          or root:GetType():GetField("RespawnHeightY")
+        if field ~= nil then
+          field:SetValue(root, RESPAWN_HEIGHT)
+        end
+      end)
+      pcall(function()
+        local spawns = root.Spawns
+        if spawns ~= nil then
+          for spawnIndex = 0, spawns.Length - 1 do
+            local spawn = spawns[spawnIndex]
+            if spawn ~= nil then
+              spawn.position = target
+            end
+          end
+        end
+      end)
+      fixed = fixed + 1
+    end
+  end
+  if fixed > 0 and worldRootFixes == 0 then
+    logger:info("world-root fixed", fixed, "respawnHeight", RESPAWN_HEIGHT)
+  end
+  worldRootFixes = fixed
+  return fixed > 0
+end
+
+local function fixAirWall()
+  if airWallFixed then
+    return true
+  end
+  local ok, wall = pcall(function()
+    return UnityEngine.GameObject.Find("空气墙")
+  end)
+  if not ok or wall == nil then
+    return false
+  end
+  local okColliders, colliders = pcall(function()
+    return wall:GetComponentsInChildren(typeof(UnityEngine.Collider), true)
+  end)
+  if not okColliders or colliders == nil then
+    return false
+  end
+  for index = 0, colliders.Length - 1 do
+    local collider = colliders[index]
+    if collider ~= nil then
+      pcall(function()
+        collider.enabled = false
+      end)
+      airWallCount = airWallCount + 1
+    end
+  end
+  airWallFixed = true
+  logger:info("air-wall colliders disabled", airWallCount)
+  return true
+end
+
+local function isAtBadSpawn(position)
+  return math.abs(position.x - BAD_SPAWN_X) < 2.0
+    and math.abs(position.z - BAD_SPAWN_Z) < 2.0
+    and position.y > BAD_SPAWN_Y
+end
+
+local function teleportToSafe(force)
+  local localActor = resolveActor()
+  if localActor == nil then
+    return false
+  end
+  local now = Time.time
+  if not force and now - lastTeleportAt < 1.0 then
+    return false
+  end
+  local position = localActor.position
+  if not force and not isAtBadSpawn(position) and position.y > -50 then
+    return false
+  end
+  local target = safePosition()
+  local ok = pcall(function()
+    localActor:Teleport(target)
+  end)
+  if ok then
+    lastTeleportAt = now
+    actorOffset = actorOffset
+    logger:info("teleported to safe ground", target.x, target.y, target.z)
+    return true
+  end
+  return false
+end
+
+local function findVisual()
+  if visual ~= nil then
+    return visual
+  end
+  local ok, found = pcall(function()
+    return UnityEngine.GameObject.Find("黏土风冒险家角色")
+  end)
+  if ok and found ~= nil then
+    visual = found.transform
+  end
+  return visual
+end
+
+local function logState(now)
+  if now - lastLogAt < 2.0 then
+    return
+  end
+  lastLogAt = now
+  local localActor = resolveActor()
+  if localActor == nil then
+    logger:warnOnce("no-actor", "local actor not available")
+    return
+  end
+  local position = localActor.position
+  local visualPos = nil
+  local targetVisual = findVisual()
+  if targetVisual ~= nil then
+    local p = targetVisual.position
+    visualPos = { p.x, p.y, p.z }
+  end
+  logger:info(
+    "state",
+    string.format("pos=%.2f,%.2f,%.2f", position.x, position.y, position.z),
+    "grounded=" .. tostring(localActor:IsGrounded()),
+    string.format("vy=%.2f", localActor.velocity.y),
+    "respawns=" .. tostring(respawnCount),
+    "worldRootFixes=" .. tostring(worldRootFixes),
+    "airWall=" .. tostring(airWallFixed) .. "/" .. tostring(airWallCount),
+    string.format("maxFrameDelta=%.4f", maxFrameDelta),
+    string.format("maxVisualDelta=%.4f", maxVisualDelta),
+    "visual=" .. (visualPos and string.format("%.2f,%.2f,%.2f", visualPos[1], visualPos[2], visualPos[3]) or "nil")
+  )
+  maxFrameDelta = 0
+  maxVisualDelta = 0
+end
+
+function Start()
+  logger:info("start", "safe", SAFE_X, SAFE_Z)
+  fixWorldRoot()
+  fixAirWall()
+  resolveActor()
+  teleportToSafe(true)
+end
+
+function OnActorSpawned(spawnedActor)
+  if spawnedActor ~= nil and spawnedActor.isLocal then
+    actor = spawnedActor
+    resolveActor()
+    teleportToSafe(true)
+  end
+end
+
+function OnActorDespawned(despawnedActor)
+  if despawnedActor ~= nil and despawnedActor == actor then
+    actor = nil
+    lastPos = nil
+    lastVisualPos = nil
+  end
+end
+
+function OnRespawn()
+  respawnCount = respawnCount + 1
+  logger:info("respawn event", respawnCount)
+  teleportToSafe(true)
+end
+
+function Update()
+  local now = Time.time
+  if now - lastRepairAt > 1.0 then
+    lastRepairAt = now
+    if worldRootFixes == 0 and worldRootAttempts < 20 then
+      fixWorldRoot()
+    end
+    if not airWallFixed then
+      fixAirWall()
+    end
+  end
+
+  local localActor = resolveActor()
+  if localActor == nil then
+    logState(now)
+    return
+  end
+
+  local position = localActor.position
+  if lastPos ~= nil then
+    local dx = position.x - lastPos.x
+    local dy = position.y - lastPos.y
+    local dz = position.z - lastPos.z
+    local delta = math.sqrt(dx * dx + dy * dy + dz * dz)
+    if delta > maxFrameDelta then
+      maxFrameDelta = delta
+    end
+  end
+  lastPos = { x = position.x, y = position.y, z = position.z }
+
+  local targetVisual = findVisual()
+  if targetVisual ~= nil then
+    local visualPos = targetVisual.position
+    if lastVisualPos ~= nil then
+      local dx = visualPos.x - lastVisualPos.x
+      local dy = visualPos.y - lastVisualPos.y
+      local dz = visualPos.z - lastVisualPos.z
+      local delta = math.sqrt(dx * dx + dy * dy + dz * dz)
+      if delta > maxVisualDelta then
+        maxVisualDelta = delta
+      end
+    end
+    lastVisualPos = { x = visualPos.x, y = visualPos.y, z = visualPos.z }
+  end
+
+  if isAtBadSpawn(position) then
+    teleportToSafe(false)
+  end
+  logState(now)
+end

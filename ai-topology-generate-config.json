@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0",
+  "tasks": [
+    {
+      "id": "512441cb-869a-43eb-8397-b65ec5f3add3",
+      "workspaceId": "workspace_m4an265v",
+      "cost": {
+        "threadId": "direct-model-512441cb-869a-43eb-8397-b65ec5f3add3",
+        "traceId": "6a41158d2506442eb2cdb7696969e6e2",
+        "worldId": "12057600814082",
+        "startReported": true,
+        "endReported": true,
+        "jobIds": [
+          "99818452994"
+        ]
+      },
+      "billing": {
+        "phase": "finished",
+        "lease": {
+          "userId": "4163225059858236",
+          "threadId": "direct-model-512441cb-869a-43eb-8397-b65ec5f3add3",
+          "traceId": "6a41158d2506442eb2cdb7696969e6e2",
+          "usageKey": "asset:model:topology:512441cb-869a-43eb-8397-b65ec5f3add3"
+        }
+      },
+      "createdAt": 1795327633870,
+      "updatedAt": 1795327704051,
+      "executionDurationMs": 61882,
+      "resumed": false,
+      "status": "failed",
+      "phase": "failed",
+      "algorithm": 0,
+      "faceCount": 15000,
+      "genQuality": 3,
+      "style": 2,
+      "telemetryContext": {
+        "enterMethod": "new_create"
+      },
+      "input": {
+        "prompt": "",
+        "imageUri": "tos-cn-i-c2ox06qgwk/aigc_editor/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/ecab2a614f5f4578bb1681fc669e638f.png"
+      },
+      "queue": {
+        "jobId": "99818452994"
+      },
+      "image": {
+        "taskId": "12049862362370"
+      },
+      "model": {
+        "attempt": 0
+      },
+      "failure": {
+        "stage": "image_query",
+        "code": "resource_failed",
+        "message": "生图失败，请重试"
+      },
+      "terminalAt": 1795327704051
+    }
+  ]
+}

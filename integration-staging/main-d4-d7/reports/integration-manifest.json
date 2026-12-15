@@ -1,0 +1,28 @@
+{
+  "project": "Jungle: Shadow of the Hunter",
+  "phase": "Main integration D4-D7",
+  "backup": "backups/main-integration-d4-d7-20261129-165339",
+  "instance": { "instanceId": "309c4167-d391-4dc8-9205-54bd2d507243", "pid": 21520 },
+  "files": [
+    { "path": "scene.data", "before": "9AFCDB9B18C267080B9DCE1E870950E277AD85CDB834741D1364E73611A25A0D", "after": "9AFCDB9B18C267080B9DCE1E870950E277AD85CDB834741D1364E73611A25A0D", "changed": false },
+    { "path": "project.json", "before": "A468712A42D6E3D30F988797583662FA41B593FC400F8DE447D40A0E632FD907", "after": "A468712A42D6E3D30F988797583662FA41B593FC400F8DE447D40A0E632FD907", "changed": false },
+    { "path": "world-config.json", "before": "D4282DF43C52C3E890FB9FE4D559BE38D6182C718AFAD0BBE32F700D03A64962", "after": "D4282DF43C52C3E890FB9FE4D559BE38D6182C718AFAD0BBE32F700D03A64962", "changed": false },
+    { "path": "ai-sessions/workspace_81e2kz42/wprefabs/hunter-wilds/scripts/player_combat.lua", "before": "0EBB5E163E8D30F769F6114280D5336F63C8EED5BCD3F0ABCC30A32412040DDF", "after": "1E12C8FC66982EC7E2D6B8F0292D46E6B57CAE4848F010AF35DF4898CA4CFA5C", "changed": true },
+    { "path": "ai-sessions/workspace_81e2kz42/wprefabs/hunter-wilds/scripts/hunter_ai.lua", "before": "850206B87EB036149F9EB2E4C88977253B7946DEA81F62063C2B6C856D5DCE6C", "after": "B8E881A825801606A342C460F4256792207388F895DD22EC3958CBFB8716B0B4", "changed": true },
+    { "path": "ai-sessions/workspace_81e2kz42/wprefabs/hunter-wilds/prefab.json", "before": "500B94084D7F4101341F70F6865E40B59630D7FAB96E0B1FF6805CC43372377B", "after": "500B94084D7F4101341F70F6865E40B59630D7FAB96E0B1FF6805CC43372377B", "changed": false },
+    { "path": "ai-sessions/workspace_81e2kz42/wprefabs/hunter-wilds/package/prefab.wprefab", "before": "7FC1AE440C66630E19DD64F1280377402A55E39468BE07289291D7608E8F10A7", "after": "753E630DA6D80003FDCB26AE49C43E33FB03176B4CDB439195076FA65D3830F5", "changed": true },
+    { "path": "ai-sessions/workspace_9tkhm5xh/wprefabs/jungle-potion-pack/scripts/runtime-host.lua", "before": "2BC92837857E3206473BCF174CB720CA4898DD854C805BE9B6CD70B6A3B348A5", "after": "31B3BF6DEEB75FBEC5ED36ABF54C111B647642DED491B082DFA166FF7A0A8504", "changed": true },
+    { "path": "ai-sessions/workspace_9tkhm5xh/wprefabs/jungle-potion-pack/prefab.json", "before": "CBDF560046FB8814F73C4EEA5C9E06252CA4D3A2A9EF249988AA6BF4F6879F3C", "after": "CBDF560046FB8814F73C4EEA5C9E06252CA4D3A2A9EF249988AA6BF4F6879F3C", "changed": false },
+    { "path": "ai-sessions/workspace_9tkhm5xh/wprefabs/jungle-potion-pack/package/prefab.wprefab", "before": "1782E3250E1A378E3442C3676DDF0195FE6A8010DC653FA09E6B23F612B05300", "after": "2BC914928FC4C4972C3AFEA499EE3B4621B8233FA9803D15D9C8DB7AD74B0AB1", "changed": true },
+    { "path": "ai-sessions/workspace_b687xcfn/wprefabs/clay-adventurer/scripts/adventurer-control.lua", "before": "D1E43F357BC5941583CCA3377527EA129B5E733BD3A330AC662FB9B99E8AFC8E", "after": "D1E43F357BC5941583CCA3377527EA129B5E733BD3A330AC662FB9B99E8AFC8E", "changed": false }
+  ],
+  "authoringReceipts": {
+    "playerCombatRevision": "2bfc35e5a7f927df8b4a96609fe6f16acbf1d8baa7b1c7cb90d0ccce8689be55",
+    "hunterRevision": "3102326c2932cb75d2c7ac5483ebbf334f8586bb11a59b7508f0540262eca263",
+    "potionRevision": "947a0dab9deed72c6e55eaf4c13bf5ebe881b9f287b5ffb962ff79d2806ee038"
+  },
+  "exports": [
+    { "path": "integration-staging/main-d4-d7/exports/hunter-wilds.wprefab", "bytes": 818815, "sha256": "753E630DA6D80003FDCB26AE49C43E33FB03176B4CDB439195076FA65D3830F5" },
+    { "path": "integration-staging/main-d4-d7/exports/jungle-potion-pack.wprefab", "bytes": 1364863, "sha256": "2BC914928FC4C4972C3AFEA499EE3B4621B8233FA9803D15D9C8DB7AD74B0AB1" }
+  ]
+}
