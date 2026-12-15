@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-11-27T08:05:55.368Z",
+  "source": {
+    "modelPath": "wprefabs/fantasy-stone-bridge/assets/models/model-bridge-ornaments/package/model.glb",
+    "sha256": "cce4309141c332c853a93b9efae5057e97fce80fc30e3b391d6b110ca6c3ba66",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "cce4309141c332c853a93b9efae5057e97fce80fc30e3b391d6b110ca6c3ba66"
+  },
+  "request": {
+    "modelPath": "wprefabs/fantasy-stone-bridge/assets/models/model-bridge-ornaments/package/model.glb",
+    "render": true
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "images_ready"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "animationCount": 0,
+    "animations": [],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-t1bTng/report.json",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-t1bTng/0-mesh.png"
+      }
+    ]
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/fantasy-stone-bridge/assets/models/model-bridge-ornaments/package/model.glb",
+    "sourceSha256": "cce4309141c332c853a93b9efae5057e97fce80fc30e3b391d6b110ca6c3ba66",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "BridgeOrnaments"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "DeckPaving"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "LanternRow"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "__optimized_merged_material_0"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "__optimized_merged_material_1"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "__optimized_merged_material_2"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "__optimized_merged_material_4"
+      }
+    ],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "sampledSha256": "cce4309141c332c853a93b9efae5057e97fce80fc30e3b391d6b110ca6c3ba66",
+    "animations": [],
+    "warnings": [],
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ],
+    "renderOptions": {
+      "views": [
+        "+Z",
+        "+X",
+        "-Z"
+      ]
+    },
+    "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-t1bTng/0-mesh.png"
+      }
+    ]
+  }
+}

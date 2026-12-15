@@ -1,0 +1,66 @@
+{
+  "modelPath": "wprefabs/fantasy-stone-bridge/assets/models/model-bridge-ornaments/package/model.glb",
+  "sourceSha256": "cce4309141c332c853a93b9efae5057e97fce80fc30e3b391d6b110ca6c3ba66",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "BridgeOrnaments"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "DeckPaving"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "LanternRow"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "__optimized_merged_material_4"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "cce4309141c332c853a93b9efae5057e97fce80fc30e3b391d6b110ca6c3ba66",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-t1bTng/0-mesh.png"
+    }
+  ]
+}

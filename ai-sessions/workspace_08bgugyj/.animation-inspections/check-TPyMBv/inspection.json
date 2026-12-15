@@ -1,0 +1,33 @@
+{
+  "prefabId": "fantasy-stone-bridge",
+  "resourceId": "model-fantasy-stone-bridge",
+  "modelPath": "wprefabs/fantasy-stone-bridge/assets/models/model-fantasy-stone-bridge/topology/model.glb",
+  "changed": true,
+  "rotate": [
+    0,
+    -90,
+    0
+  ],
+  "rootNodeIndices": [
+    0
+  ],
+  "applied": false,
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-TPyMBv/0-mesh.png"
+    }
+  ]
+}

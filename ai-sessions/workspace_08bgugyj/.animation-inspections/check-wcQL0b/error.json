@@ -1,0 +1,10 @@
+{
+  "status": "error",
+  "createdAt": "2026-11-27T05:10:25.905Z",
+  "error": {
+    "code": "INSPECTION_FAILED",
+    "message": "GLB length mismatch: header=0, actual=4402220",
+    "name": "Error",
+    "stack": "Error: GLB length mismatch: header=0, actual=4402220\n    at GlbContainerCodec.readContainer (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/lib/cli/chunk-LI4PFFYL.mjs:30:13)\n    at GlbContainerCodec.read (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/lib/cli/chunk-LI4PFFYL.mjs:13:17)\n    at WorldplayAnimationTools.sourceMetadata (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/lib/cli/worldplay-animation-tools-E64WB6C4.mjs:252:37)\n    at WorldplayAnimationTools.readInspectionInput (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/lib/cli/worldplay-animation-tools-E64WB6C4.mjs:173:15)\n    at WorldplayAnimationTools.inspectModel (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/lib/cli/worldplay-animation-tools-E64WB6C4.mjs:202:24)\n    at #inspect (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:526:46)\n    at async ModelInspectionCli.run (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:485:7)\n    at async file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:638:3"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "modelPath": "wprefabs/fantasy-stone-bridge/assets/models/model-fantasy-stone-bridge/topology/model.glb",
+  "sourceSha256": "6b6eebc8163bc49640d6e50e075ca3312e317cbf2a5fbea2f33a88b56e3fcefc",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "model"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "6b6eebc8163bc49640d6e50e075ca3312e317cbf2a5fbea2f33a88b56e3fcefc",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+X",
+    "+Y",
+    "oblique"
+  ],
+  "renderOptions": {
+    "views": [
+      "+X",
+      "+Y",
+      "oblique"
+    ],
+    "focus": {
+      "center": [
+        0,
+        0.35,
+        0.6
+      ],
+      "radius": 0.42
+    }
+  },
+  "framing": "Fixed model-space focus; inspect the full model separately.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-tPVY0R/0-mesh.png"
+    }
+  ]
+}

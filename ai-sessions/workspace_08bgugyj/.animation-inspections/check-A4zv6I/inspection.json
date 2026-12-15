@@ -1,0 +1,38 @@
+{
+  "modelPath": "wprefabs/fantasy-stone-bridge/assets/models/model-fantasy-stone-bridge/topology/model.glb",
+  "sourceSha256": "78df46a30bf10529f565ea1b0437ef324990e342a9e2b9b2d1c74a57e2ce1295",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "model"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "78df46a30bf10529f565ea1b0437ef324990e342a9e2b9b2d1c74a57e2ce1295",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-A4zv6I/0-mesh.png"
+    }
+  ]
+}

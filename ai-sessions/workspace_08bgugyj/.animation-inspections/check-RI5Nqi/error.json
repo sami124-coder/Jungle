@@ -1,0 +1,10 @@
+{
+  "status": "error",
+  "createdAt": "2026-11-27T06:37:32.004Z",
+  "error": {
+    "code": "INSPECTION_FAILED",
+    "message": "Failed to render GLB model",
+    "name": "Error",
+    "stack": "Error: Failed to render GLB model\n    at WorldplayAnimationInspection.render (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/lib/cli/chunk-LOWIL6RQ.mjs:13140:13)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async #inspect (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:542:12)\n    at async ModelInspectionCli.run (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:485:7)\n    at async file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:638:3"
+  }
+}
