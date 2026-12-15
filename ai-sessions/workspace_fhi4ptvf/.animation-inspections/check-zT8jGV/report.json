@@ -1,0 +1,1352 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-11-23T02:24:08.387Z",
+  "source": {
+    "modelPath": "wprefabs/skeleton-jungle/assets/models/model-skeleton/package/model.glb",
+    "sha256": "0ce307db8c254fb60ce9e644637906b6641b3fe9382c62cebacb3af3af280f92",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "0ce307db8c254fb60ce9e644637906b6641b3fe9382c62cebacb3af3af280f92"
+  },
+  "request": {
+    "modelPath": "wprefabs/skeleton-jungle/assets/models/model-skeleton/package/model.glb",
+    "render": true,
+    "renderOptions": "{\"views\":[\"+Z\",\"+X\",\"oblique\"],\"focus\":{\"center\":[0,1.14,0.02],\"radius\":0.11}}"
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "images_ready"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "animationCount": 2,
+    "animations": [
+      {
+        "name": "Walk",
+        "duration": 1,
+        "channelCount": 16,
+        "targets": [
+          {
+            "nodeIndex": 1,
+            "nodeName": "MotionRoot",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "PelvisPivot",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "ChestPivot",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "HeadPivot",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 101,
+            "nodeName": "ShoulderPivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 104,
+            "nodeName": "ElbowPivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 109,
+            "nodeName": "WristPivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 127,
+            "nodeName": "ShoulderPivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 130,
+            "nodeName": "ElbowPivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 135,
+            "nodeName": "WristPivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 170,
+            "nodeName": "HipPivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 174,
+            "nodeName": "KneePivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 179,
+            "nodeName": "AnklePivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 195,
+            "nodeName": "HipPivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 199,
+            "nodeName": "KneePivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 204,
+            "nodeName": "AnklePivotR",
+            "path": "rotation"
+          }
+        ],
+        "targetsTruncated": false
+      },
+      {
+        "name": "Idle",
+        "duration": 2,
+        "channelCount": 16,
+        "targets": [
+          {
+            "nodeIndex": 1,
+            "nodeName": "MotionRoot",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "PelvisPivot",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "ChestPivot",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "HeadPivot",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 101,
+            "nodeName": "ShoulderPivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 104,
+            "nodeName": "ElbowPivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 109,
+            "nodeName": "WristPivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 127,
+            "nodeName": "ShoulderPivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 130,
+            "nodeName": "ElbowPivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 135,
+            "nodeName": "WristPivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 170,
+            "nodeName": "HipPivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 174,
+            "nodeName": "KneePivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 179,
+            "nodeName": "AnklePivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 195,
+            "nodeName": "HipPivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 199,
+            "nodeName": "KneePivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 204,
+            "nodeName": "AnklePivotR",
+            "path": "rotation"
+          }
+        ],
+        "targetsTruncated": false
+      }
+    ],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-zT8jGV/report.json",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-zT8jGV/0-mesh.png"
+      }
+    ]
+  },
+  "history": {
+    "actions": [
+      {
+        "name": "Walk",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "Idle",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      }
+    ],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/skeleton-jungle/assets/models/model-skeleton/package/model.glb",
+    "sourceSha256": "0ce307db8c254fb60ce9e644637906b6641b3fe9382c62cebacb3af3af280f92",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "SkeletonRoot"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "MotionRoot"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "PelvisPivot"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "ChestPivot"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "HeadPivot"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "JawPivot"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "Jaw_RamusL"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "Jaw_CondyleL"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "Jaw_AngleL"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "Jaw_RamusR"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "Jaw_CondyleR"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "Jaw_AngleR"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "Jaw_Chin"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "Tooth_Lower1"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "Tooth_Lower2"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "Tooth_Lower3"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "Tooth_Lower4"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "Tooth_Lower5"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "Tooth_Lower6"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "Tooth_Lower7"
+      },
+      {
+        "nodeIndex": 20,
+        "name": "Skull_Cranium"
+      },
+      {
+        "nodeIndex": 21,
+        "name": "Skull_FacePlate"
+      },
+      {
+        "nodeIndex": 22,
+        "name": "Skull_EyeSocketL"
+      },
+      {
+        "nodeIndex": 23,
+        "name": "Skull_EyeSocketR"
+      },
+      {
+        "nodeIndex": 24,
+        "name": "Skull_NasalCavity"
+      },
+      {
+        "nodeIndex": 25,
+        "name": "Skull_BrowL"
+      },
+      {
+        "nodeIndex": 26,
+        "name": "Skull_BrowR"
+      },
+      {
+        "nodeIndex": 27,
+        "name": "Skull_CheekboneL"
+      },
+      {
+        "nodeIndex": 28,
+        "name": "Skull_ZygomaticArchL"
+      },
+      {
+        "nodeIndex": 29,
+        "name": "Skull_CheekboneR"
+      },
+      {
+        "nodeIndex": 30,
+        "name": "Skull_ZygomaticArchR"
+      },
+      {
+        "nodeIndex": 31,
+        "name": "Skull_Maxilla"
+      },
+      {
+        "nodeIndex": 32,
+        "name": "Skull_AlveolarRidge"
+      },
+      {
+        "nodeIndex": 33,
+        "name": "Tooth_Upper1"
+      },
+      {
+        "nodeIndex": 34,
+        "name": "Tooth_Upper2"
+      },
+      {
+        "nodeIndex": 35,
+        "name": "Tooth_Upper3"
+      },
+      {
+        "nodeIndex": 36,
+        "name": "Tooth_Upper4"
+      },
+      {
+        "nodeIndex": 37,
+        "name": "Tooth_Upper5"
+      },
+      {
+        "nodeIndex": 38,
+        "name": "Tooth_Upper6"
+      },
+      {
+        "nodeIndex": 39,
+        "name": "Tooth_Upper7"
+      },
+      {
+        "nodeIndex": 40,
+        "name": "Rib1_L"
+      },
+      {
+        "nodeIndex": 41,
+        "name": "Rib1_L_Tip"
+      },
+      {
+        "nodeIndex": 42,
+        "name": "Rib1_L_Head"
+      },
+      {
+        "nodeIndex": 43,
+        "name": "Rib1_R"
+      },
+      {
+        "nodeIndex": 44,
+        "name": "Rib1_R_Tip"
+      },
+      {
+        "nodeIndex": 45,
+        "name": "Rib1_R_Head"
+      },
+      {
+        "nodeIndex": 46,
+        "name": "Rib2_L"
+      },
+      {
+        "nodeIndex": 47,
+        "name": "Rib2_L_Tip"
+      },
+      {
+        "nodeIndex": 48,
+        "name": "Rib2_L_Head"
+      },
+      {
+        "nodeIndex": 49,
+        "name": "Rib2_R"
+      },
+      {
+        "nodeIndex": 50,
+        "name": "Rib2_R_Tip"
+      },
+      {
+        "nodeIndex": 51,
+        "name": "Rib2_R_Head"
+      },
+      {
+        "nodeIndex": 52,
+        "name": "Rib3_L"
+      },
+      {
+        "nodeIndex": 53,
+        "name": "Rib3_L_Tip"
+      },
+      {
+        "nodeIndex": 54,
+        "name": "Rib3_L_Head"
+      },
+      {
+        "nodeIndex": 55,
+        "name": "Rib3_R"
+      },
+      {
+        "nodeIndex": 56,
+        "name": "Rib3_R_Tip"
+      },
+      {
+        "nodeIndex": 57,
+        "name": "Rib3_R_Head"
+      },
+      {
+        "nodeIndex": 58,
+        "name": "Rib4_L"
+      },
+      {
+        "nodeIndex": 59,
+        "name": "Rib4_L_Tip"
+      },
+      {
+        "nodeIndex": 60,
+        "name": "Rib4_L_Head"
+      },
+      {
+        "nodeIndex": 61,
+        "name": "Rib4_R"
+      },
+      {
+        "nodeIndex": 62,
+        "name": "Rib4_R_Tip"
+      },
+      {
+        "nodeIndex": 63,
+        "name": "Rib4_R_Head"
+      },
+      {
+        "nodeIndex": 64,
+        "name": "Rib5_L"
+      },
+      {
+        "nodeIndex": 65,
+        "name": "Rib5_L_Tip"
+      },
+      {
+        "nodeIndex": 66,
+        "name": "Rib5_L_Head"
+      },
+      {
+        "nodeIndex": 67,
+        "name": "Rib5_R"
+      },
+      {
+        "nodeIndex": 68,
+        "name": "Rib5_R_Tip"
+      },
+      {
+        "nodeIndex": 69,
+        "name": "Rib5_R_Head"
+      },
+      {
+        "nodeIndex": 70,
+        "name": "Rib6_L"
+      },
+      {
+        "nodeIndex": 71,
+        "name": "Rib6_L_Tip"
+      },
+      {
+        "nodeIndex": 72,
+        "name": "Rib6_L_Head"
+      },
+      {
+        "nodeIndex": 73,
+        "name": "Rib6_R"
+      },
+      {
+        "nodeIndex": 74,
+        "name": "Rib6_R_Tip"
+      },
+      {
+        "nodeIndex": 75,
+        "name": "Rib6_R_Head"
+      },
+      {
+        "nodeIndex": 76,
+        "name": "Sternum_Manubrium"
+      },
+      {
+        "nodeIndex": 77,
+        "name": "Sternum_Body"
+      },
+      {
+        "nodeIndex": 78,
+        "name": "Sternum_Xiphoid"
+      },
+      {
+        "nodeIndex": 79,
+        "name": "Clavicle_L"
+      },
+      {
+        "nodeIndex": 80,
+        "name": "Scapula_L"
+      },
+      {
+        "nodeIndex": 81,
+        "name": "Clavicle_R"
+      },
+      {
+        "nodeIndex": 82,
+        "name": "Scapula_R"
+      },
+      {
+        "nodeIndex": 83,
+        "name": "Spine_T1_Body"
+      },
+      {
+        "nodeIndex": 84,
+        "name": "Spine_T1_Process"
+      },
+      {
+        "nodeIndex": 85,
+        "name": "Spine_T2_Body"
+      },
+      {
+        "nodeIndex": 86,
+        "name": "Spine_T2_Process"
+      },
+      {
+        "nodeIndex": 87,
+        "name": "Spine_T3_Body"
+      },
+      {
+        "nodeIndex": 88,
+        "name": "Spine_T3_Process"
+      },
+      {
+        "nodeIndex": 89,
+        "name": "Spine_T4_Body"
+      },
+      {
+        "nodeIndex": 90,
+        "name": "Spine_T4_Process"
+      },
+      {
+        "nodeIndex": 91,
+        "name": "Spine_T5_Body"
+      },
+      {
+        "nodeIndex": 92,
+        "name": "Spine_T5_Process"
+      },
+      {
+        "nodeIndex": 93,
+        "name": "Spine_C1_Body"
+      },
+      {
+        "nodeIndex": 94,
+        "name": "Spine_C1_Process"
+      },
+      {
+        "nodeIndex": 95,
+        "name": "Spine_C2_Body"
+      },
+      {
+        "nodeIndex": 96,
+        "name": "Spine_C2_Process"
+      },
+      {
+        "nodeIndex": 97,
+        "name": "Spine_C3_Body"
+      },
+      {
+        "nodeIndex": 98,
+        "name": "Spine_C3_Process"
+      },
+      {
+        "nodeIndex": 99,
+        "name": "Spine_C4_Body"
+      },
+      {
+        "nodeIndex": 100,
+        "name": "Spine_C4_Process"
+      },
+      {
+        "nodeIndex": 101,
+        "name": "ShoulderPivotL"
+      },
+      {
+        "nodeIndex": 102,
+        "name": "Arm_ShoulderBallL"
+      },
+      {
+        "nodeIndex": 103,
+        "name": "Arm_HumerusL"
+      },
+      {
+        "nodeIndex": 104,
+        "name": "ElbowPivotL"
+      },
+      {
+        "nodeIndex": 105,
+        "name": "Arm_ElbowBallL"
+      },
+      {
+        "nodeIndex": 106,
+        "name": "Arm_RadiusL"
+      },
+      {
+        "nodeIndex": 107,
+        "name": "Arm_UlnaL"
+      },
+      {
+        "nodeIndex": 108,
+        "name": "Arm_ElbowTipL"
+      },
+      {
+        "nodeIndex": 109,
+        "name": "WristPivotL"
+      },
+      {
+        "nodeIndex": 110,
+        "name": "Hand_WristBallL"
+      },
+      {
+        "nodeIndex": 111,
+        "name": "Hand_PalmL"
+      },
+      {
+        "nodeIndex": 112,
+        "name": "Hand_KnuckleL1"
+      },
+      {
+        "nodeIndex": 113,
+        "name": "Hand_FingerL1A"
+      },
+      {
+        "nodeIndex": 114,
+        "name": "Hand_FingerL1B"
+      },
+      {
+        "nodeIndex": 115,
+        "name": "Hand_KnuckleL2"
+      },
+      {
+        "nodeIndex": 116,
+        "name": "Hand_FingerL2A"
+      },
+      {
+        "nodeIndex": 117,
+        "name": "Hand_FingerL2B"
+      },
+      {
+        "nodeIndex": 118,
+        "name": "Hand_KnuckleL3"
+      },
+      {
+        "nodeIndex": 119,
+        "name": "Hand_FingerL3A"
+      },
+      {
+        "nodeIndex": 120,
+        "name": "Hand_FingerL3B"
+      },
+      {
+        "nodeIndex": 121,
+        "name": "Hand_KnuckleL4"
+      },
+      {
+        "nodeIndex": 122,
+        "name": "Hand_FingerL4A"
+      },
+      {
+        "nodeIndex": 123,
+        "name": "Hand_FingerL4B"
+      },
+      {
+        "nodeIndex": 124,
+        "name": "Hand_ThumbBaseL"
+      },
+      {
+        "nodeIndex": 125,
+        "name": "Hand_ThumbLA"
+      },
+      {
+        "nodeIndex": 126,
+        "name": "Hand_ThumbLB"
+      },
+      {
+        "nodeIndex": 127,
+        "name": "ShoulderPivotR"
+      },
+      {
+        "nodeIndex": 128,
+        "name": "Arm_ShoulderBallR"
+      },
+      {
+        "nodeIndex": 129,
+        "name": "Arm_HumerusR"
+      },
+      {
+        "nodeIndex": 130,
+        "name": "ElbowPivotR"
+      },
+      {
+        "nodeIndex": 131,
+        "name": "Arm_ElbowBallR"
+      },
+      {
+        "nodeIndex": 132,
+        "name": "Arm_RadiusR"
+      },
+      {
+        "nodeIndex": 133,
+        "name": "Arm_UlnaR"
+      },
+      {
+        "nodeIndex": 134,
+        "name": "Arm_ElbowTipR"
+      },
+      {
+        "nodeIndex": 135,
+        "name": "WristPivotR"
+      },
+      {
+        "nodeIndex": 136,
+        "name": "Hand_WristBallR"
+      },
+      {
+        "nodeIndex": 137,
+        "name": "Hand_PalmR"
+      },
+      {
+        "nodeIndex": 138,
+        "name": "Hand_KnuckleR1"
+      },
+      {
+        "nodeIndex": 139,
+        "name": "Hand_FingerR1A"
+      },
+      {
+        "nodeIndex": 140,
+        "name": "Hand_FingerR1B"
+      },
+      {
+        "nodeIndex": 141,
+        "name": "Hand_KnuckleR2"
+      },
+      {
+        "nodeIndex": 142,
+        "name": "Hand_FingerR2A"
+      },
+      {
+        "nodeIndex": 143,
+        "name": "Hand_FingerR2B"
+      },
+      {
+        "nodeIndex": 144,
+        "name": "Hand_KnuckleR3"
+      },
+      {
+        "nodeIndex": 145,
+        "name": "Hand_FingerR3A"
+      },
+      {
+        "nodeIndex": 146,
+        "name": "Hand_FingerR3B"
+      },
+      {
+        "nodeIndex": 147,
+        "name": "Hand_KnuckleR4"
+      },
+      {
+        "nodeIndex": 148,
+        "name": "Hand_FingerR4A"
+      },
+      {
+        "nodeIndex": 149,
+        "name": "Hand_FingerR4B"
+      },
+      {
+        "nodeIndex": 150,
+        "name": "Hand_ThumbBaseR"
+      },
+      {
+        "nodeIndex": 151,
+        "name": "Hand_ThumbRA"
+      },
+      {
+        "nodeIndex": 152,
+        "name": "Hand_ThumbRB"
+      },
+      {
+        "nodeIndex": 153,
+        "name": "Pelvis_Plate"
+      },
+      {
+        "nodeIndex": 154,
+        "name": "Pelvis_IliacCrest"
+      },
+      {
+        "nodeIndex": 155,
+        "name": "Pelvis_IliacWingL"
+      },
+      {
+        "nodeIndex": 156,
+        "name": "Pelvis_IliacWingR"
+      },
+      {
+        "nodeIndex": 157,
+        "name": "Pelvis_Sacrum"
+      },
+      {
+        "nodeIndex": 158,
+        "name": "Pelvis_HipSocketL"
+      },
+      {
+        "nodeIndex": 159,
+        "name": "Pelvis_HipSocketR"
+      },
+      {
+        "nodeIndex": 160,
+        "name": "Spine_L1_Body"
+      },
+      {
+        "nodeIndex": 161,
+        "name": "Spine_L1_Process"
+      },
+      {
+        "nodeIndex": 162,
+        "name": "Spine_L2_Body"
+      },
+      {
+        "nodeIndex": 163,
+        "name": "Spine_L2_Process"
+      },
+      {
+        "nodeIndex": 164,
+        "name": "Spine_L3_Body"
+      },
+      {
+        "nodeIndex": 165,
+        "name": "Spine_L3_Process"
+      },
+      {
+        "nodeIndex": 166,
+        "name": "Spine_L4_Body"
+      },
+      {
+        "nodeIndex": 167,
+        "name": "Spine_L4_Process"
+      },
+      {
+        "nodeIndex": 168,
+        "name": "Spine_L5_Body"
+      },
+      {
+        "nodeIndex": 169,
+        "name": "Spine_L5_Process"
+      },
+      {
+        "nodeIndex": 170,
+        "name": "HipPivotL"
+      },
+      {
+        "nodeIndex": 171,
+        "name": "Leg_FemurHeadL"
+      },
+      {
+        "nodeIndex": 172,
+        "name": "Leg_FemurNeckL"
+      },
+      {
+        "nodeIndex": 173,
+        "name": "Leg_FemurL"
+      },
+      {
+        "nodeIndex": 174,
+        "name": "KneePivotL"
+      },
+      {
+        "nodeIndex": 175,
+        "name": "Leg_KneeBallL"
+      },
+      {
+        "nodeIndex": 176,
+        "name": "Leg_PatellaL"
+      },
+      {
+        "nodeIndex": 177,
+        "name": "Leg_TibiaL"
+      },
+      {
+        "nodeIndex": 178,
+        "name": "Leg_FibulaL"
+      },
+      {
+        "nodeIndex": 179,
+        "name": "AnklePivotL"
+      },
+      {
+        "nodeIndex": 180,
+        "name": "Foot_AnkleBallL"
+      },
+      {
+        "nodeIndex": 181,
+        "name": "Foot_HeelL"
+      },
+      {
+        "nodeIndex": 182,
+        "name": "Foot_TarsalL"
+      },
+      {
+        "nodeIndex": 183,
+        "name": "Foot_MetatarsalL1"
+      },
+      {
+        "nodeIndex": 184,
+        "name": "Foot_ToeL1"
+      },
+      {
+        "nodeIndex": 185,
+        "name": "Foot_ToeTipL1"
+      },
+      {
+        "nodeIndex": 186,
+        "name": "Foot_MetatarsalL2"
+      },
+      {
+        "nodeIndex": 187,
+        "name": "Foot_ToeL2"
+      },
+      {
+        "nodeIndex": 188,
+        "name": "Foot_ToeTipL2"
+      },
+      {
+        "nodeIndex": 189,
+        "name": "Foot_MetatarsalL3"
+      },
+      {
+        "nodeIndex": 190,
+        "name": "Foot_ToeL3"
+      },
+      {
+        "nodeIndex": 191,
+        "name": "Foot_ToeTipL3"
+      },
+      {
+        "nodeIndex": 192,
+        "name": "Foot_MetatarsalL4"
+      },
+      {
+        "nodeIndex": 193,
+        "name": "Foot_ToeL4"
+      },
+      {
+        "nodeIndex": 194,
+        "name": "Foot_ToeTipL4"
+      },
+      {
+        "nodeIndex": 195,
+        "name": "HipPivotR"
+      },
+      {
+        "nodeIndex": 196,
+        "name": "Leg_FemurHeadR"
+      },
+      {
+        "nodeIndex": 197,
+        "name": "Leg_FemurNeckR"
+      },
+      {
+        "nodeIndex": 198,
+        "name": "Leg_FemurR"
+      },
+      {
+        "nodeIndex": 199,
+        "name": "KneePivotR"
+      },
+      {
+        "nodeIndex": 200,
+        "name": "Leg_KneeBallR"
+      },
+      {
+        "nodeIndex": 201,
+        "name": "Leg_PatellaR"
+      },
+      {
+        "nodeIndex": 202,
+        "name": "Leg_TibiaR"
+      },
+      {
+        "nodeIndex": 203,
+        "name": "Leg_FibulaR"
+      },
+      {
+        "nodeIndex": 204,
+        "name": "AnklePivotR"
+      },
+      {
+        "nodeIndex": 205,
+        "name": "Foot_AnkleBallR"
+      },
+      {
+        "nodeIndex": 206,
+        "name": "Foot_HeelR"
+      },
+      {
+        "nodeIndex": 207,
+        "name": "Foot_TarsalR"
+      },
+      {
+        "nodeIndex": 208,
+        "name": "Foot_MetatarsalR1"
+      },
+      {
+        "nodeIndex": 209,
+        "name": "Foot_ToeR1"
+      },
+      {
+        "nodeIndex": 210,
+        "name": "Foot_ToeTipR1"
+      },
+      {
+        "nodeIndex": 211,
+        "name": "Foot_MetatarsalR2"
+      },
+      {
+        "nodeIndex": 212,
+        "name": "Foot_ToeR2"
+      },
+      {
+        "nodeIndex": 213,
+        "name": "Foot_ToeTipR2"
+      },
+      {
+        "nodeIndex": 214,
+        "name": "Foot_MetatarsalR3"
+      },
+      {
+        "nodeIndex": 215,
+        "name": "Foot_ToeR3"
+      },
+      {
+        "nodeIndex": 216,
+        "name": "Foot_ToeTipR3"
+      },
+      {
+        "nodeIndex": 217,
+        "name": "Foot_MetatarsalR4"
+      },
+      {
+        "nodeIndex": 218,
+        "name": "Foot_ToeR4"
+      },
+      {
+        "nodeIndex": 219,
+        "name": "Foot_ToeTipR4"
+      }
+    ],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "sampledSha256": "0ce307db8c254fb60ce9e644637906b6641b3fe9382c62cebacb3af3af280f92",
+    "animations": [
+      {
+        "animationIndex": 0,
+        "animationName": "Walk",
+        "duration": 1,
+        "channels": [
+          {
+            "nodeIndex": 1,
+            "nodeName": "MotionRoot",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "PelvisPivot",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "ChestPivot",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "HeadPivot",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 101,
+            "nodeName": "ShoulderPivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 104,
+            "nodeName": "ElbowPivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 109,
+            "nodeName": "WristPivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 127,
+            "nodeName": "ShoulderPivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 130,
+            "nodeName": "ElbowPivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 135,
+            "nodeName": "WristPivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 170,
+            "nodeName": "HipPivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 174,
+            "nodeName": "KneePivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 179,
+            "nodeName": "AnklePivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 195,
+            "nodeName": "HipPivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 199,
+            "nodeName": "KneePivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 204,
+            "nodeName": "AnklePivotR",
+            "path": "rotation"
+          }
+        ],
+        "name": "Walk"
+      },
+      {
+        "animationIndex": 1,
+        "animationName": "Idle",
+        "duration": 2,
+        "channels": [
+          {
+            "nodeIndex": 1,
+            "nodeName": "MotionRoot",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 2,
+            "nodeName": "PelvisPivot",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 3,
+            "nodeName": "ChestPivot",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 4,
+            "nodeName": "HeadPivot",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 101,
+            "nodeName": "ShoulderPivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 104,
+            "nodeName": "ElbowPivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 109,
+            "nodeName": "WristPivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 127,
+            "nodeName": "ShoulderPivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 130,
+            "nodeName": "ElbowPivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 135,
+            "nodeName": "WristPivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 170,
+            "nodeName": "HipPivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 174,
+            "nodeName": "KneePivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 179,
+            "nodeName": "AnklePivotL",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 195,
+            "nodeName": "HipPivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 199,
+            "nodeName": "KneePivotR",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 204,
+            "nodeName": "AnklePivotR",
+            "path": "rotation"
+          }
+        ],
+        "name": "Idle"
+      }
+    ],
+    "warnings": [],
+    "views": [
+      "+Z",
+      "+X",
+      "oblique"
+    ],
+    "renderOptions": {
+      "views": [
+        "+Z",
+        "+X",
+        "oblique"
+      ],
+      "focus": {
+        "center": [
+          0,
+          1.14,
+          0.02
+        ],
+        "radius": 0.11
+      }
+    },
+    "framing": "Fixed model-space focus; inspect the full model separately.",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-zT8jGV/0-mesh.png"
+      }
+    ]
+  }
+}

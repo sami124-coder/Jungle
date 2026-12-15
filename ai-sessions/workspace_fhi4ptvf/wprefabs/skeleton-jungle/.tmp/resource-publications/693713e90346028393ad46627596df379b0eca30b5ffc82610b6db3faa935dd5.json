@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "a444ca56061c63cf4919d763708fd3886d0355ce4094f30792c7b0678be663f8",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "model.glb",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/hg80uesigwdq903h.glb",
+    "contentHash": "4a2c6120f425adcd51864dc625d7792d5acefa8dac93349978ee4bb41b6f9f8a",
+    "displayName": "骷髅"
+  }
+}
