@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "id": "0358192687fda7e854d6801a1432c31405542c17ffeb2196d037317cbdcd533d",
+  "actor": {
+    "instanceId": "a6d92993-7080-4b6f-a72e-46baf6b36ddb",
+    "projectRoot": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\projects\\project_s57syoic",
+    "clientSessionId": "b5fec03a-7a11-4cb8-92f4-a552d6c58242"
+  },
+  "target": {
+    "workspaceId": "workspace_56jsac9b",
+    "prefabId": "medieval-citizen-house"
+  },
+  "intent": "建筑外观与室内视觉检查",
+  "finished": true,
+  "previews": 0,
+  "executions": {
+    "exterior-1": {
+      "entryId": "inspect-model",
+      "argvHash": "868b915dd9ebc6cfb88e73df60c9ebcc3d2e210533f6acaa1fbb4c28163faf60",
+      "cancelled": true
+    },
+    "interior-test-1": {
+      "entryId": "inspect-model",
+      "argvHash": "775a87a402191bc1daaa4f4141c0d281210e7c9f5e0c501f9d746aea9578cddc",
+      "cancelled": true
+    },
+    "cutaway-ground-1": {
+      "entryId": "inspect-model",
+      "argvHash": "67e95c5206248f63bcc4090854078a5ef2ba56a14c400cb52e51fc6c1b0080fb",
+      "cancelled": true
+    },
+    "cutaway-upper-1": {
+      "entryId": "inspect-model",
+      "argvHash": "3fd877bc2a87155cedeea5b66a91a0ba9507188b86745dcdaf776f6eca7889f7",
+      "cancelled": true
+    },
+    "exterior-2": {
+      "entryId": "inspect-model",
+      "argvHash": "868b915dd9ebc6cfb88e73df60c9ebcc3d2e210533f6acaa1fbb4c28163faf60",
+      "cancelled": true
+    },
+    "cutaway-ground-3": {
+      "entryId": "inspect-model",
+      "argvHash": "67e95c5206248f63bcc4090854078a5ef2ba56a14c400cb52e51fc6c1b0080fb",
+      "cancelled": true
+    },
+    "living-1": {
+      "entryId": "inspect-model",
+      "argvHash": "556efa176c811555b4ee2891cc51dda8fa098b188020103a2500a1b6b452de7a",
+      "cancelled": true
+    },
+    "living-west-1": {
+      "entryId": "inspect-model",
+      "argvHash": "77d2efbe3b5d357454a00261321e51bd0065b82f7f3678cc93941de19f021246",
+      "cancelled": true
+    },
+    "kitchen-1": {
+      "entryId": "inspect-model",
+      "argvHash": "ba0cabd630bb3797c4c65fbc8a90dbe917a9d3bed6cefd58435eed8c3b65c57a",
+      "cancelled": true
+    },
+    "master-1": {
+      "entryId": "inspect-model",
+      "argvHash": "5055a82982040522dc0c71203274bb313a0f3e524dc861f29e2d2cbb578f05f2",
+      "cancelled": true
+    },
+    "master-2": {
+      "entryId": "inspect-model",
+      "argvHash": "c601b4a003e757f5474537cabf6814aa1eb12eebcd36161f6f374e1b0080b7c7",
+      "cancelled": true
+    },
+    "master-3": {
+      "entryId": "inspect-model",
+      "argvHash": "bf9b1d305ab5f71545ee975c2f24d851f87bdd85b35e712aab3bdcbfe3d56c06",
+      "cancelled": true
+    },
+    "second-1": {
+      "entryId": "inspect-model",
+      "argvHash": "e79d56951410748aa52bae7ce96f91088092d16bf41be02d63b01d4e86b83631",
+      "cancelled": true
+    },
+    "exterior-3": {
+      "entryId": "inspect-model",
+      "argvHash": "868b915dd9ebc6cfb88e73df60c9ebcc3d2e210533f6acaa1fbb4c28163faf60",
+      "cancelled": true
+    },
+    "final-exterior": {
+      "entryId": "inspect-model",
+      "argvHash": "868b915dd9ebc6cfb88e73df60c9ebcc3d2e210533f6acaa1fbb4c28163faf60",
+      "cancelled": true
+    },
+    "final-second": {
+      "entryId": "inspect-model",
+      "argvHash": "e79d56951410748aa52bae7ce96f91088092d16bf41be02d63b01d4e86b83631",
+      "cancelled": true
+    },
+    "final-stair": {
+      "entryId": "inspect-model",
+      "argvHash": "ab666a2e06fc49b36ff2e6dfa274067fc061caf7439e7ff5ea01eb957aa493e7",
+      "cancelled": true
+    },
+    "final-landing": {
+      "entryId": "inspect-model",
+      "argvHash": "64a190b11266e4753bb7b45804d2295067d4c70937974960acd160277d2aa413",
+      "cancelled": true
+    },
+    "final-living-west": {
+      "entryId": "inspect-model",
+      "argvHash": "77d2efbe3b5d357454a00261321e51bd0065b82f7f3678cc93941de19f021246",
+      "cancelled": true
+    },
+    "final-kitchen": {
+      "entryId": "inspect-model",
+      "argvHash": "ba0cabd630bb3797c4c65fbc8a90dbe917a9d3bed6cefd58435eed8c3b65c57a",
+      "cancelled": true
+    },
+    "final-master": {
+      "entryId": "inspect-model",
+      "argvHash": "bf9b1d305ab5f71545ee975c2f24d851f87bdd85b35e712aab3bdcbfe3d56c06",
+      "cancelled": true
+    },
+    "final-master-balcony": {
+      "entryId": "inspect-model",
+      "argvHash": "c601b4a003e757f5474537cabf6814aa1eb12eebcd36161f6f374e1b0080b7c7",
+      "cancelled": true
+    },
+    "final-kitchen-east": {
+      "entryId": "inspect-model",
+      "argvHash": "412ebb34086c32abeb28fcab52912e79ce28316e1fd2b2db9678b7e0e4edeb2c",
+      "cancelled": true
+    },
+    "final2-exterior": {
+      "entryId": "inspect-model",
+      "argvHash": "868b915dd9ebc6cfb88e73df60c9ebcc3d2e210533f6acaa1fbb4c28163faf60",
+      "cancelled": true
+    },
+    "final2-kitchen-east": {
+      "entryId": "inspect-model",
+      "argvHash": "412ebb34086c32abeb28fcab52912e79ce28316e1fd2b2db9678b7e0e4edeb2c",
+      "cancelled": true
+    },
+    "final2-stair": {
+      "entryId": "inspect-model",
+      "argvHash": "ab666a2e06fc49b36ff2e6dfa274067fc061caf7439e7ff5ea01eb957aa493e7",
+      "cancelled": true
+    },
+    "final3-stair": {
+      "entryId": "inspect-model",
+      "argvHash": "ab666a2e06fc49b36ff2e6dfa274067fc061caf7439e7ff5ea01eb957aa493e7",
+      "cancelled": true
+    },
+    "final4-stair": {
+      "entryId": "inspect-model",
+      "argvHash": "ab666a2e06fc49b36ff2e6dfa274067fc061caf7439e7ff5ea01eb957aa493e7",
+      "cancelled": true
+    },
+    "final-living": {
+      "entryId": "inspect-model",
+      "argvHash": "556efa176c811555b4ee2891cc51dda8fa098b188020103a2500a1b6b452de7a",
+      "cancelled": true
+    },
+    "final-living-single": {
+      "entryId": "inspect-model",
+      "argvHash": "423605898f1939378103ad15dc38414e1b48e08dfdea9c535ead50fc08d79f92",
+      "cancelled": true
+    }
+  },
+  "closing": true
+}

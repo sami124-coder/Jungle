@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "record": {
+    "id": "d6d447ed-fd5a-43bb-ae4a-60b8b0786f7c",
+    "title": "新会话",
+    "conversationMode": "create",
+    "creationSettings": {
+      "generation": {
+        "topology": {
+          "provider": "douyin-3d",
+          "styleLora": "none"
+        },
+        "questionMode": "ask",
+        "deepProcessing": false
+      },
+      "routeMode": "auto"
+    },
+    "createdAt": 1797032999123,
+    "updatedAt": 1797032999123,
+    "messages": [],
+    "turns": []
+  }
+}
