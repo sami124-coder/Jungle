@@ -1,0 +1,49 @@
+﻿{
+  "captureFingerprint": "ddc25aa3c179aa69cf02dce208365d91ea720f7a9e32978f4efb310ebdc26e2a",
+  "status": "ready",
+  "summary": "对照参考概念板逐项复核当前 GLB 出图：长向城墙体量 14.0×6.6、浅米白琢石、圆润转角壁柱、三樘尖拱窗（石套、竖棂、双叶窗花、铅条暖玻璃）、蓝金鸢尾挂旗与铁艺壁灯、完整城垛与托石均已出现；+X 短边拱门可直接进入，门内可见长桌、长凳、地毯、吊灯与通向 3.60 步道的双跑石梯；顶部步道为真实石板平台，四周女儿墙与垛口，楼梯井设石栏板。室内按 design/regions 的五个区域落实，墙地顶与暖光烛具有材料区分。",
+  "issues": [
+    {
+      "area": "外观-窗棂",
+      "observation": "check-74obHk 的 +Z 立面：三樘尖拱窗的竖棂与双叶窗花偏简化，比参考图的复杂石雕窗花更朴素。",
+      "resolution": "记录为普通美术差异；窗洞深度、石套层次与暖玻璃已成立，不阻塞交付。"
+    },
+    {
+      "area": "外观-披檐",
+      "observation": "check-74obHk 的 +X 视图：入口上方蓝灰石板披檐出挑较薄，近看是一条窄板而非明显屋面。",
+      "resolution": "已有墙板、封檐板与牛腿承托，属于可选细节；如需更厚重可在后续单独调整。"
+    },
+    {
+      "area": "室内-顶棚",
+      "observation": "check-4URHf4：石肋拱顶在大厅视角偏暗、梁体显得扁平。",
+      "resolution": "由宿主灯光角度造成；肋拱、檐口与吊灯有真实几何，装配后可配合实例点光改善。"
+    }
+  ],
+  "views_checked": [
+    {
+      "file": ".animation-inspections/check-74obHk/0-mesh.png",
+      "name": "exterior-front-east-oblique",
+      "checks": "立面开窗节奏；城垛与托石；转角壁柱；拱门与披檐；旗帜与壁灯"
+    },
+    {
+      "file": ".animation-inspections/check-4URHf4/0-mesh.png",
+      "name": "interior-hall",
+      "checks": "入口到大厅的视线与动线；长桌、长凳、地毯；吊灯与壁灯；石肋顶；楼梯可见性"
+    },
+    {
+      "file": ".animation-inspections/check-BOZTwO/0-mesh.png",
+      "name": "stair-closeup",
+      "checks": "踏步与栏板贴合；梯段与平台标高；栏杆顶石连续；梯口望柱落地"
+    },
+    {
+      "file": ".animation-inspections/check-ZhEpNI/0-mesh.png",
+      "name": "walkway-plan",
+      "checks": "步道环线宽度；楼梯井洞口与栏板；垛口连续；火盆与木箱不挡通道"
+    }
+  ],
+  "limitations": [
+    "角色步进、碰撞体形状、防坠与寻路未在运行环境验证；本阶段只完成几何、平台同标高与净空核对（级高 0.15、踏面 0.32、梯宽 1.00、平台 1.80、步道 3.60）。",
+    "模型内照明为自发光烛焰与暖玻璃，没有随 GLB 导入的点光源，实际亮度取决于实例灯光配置。",
+    "亮度与曝光取决于宿主查看器环境，截图亮度不代表最终房间亮度。"
+  ]
+}

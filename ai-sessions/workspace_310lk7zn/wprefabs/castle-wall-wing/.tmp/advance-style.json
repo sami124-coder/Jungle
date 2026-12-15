@@ -1,0 +1,7 @@
+{
+  "action": "advance",
+  "prefabId": "castle-wall-wing",
+  "resourceId": "model-castle-wall-wing",
+  "stage": "style",
+  "note": "design.md 已保存：尺寸、入口标高、朝向、楼梯高差与区域动线确定"
+}

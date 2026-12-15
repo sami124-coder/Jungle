@@ -1,0 +1,154 @@
+{
+  "modelPath": "wprefabs/castle-wall-wing/assets/models/model-castle-wall-wing/package/model.glb",
+  "sourceSha256": "68571033d36f80b6ab31f3488093e8100d94deb19c68fb49ed9c8da9e2c01c2f",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "CastleWallWing"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "StoneShell"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "WalkwayDeck"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "WindowBays"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "ArchEntrance"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "StairFlights"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "HallInterior"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "FixturesAndFurniture"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "SconceEntranceLeft"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "SconceEntranceRight"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "SconceHallFrontA"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "SconceHallFrontB"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "SconceHallBack"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "SconceLanding"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "BannerFacadeWest"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "BannerFacadeEast"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "BannerHallFront"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "BannerHallBack"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 24,
+      "name": "__optimized_merged_material_6"
+    },
+    {
+      "nodeIndex": 25,
+      "name": "__optimized_merged_material_7"
+    },
+    {
+      "nodeIndex": 26,
+      "name": "__optimized_merged_material_8"
+    },
+    {
+      "nodeIndex": 27,
+      "name": "__optimized_merged_material_9"
+    },
+    {
+      "nodeIndex": 28,
+      "name": "__optimized_merged_material_10"
+    },
+    {
+      "nodeIndex": 29,
+      "name": "__optimized_merged_material_11"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "68571033d36f80b6ab31f3488093e8100d94deb19c68fb49ed9c8da9e2c01c2f",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "oblique"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "oblique"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-JKCtbN/0-mesh.png"
+    }
+  ]
+}

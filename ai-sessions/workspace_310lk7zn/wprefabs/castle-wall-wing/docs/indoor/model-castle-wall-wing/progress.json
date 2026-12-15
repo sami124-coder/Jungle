@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "prefabId": "castle-wall-wing",
+  "resourceId": "model-castle-wall-wing",
+  "request": "把童话城堡侧翼城墙模块做成完整可进入建筑：浅米白石材长墙、哥特尖拱窗、拱形入口、内部大厅与双跑石梯、顶部可行走城垛步道；玩家需能从地面进入、上楼、在顶部自由行走。参考用户上传的童话城堡概念板。",
+  "budgetSeconds": 2400,
+  "startedAt": 1795672555368,
+  "stageStartedAt": 1795676265228,
+  "completed": [
+    {
+      "stage": "style",
+      "finishedAt": 1795672597676,
+      "elapsedSeconds": 42.308,
+      "note": "design.md 已保存：尺寸、入口标高、朝向、楼梯高差与区域动线确定"
+    },
+    {
+      "stage": "architecture",
+      "finishedAt": 1795673268982,
+      "elapsedSeconds": 671.306,
+      "note": "外墙含真实尖拱窗洞/拱门洞/圆窗洞，步道楼板 3.60、城垛、转角壁柱、双跑石梯 11+11 级与平台 1.80、楼梯井栏板已写入 preview-module.js 并出图核对"
+    },
+    {
+      "stage": "regions",
+      "finishedAt": 1795676102737,
+      "elapsedSeconds": 2833.755,
+      "note": "regions.md 已保存：门厅、大厅主区、窗下储物带、楼梯间、顶部步道五区与保留通路确定"
+    },
+    {
+      "stage": "furnish",
+      "finishedAt": 1795676129206,
+      "elapsedSeconds": 26.469,
+      "note": "阶段 3 完成：长桌/长凳/方凳/地毯/双门柜/酒桶/板条箱/木箱/干柴堆/吊灯/壁灯/旗帜/火盆均已建；当前 GLB 出图覆盖外观、室内、楼梯近景与步道平面"
+    },
+    {
+      "stage": "critic",
+      "finishedAt": 1795676265228,
+      "elapsedSeconds": 136.022,
+      "note": "review.json 已按当前采集指纹写入：外观/室内/楼梯/步道四组图复核，status=ready；运行期碰撞与步进列入 limitations"
+    }
+  ],
+  "revisions": [],
+  "capture": {
+    "sourceFingerprint": "44734865d58a23190dd6014be25c0a7d39a30a31f281e287198d463e226ae066",
+    "modelFingerprint": "e5b17fdc5118399f733f0b480c192bef5f4eb702964d73e3b114f05200a01a26",
+    "images": [
+      {
+        "file": ".animation-inspections/check-74obHk/0-mesh.png",
+        "fingerprint": "7241fde20f90c73ecf2301b20957a38478d22c2652ee72d917db8cac966dd89f"
+      },
+      {
+        "file": ".animation-inspections/check-4URHf4/0-mesh.png",
+        "fingerprint": "076fe1a4ee804516a80ba74c238c592727c8ead1dd4d88b06ce236d22ba49ffb"
+      },
+      {
+        "file": ".animation-inspections/check-BOZTwO/0-mesh.png",
+        "fingerprint": "96566c46c8bfba4fcc71756f2144b817be58645df7d4df5138538c19c1b3c785"
+      },
+      {
+        "file": ".animation-inspections/check-ZhEpNI/0-mesh.png",
+        "fingerprint": "e8077190b68d09e0e908f954762a5507328055717aa2fa1af913ce5559255901"
+      }
+    ]
+  },
+  "reviewStatus": "ready",
+  "reviewedCaptureFingerprint": "ddc25aa3c179aa69cf02dce208365d91ea720f7a9e32978f4efb310ebdc26e2a"
+}

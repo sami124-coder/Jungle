@@ -1,0 +1,7 @@
+{
+  "action": "advance",
+  "prefabId": "castle-wall-wing",
+  "resourceId": "model-castle-wall-wing",
+  "stage": "critic",
+  "note": "review.json 已按当前采集指纹写入：外观/室内/楼梯/步道四组图复核，status=ready；运行期碰撞与步进列入 limitations"
+}

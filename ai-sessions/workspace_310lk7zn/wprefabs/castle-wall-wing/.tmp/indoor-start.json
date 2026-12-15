@@ -1,0 +1,7 @@
+{
+  "action": "start",
+  "prefabId": "castle-wall-wing",
+  "resourceId": "model-castle-wall-wing",
+  "request": "把童话城堡侧翼城墙模块做成完整可进入建筑：浅米白石材长墙、哥特尖拱窗、拱形入口、内部大厅与双跑石梯、顶部可行走城垛步道；玩家需能从地面进入、上楼、在顶部自由行走。参考用户上传的童话城堡概念板。",
+  "budgetSeconds": 2400
+}

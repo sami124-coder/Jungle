@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-11-26T06:46:34.954Z",
+  "source": {
+    "modelPath": "wprefabs/castle-wall-wing/assets/models/model-castle-wall-wing/package/model.glb",
+    "sha256": "e296221cc96ff32938ca86f12e5b3f7feeef99760f4d53f4422044252636a8fa",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "e296221cc96ff32938ca86f12e5b3f7feeef99760f4d53f4422044252636a8fa"
+  },
+  "request": {
+    "modelPath": "wprefabs/castle-wall-wing/assets/models/model-castle-wall-wing/package/model.glb",
+    "render": true,
+    "renderOptions": "{\"views\":[\"+X\",\"+Y\"],\"focus\":{\"center\":[-3.4,1.8,-1.4],\"radius\":1.8}}"
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "images_ready"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "animationCount": 0,
+    "animations": [],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-87rhme/report.json",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-87rhme/0-mesh.png"
+      }
+    ]
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/castle-wall-wing/assets/models/model-castle-wall-wing/package/model.glb",
+    "sourceSha256": "e296221cc96ff32938ca86f12e5b3f7feeef99760f4d53f4422044252636a8fa",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "CastleWallWing"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "StoneShell"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "WalkwayDeck"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "WindowBays"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "ArchEntrance"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "StairFlights"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "HallInterior"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "FixturesAndFurniture"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "SconceEntranceLeft"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "SconceEntranceRight"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "SconceHallFrontA"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "SconceHallFrontB"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "SconceHallBack"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "SconceLanding"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "BannerFacadeWest"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "BannerFacadeEast"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "BannerHallFront"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "BannerHallBack"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "HallFurniture"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "BenchFrontSeat"
+      },
+      {
+        "nodeIndex": 20,
+        "name": "BenchBackSeat"
+      },
+      {
+        "nodeIndex": 21,
+        "name": "StoolEastSeat"
+      },
+      {
+        "nodeIndex": 22,
+        "name": "StoolWestSeat"
+      },
+      {
+        "nodeIndex": 23,
+        "name": "__optimized_merged_material_0"
+      },
+      {
+        "nodeIndex": 24,
+        "name": "__optimized_merged_material_1"
+      },
+      {
+        "nodeIndex": 25,
+        "name": "__optimized_merged_material_2"
+      },
+      {
+        "nodeIndex": 26,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 27,
+        "name": "__optimized_merged_material_4"
+      },
+      {
+        "nodeIndex": 28,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 29,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 30,
+        "name": "__optimized_merged_material_7"
+      },
+      {
+        "nodeIndex": 31,
+        "name": "__optimized_merged_material_8"
+      },
+      {
+        "nodeIndex": 32,
+        "name": "__optimized_merged_material_9"
+      },
+      {
+        "nodeIndex": 33,
+        "name": "__optimized_merged_material_10"
+      },
+      {
+        "nodeIndex": 34,
+        "name": "__optimized_merged_material_11"
+      },
+      {
+        "nodeIndex": 35,
+        "name": "__optimized_merged_material_12"
+      },
+      {
+        "nodeIndex": 36,
+        "name": "__optimized_merged_material_13"
+      },
+      {
+        "nodeIndex": 37,
+        "name": "__optimized_merged_material_14"
+      },
+      {
+        "nodeIndex": 38,
+        "name": "__optimized_merged_material_15"
+      }
+    ],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "sampledSha256": "e296221cc96ff32938ca86f12e5b3f7feeef99760f4d53f4422044252636a8fa",
+    "animations": [],
+    "warnings": [],
+    "views": [
+      "+X",
+      "+Y"
+    ],
+    "renderOptions": {
+      "views": [
+        "+X",
+        "+Y"
+      ],
+      "focus": {
+        "center": [
+          -3.4,
+          1.8,
+          -1.4
+        ],
+        "radius": 1.8
+      }
+    },
+    "framing": "Fixed model-space focus; inspect the full model separately.",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-87rhme/0-mesh.png"
+      }
+    ]
+  }
+}

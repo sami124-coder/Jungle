@@ -1,0 +1,7 @@
+{
+  "action": "advance",
+  "prefabId": "castle-wall-wing",
+  "resourceId": "model-castle-wall-wing",
+  "stage": "furnish",
+  "note": "阶段 3 完成：长桌/长凳/方凳/地毯/双门柜/酒桶/板条箱/木箱/干柴堆/吊灯/壁灯/旗帜/火盆均已建；当前 GLB 出图覆盖外观、室内、楼梯近景与步道平面"
+}

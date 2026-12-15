@@ -1,0 +1,20 @@
+{
+  "views_checked": [
+    {
+      "name": "exterior-front-and-entry",
+      "file": ".animation-inspections/check-74obHk/0-mesh.png"
+    },
+    {
+      "name": "interior-hall-and-stair",
+      "file": ".animation-inspections/check-4URHf4/0-mesh.png"
+    },
+    {
+      "name": "stair-flights-closeup",
+      "file": ".animation-inspections/check-BOZTwO/0-mesh.png"
+    },
+    {
+      "name": "walkway-deck-plan",
+      "file": ".animation-inspections/check-ZhEpNI/0-mesh.png"
+    }
+  ]
+}

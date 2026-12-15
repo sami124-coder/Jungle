@@ -1,0 +1,7 @@
+{
+  "action": "advance",
+  "prefabId": "castle-wall-wing",
+  "resourceId": "model-castle-wall-wing",
+  "stage": "regions",
+  "note": "regions.md 已保存：门厅、大厅主区、窗下储物带、楼梯间、顶部步道五区与保留通路确定"
+}

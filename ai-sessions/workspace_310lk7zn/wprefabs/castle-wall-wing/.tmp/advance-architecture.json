@@ -1,0 +1,7 @@
+{
+  "action": "advance",
+  "prefabId": "castle-wall-wing",
+  "resourceId": "model-castle-wall-wing",
+  "stage": "architecture",
+  "note": "外墙含真实尖拱窗洞/拱门洞/圆窗洞，步道楼板 3.60、城垛、转角壁柱、双跑石梯 11+11 级与平台 1.80、楼梯井栏板已写入 preview-module.js 并出图核对"
+}
