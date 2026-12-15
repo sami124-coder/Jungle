@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 3,
+  "mode": "inspect-pose",
+  "status": "completed",
+  "createdAt": "2026-11-27T14:12:03.102Z",
+  "source": {
+    "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-adventurer/topology/model.glb",
+    "sha256": "290af8b4cdfe6a017fcffa85c8191f28663a59becac5cbb3596e2bb2ebe8ff53",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": null
+  },
+  "request": {
+    "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-adventurer/topology/model.glb",
+    "inspectPose": "{\"joints\":[{\"joint\":\"shoulder.r\",\"rotation\":[0.7,0,-0.75]},{\"joint\":\"forearm_stretch.r\",\"rotation\":[1.6,0,0]}],\"observe\":[\"hand.r\"]}"
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "completed",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "not_run"
+    },
+    "warnings": [],
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts.",
+    "nodes": [
+      {
+        "nodeIndex": 6,
+        "name": "hand.r",
+        "restPosition": [
+          -0.6744811697790697,
+          1.5860524367099107,
+          -0.22924269896078353
+        ],
+        "position": [
+          -0.3011396806487718,
+          1.958537943692179,
+          -0.0049556346231159065
+        ],
+        "displacement": [
+          0.3733414891302979,
+          0.37248550698226834,
+          0.22428706433766762
+        ],
+        "restAxes": {
+          "x": [
+            -0.06872456426999757,
+            0.9976356721053814,
+            -0.000002956851826314334
+          ],
+          "y": [
+            -0.9920206631104793,
+            -0.06833733315638063,
+            0.10594816118705669
+          ],
+          "z": [
+            0.10569748025603867,
+            0.00728416092461314,
+            0.9943716526868355
+          ]
+        },
+        "axes": {
+          "x": [
+            0.44495857151202417,
+            0.6459646181732797,
+            -0.6202754079489433
+          ],
+          "y": [
+            0.6187823321763983,
+            0.27893374077070526,
+            0.7343734701403629
+          ],
+          "z": [
+            0.6473950264624039,
+            -0.7105812636943198,
+            -0.2755974372129153
+          ]
+        }
+      }
+    ]
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-IpbHkE/report.json",
+    "frames": []
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-adventurer/topology/model.glb",
+    "sourceSha256": "290af8b4cdfe6a017fcffa85c8191f28663a59becac5cbb3596e2bb2ebe8ff53",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "head.x"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "neck.x"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "hand.l"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "forearm_stretch.l"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "arm_stretch.l"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "shoulder.l"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "hand.r"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "forearm_stretch.r"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "arm_stretch.r"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "shoulder.r"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "spine_03.x"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "spine_02.x"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "spine_01.x"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "toes_01.l"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "foot.l"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "leg_stretch.l"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "thigh_stretch.l"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "toes_01.r"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "foot.r"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "leg_stretch.r"
+      },
+      {
+        "nodeIndex": 20,
+        "name": "thigh_stretch.r"
+      },
+      {
+        "nodeIndex": 21,
+        "name": "root.x"
+      },
+      {
+        "nodeIndex": 22,
+        "name": "model"
+      },
+      {
+        "nodeIndex": 23,
+        "name": "InputSkeleton_Armature"
+      }
+    ],
+    "pose": {
+      "joints": [
+        {
+          "joint": "shoulder.r",
+          "rotation": [
+            0.7,
+            0,
+            -0.75
+          ]
+        },
+        {
+          "joint": "forearm_stretch.r",
+          "rotation": [
+            1.6,
+            0,
+            0
+          ]
+        }
+      ],
+      "observe": [
+        "hand.r"
+      ]
+    },
+    "nodes": [
+      {
+        "nodeIndex": 6,
+        "name": "hand.r",
+        "restPosition": [
+          -0.6744811697790697,
+          1.5860524367099107,
+          -0.22924269896078353
+        ],
+        "position": [
+          -0.3011396806487718,
+          1.958537943692179,
+          -0.0049556346231159065
+        ],
+        "displacement": [
+          0.3733414891302979,
+          0.37248550698226834,
+          0.22428706433766762
+        ],
+        "restAxes": {
+          "x": [
+            -0.06872456426999757,
+            0.9976356721053814,
+            -0.000002956851826314334
+          ],
+          "y": [
+            -0.9920206631104793,
+            -0.06833733315638063,
+            0.10594816118705669
+          ],
+          "z": [
+            0.10569748025603867,
+            0.00728416092461314,
+            0.9943716526868355
+          ]
+        },
+        "axes": {
+          "x": [
+            0.44495857151202417,
+            0.6459646181732797,
+            -0.6202754079489433
+          ],
+          "y": [
+            0.6187823321763983,
+            0.27893374077070526,
+            0.7343734701403629
+          ],
+          "z": [
+            0.6473950264624039,
+            -0.7105812636943198,
+            -0.2755974372129153
+          ]
+        }
+      }
+    ]
+  }
+}

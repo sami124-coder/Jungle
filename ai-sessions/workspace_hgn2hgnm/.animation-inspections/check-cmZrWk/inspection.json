@@ -1,0 +1,670 @@
+{
+  "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-adventurer/topology/model.glb",
+  "sourceSha256": "26cf6bbbccc61fc3a524dbb3f4145b252996d37cc8a9d36d26b34fda521bb5c6",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "head.x"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "neck.x"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "hand.l"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "forearm_stretch.l"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "arm_stretch.l"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "shoulder.l"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "hand.r"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "forearm_stretch.r"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "arm_stretch.r"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "shoulder.r"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "spine_03.x"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "spine_02.x"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "spine_01.x"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "toes_01.l"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "foot.l"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "leg_stretch.l"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "thigh_stretch.l"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "toes_01.r"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "foot.r"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "leg_stretch.r"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "thigh_stretch.r"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "root.x"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "model"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "Armature"
+    }
+  ],
+  "rigging": {
+    "status": "bound",
+    "skinCount": 1,
+    "jointCount": 22,
+    "activeSkinCount": 1,
+    "issues": []
+  },
+  "animationSource": "wprefabs/fantasy-adventurer/assets/models/model-adventurer/topology/animation.js",
+  "animationSourceSha256": "71072f9d5d54087ac683bcb888a93c09e84124843dc50ff144a80508600a92e6",
+  "sampledSha256": "f5edf56b7872e59710aa163381c6828341d5e95ed2d103ed5a0e82c9c00f5876",
+  "animations": [
+    {
+      "animationIndex": 0,
+      "animationName": "Idle",
+      "duration": 2.4000000953674316,
+      "channels": [
+        {
+          "nodeIndex": 12,
+          "nodeName": "spine_01.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "spine_02.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "spine_03.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "neck.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "head.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "shoulder.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "forearm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "hand.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "shoulder.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "forearm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 6,
+          "nodeName": "hand.r",
+          "path": "rotation"
+        }
+      ],
+      "name": "Idle"
+    },
+    {
+      "animationIndex": 1,
+      "animationName": "BackpackOpen",
+      "duration": 1.2000000476837158,
+      "channels": [
+        {
+          "nodeIndex": 12,
+          "nodeName": "spine_01.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "spine_02.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "spine_03.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "neck.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "head.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "shoulder.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "forearm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "hand.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "shoulder.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "forearm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 6,
+          "nodeName": "hand.r",
+          "path": "rotation"
+        }
+      ],
+      "name": "BackpackOpen"
+    },
+    {
+      "animationIndex": 2,
+      "animationName": "BackpackClose",
+      "duration": 0.8999999761581421,
+      "channels": [
+        {
+          "nodeIndex": 12,
+          "nodeName": "spine_01.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "spine_02.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "spine_03.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "neck.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "head.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "shoulder.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "forearm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "hand.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "shoulder.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "forearm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 6,
+          "nodeName": "hand.r",
+          "path": "rotation"
+        }
+      ],
+      "name": "BackpackClose"
+    },
+    {
+      "animationIndex": 3,
+      "animationName": "TakeRope",
+      "duration": 1.5,
+      "channels": [
+        {
+          "nodeIndex": 12,
+          "nodeName": "spine_01.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "spine_02.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "spine_03.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "neck.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "head.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "shoulder.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "forearm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "hand.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "shoulder.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "forearm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 6,
+          "nodeName": "hand.r",
+          "path": "rotation"
+        }
+      ],
+      "name": "TakeRope"
+    },
+    {
+      "animationIndex": 4,
+      "animationName": "HoldRope",
+      "duration": 1.2000000476837158,
+      "channels": [
+        {
+          "nodeIndex": 12,
+          "nodeName": "spine_01.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "spine_02.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "spine_03.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "neck.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "head.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "shoulder.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "forearm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "hand.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "shoulder.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "forearm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 6,
+          "nodeName": "hand.r",
+          "path": "rotation"
+        }
+      ],
+      "name": "HoldRope"
+    },
+    {
+      "animationIndex": 5,
+      "animationName": "TakeMedicine",
+      "duration": 1.2999999523162842,
+      "channels": [
+        {
+          "nodeIndex": 12,
+          "nodeName": "spine_01.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "spine_02.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "spine_03.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "neck.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "head.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "shoulder.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "forearm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "hand.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "shoulder.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "forearm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 6,
+          "nodeName": "hand.r",
+          "path": "rotation"
+        }
+      ],
+      "name": "TakeMedicine"
+    },
+    {
+      "animationIndex": 6,
+      "animationName": "DrinkMedicine",
+      "duration": 1.7000000476837158,
+      "channels": [
+        {
+          "nodeIndex": 12,
+          "nodeName": "spine_01.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "spine_02.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "spine_03.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "neck.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "head.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "shoulder.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "forearm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "hand.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "shoulder.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "forearm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 6,
+          "nodeName": "hand.r",
+          "path": "rotation"
+        }
+      ],
+      "name": "DrinkMedicine"
+    },
+    {
+      "animationIndex": 7,
+      "animationName": "ReturnItem",
+      "duration": 1,
+      "channels": [
+        {
+          "nodeIndex": 12,
+          "nodeName": "spine_01.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "spine_02.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "spine_03.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "neck.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "head.x",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "shoulder.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "forearm_stretch.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "hand.l",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "shoulder.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "forearm_stretch.r",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 6,
+          "nodeName": "hand.r",
+          "path": "rotation"
+        }
+      ],
+      "name": "ReturnItem"
+    }
+  ],
+  "warnings": [],
+  "duration": 1.2000000476837158,
+  "animation": {
+    "name": "BackpackOpen",
+    "times": [
+      1.1
+    ]
+  },
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "time": 1.1,
+      "mesh": ".animation-inspections/check-cmZrWk/0-mesh.png",
+      "skeleton": ".animation-inspections/check-cmZrWk/0-skeleton.png",
+      "skinContinuity": {
+        "weightTolerance": 0.0001,
+        "poseEvaluated": true,
+        "meshes": [
+          {
+            "meshNodeIndex": 22,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12042,
+            "positionTolerance": 0.0000025079935047980974,
+            "separationTolerance": 0.000025079934503772693,
+            "candidatePairCount": 5528,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "samples": [],
+        "samplesTruncated": false,
+        "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+      }
+    }
+  ]
+}

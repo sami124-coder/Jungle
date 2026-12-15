@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 4,
+  "resourceId": "model-rope-line",
+  "displayName": "绳索线段",
+  "summary": "沿 +Z 从原点到 1 米的单位长度麻绳，运行时按两点距离拉伸并转向，用于抛绳与连接。"
+}

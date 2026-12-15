@@ -1,0 +1,207 @@
+{
+  "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-adventurer/topology/model.glb",
+  "sourceSha256": "26cf6bbbccc61fc3a524dbb3f4145b252996d37cc8a9d36d26b34fda521bb5c6",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "head.x"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "neck.x"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "hand.l"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "forearm_stretch.l"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "arm_stretch.l"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "shoulder.l"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "hand.r"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "forearm_stretch.r"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "arm_stretch.r"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "shoulder.r"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "spine_03.x"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "spine_02.x"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "spine_01.x"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "toes_01.l"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "foot.l"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "leg_stretch.l"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "thigh_stretch.l"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "toes_01.r"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "foot.r"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "leg_stretch.r"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "thigh_stretch.r"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "root.x"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "model"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "Armature"
+    }
+  ],
+  "rigging": {
+    "status": "bound",
+    "skinCount": 1,
+    "jointCount": 22,
+    "activeSkinCount": 1,
+    "issues": []
+  },
+  "sampledSha256": "ee1c322e9b593dcb4afac37e8f38d55a7fb3b20cfeb2d883aff477fccd6fac93",
+  "animations": [],
+  "warnings": [],
+  "pose": {
+    "joints": [
+      {
+        "joint": "forearm_stretch.r",
+        "rotation": [
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "observe": [
+      "hand.r"
+    ]
+  },
+  "nodes": [
+    {
+      "nodeIndex": 6,
+      "name": "hand.r",
+      "restPosition": [
+        -0.5709376774041864,
+        1.1155519185756693,
+        -0.022878764982834393
+      ],
+      "position": [
+        -0.5051390448682742,
+        1.2985194136737939,
+        0.11395044114802937
+      ],
+      "displacement": [
+        0.06579863253591223,
+        0.1829674950981246,
+        0.13682920613086375
+      ],
+      "restAxes": {
+        "x": [
+          0.11409540425982906,
+          -0.681465399530213,
+          -0.7229018937379493
+        ],
+        "y": [
+          -0.7229025606733819,
+          -0.5560783180222616,
+          0.41010826862841937
+        ],
+        "z": [
+          -0.6814645745143516,
+          0.4757961976362852,
+          -0.556079141846578
+        ]
+      },
+      "axes": {
+        "x": [
+          -0.590143965442625,
+          -0.8022481680825378,
+          -0.09015529302190482
+        ],
+        "y": [
+          -0.3936992330871393,
+          0.18850296184756518,
+          0.8997041442837161
+        ],
+        "z": [
+          -0.7047913550413649,
+          0.5664490970137559,
+          -0.4270884760225417
+        ]
+      }
+    }
+  ],
+  "views": [
+    "+Z",
+    "+X"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X"
+    ],
+    "focus": {
+      "center": [
+        -0.4,
+        1.55,
+        -0.1
+      ],
+      "radius": 0.6
+    }
+  },
+  "framing": "Fixed model-space focus; inspect the full model separately.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-MIuLFh/0-mesh.png",
+      "skeleton": ".animation-inspections/check-MIuLFh/0-skeleton.png"
+    }
+  ]
+}

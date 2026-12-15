@@ -1,0 +1,223 @@
+{
+  "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-adventurer/topology/model.glb",
+  "sourceSha256": "290af8b4cdfe6a017fcffa85c8191f28663a59becac5cbb3596e2bb2ebe8ff53",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "head.x"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "neck.x"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "hand.l"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "forearm_stretch.l"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "arm_stretch.l"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "shoulder.l"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "hand.r"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "forearm_stretch.r"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "arm_stretch.r"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "shoulder.r"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "spine_03.x"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "spine_02.x"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "spine_01.x"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "toes_01.l"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "foot.l"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "leg_stretch.l"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "thigh_stretch.l"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "toes_01.r"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "foot.r"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "leg_stretch.r"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "thigh_stretch.r"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "root.x"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "model"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "InputSkeleton_Armature"
+    }
+  ],
+  "rigging": {
+    "status": "bound",
+    "skinCount": 1,
+    "jointCount": 22,
+    "activeSkinCount": 1,
+    "issues": []
+  },
+  "sampledSha256": "0ff0a7b573b4bb1beb9648042c89242720af6dbc413fba5f9248faa73941832b",
+  "animations": [],
+  "warnings": [],
+  "pose": {
+    "joints": [
+      {
+        "joint": "shoulder.r",
+        "rotation": [
+          0.55,
+          0,
+          -0.6
+        ]
+      },
+      {
+        "joint": "forearm_stretch.r",
+        "rotation": [
+          2.9,
+          0,
+          0
+        ]
+      },
+      {
+        "joint": "head.x",
+        "rotation": [
+          -0.18,
+          0,
+          0
+        ]
+      }
+    ],
+    "observe": [
+      "hand.r"
+    ]
+  },
+  "nodes": [
+    {
+      "nodeIndex": 6,
+      "name": "hand.r",
+      "restPosition": [
+        -0.6744811697790697,
+        1.5860524367099107,
+        -0.22924269896078353
+      ],
+      "position": [
+        -0.28661138388726887,
+        1.7567897477607748,
+        -0.15343897784774793
+      ],
+      "displacement": [
+        0.3878697858918008,
+        0.1707373110508641,
+        0.0758037211130356
+      ],
+      "restAxes": {
+        "x": [
+          -0.06872456426999757,
+          0.9976356721053814,
+          -0.000002956851826314334
+        ],
+        "y": [
+          -0.9920206631104793,
+          -0.06833733315638063,
+          0.10594816118705669
+        ],
+        "z": [
+          0.10569748025603867,
+          0.00728416092461314,
+          0.9943716526868355
+        ]
+      },
+      "axes": {
+        "x": [
+          0.3968682471331351,
+          0.7844914992759676,
+          -0.4765172420607855
+        ],
+        "y": [
+          0.8628849620519986,
+          -0.495868377398071,
+          -0.0976938819022217
+        ],
+        "z": [
+          -0.31292990738915905,
+          -0.3724079656103823,
+          -0.8737203100600035
+        ]
+      }
+    }
+  ],
+  "views": [
+    "+Z",
+    "oblique"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "oblique"
+    ],
+    "focus": {
+      "center": [
+        -0.1,
+        1.6,
+        -0.1
+      ],
+      "radius": 0.55
+    }
+  },
+  "framing": "Fixed model-space focus; inspect the full model separately.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-JsY8O7/0-mesh.png",
+      "skeleton": ".animation-inspections/check-JsY8O7/0-skeleton.png"
+    }
+  ]
+}

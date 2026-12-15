@@ -1,0 +1,36 @@
+{
+  "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-adventurer/topology/model.glb",
+  "sourceSha256": "77b89373cf53aeadad833d4ea1a025d748a71109ec0efa63021206f47de3ca18",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "model"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "77b89373cf53aeadad833d4ea1a025d748a71109ec0efa63021206f47de3ca18",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "-Z",
+    "oblique"
+  ],
+  "renderOptions": {
+    "views": [
+      "-Z",
+      "oblique"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-x83rCI/0-mesh.png"
+    }
+  ]
+}
