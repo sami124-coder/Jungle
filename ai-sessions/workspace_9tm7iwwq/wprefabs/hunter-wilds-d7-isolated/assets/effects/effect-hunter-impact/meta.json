@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 4,
+  "resourceId": "effect-hunter-impact",
+  "displayName": "猎杀者能量冲击",
+  "summary": "黄绿色能量冲击特效：中心强光核心炸开为弧形能量碎片与细密火花，并伴随扩散冲击环，一次性播放约 0.6 秒后自然消散，用于近战命中与空中俯冲落点的战斗反馈。"
+}
