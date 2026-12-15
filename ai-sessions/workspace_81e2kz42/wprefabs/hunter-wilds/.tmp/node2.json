@@ -1,0 +1,4068 @@
+{
+ "id": 2,
+ "basic": {
+  "nodeName": "Spike01",
+  "pos": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "rot": {
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "w": 1
+  },
+  "scale": {
+   "x": 1,
+   "y": 1,
+   "z": 1
+  },
+  "tag": "Untagged",
+  "parentId": 1,
+  "isActive": true,
+  "layer": 0,
+  "isGameMod": false,
+  "isStatic": false
+ },
+ "effects": {
+  "particleSystemData": {
+   "effectRootId": 1,
+   "randomSeed": 0,
+   "autoRandomSeed": true,
+   "main": {
+    "duration": 1,
+    "loop": false,
+    "prewarm": false,
+    "startDelay": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "startLifetime": {
+     "mode": "twoConstants",
+     "min": 0.5,
+     "max": 0.4,
+     "multiplier": 0.4,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "startSpeed": {
+     "mode": "twoConstants",
+     "min": 4,
+     "max": 10,
+     "multiplier": 10,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "startSize3D": false,
+    "startSizeX": {
+     "mode": "twoConstants",
+     "min": 0.3,
+     "max": 0.8,
+     "multiplier": 0.8,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "startSizeY": {
+     "mode": "twoConstants",
+     "min": 6,
+     "max": 5,
+     "multiplier": 5,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "startSizeZ": {
+     "mode": "twoConstants",
+     "min": 1.5,
+     "max": 2.5,
+     "multiplier": 2.5,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "startRotation3D": false,
+    "startRotationX": {
+     "mode": "twoConstants",
+     "min": 6.283185,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "startRotationY": {
+     "mode": "twoConstants",
+     "min": 1.57079625,
+     "max": 1.57079625,
+     "multiplier": 1.57079625,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "startRotationZ": {
+     "mode": "twoConstants",
+     "min": 0,
+     "max": 6.283185,
+     "multiplier": 6.283185,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "flipRotation": 0,
+    "startColor": {
+     "mode": "color",
+     "minColor": [
+      0.111932434,
+      0.02303671,
+      0.00439144159,
+      1
+     ],
+     "maxColor": [
+      0.0185002182,
+      0.660492539,
+      1,
+      1
+     ],
+     "minGradient": {
+      "mode": "blend",
+      "colorKeys": [
+       {
+        "time": 0,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       },
+       {
+        "time": 1,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       }
+      ],
+      "alphaKeys": [
+       {
+        "time": 0,
+        "alpha": 1
+       },
+       {
+        "time": 1,
+        "alpha": 1
+       }
+      ]
+     },
+     "maxGradient": {
+      "mode": "blend",
+      "colorKeys": [
+       {
+        "time": 0,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       },
+       {
+        "time": 1,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       }
+      ],
+      "alphaKeys": [
+       {
+        "time": 0,
+        "alpha": 1
+       },
+       {
+        "time": 1,
+        "alpha": 1
+       }
+      ]
+     }
+    },
+    "gravityModifier": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "simulationSpace": "local",
+    "simulationSpeed": 1,
+    "useUnscaledTime": false,
+    "scalingMode": "hierarchy",
+    "playOnAwake": true,
+    "maxParticles": 1000,
+    "stopAction": "none",
+    "cullingMode": "automatic",
+    "emitterVelocityMode": "rigidbody",
+    "emitterVelocity": [
+     0,
+     0,
+     0
+    ],
+    "ringBufferMode": "disabled",
+    "ringBufferLoopRange": [
+     0,
+     1
+    ]
+   },
+   "emission": {
+    "enabled": true,
+    "rateOverTime": {
+     "mode": "constant",
+     "min": 10,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "rateOverDistance": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "bursts": [
+     {
+      "time": 0,
+      "count": {
+       "mode": "constant",
+       "min": 30,
+       "max": 15,
+       "multiplier": 15,
+       "minCurve": {
+        "preWrap": "clampForever",
+        "postWrap": "clampForever",
+        "keys": [
+         {
+          "time": 0,
+          "value": 1,
+          "inTangent": 0,
+          "outTangent": 0,
+          "inWeight": 0,
+          "outWeight": 0,
+          "weightedMode": "none"
+         },
+         {
+          "time": 1,
+          "value": 1,
+          "inTangent": 0,
+          "outTangent": 0,
+          "inWeight": 0,
+          "outWeight": 0,
+          "weightedMode": "none"
+         }
+        ]
+       },
+       "maxCurve": {
+        "preWrap": "clampForever",
+        "postWrap": "clampForever",
+        "keys": [
+         {
+          "time": 0,
+          "value": 1,
+          "inTangent": 0,
+          "outTangent": 0,
+          "inWeight": 0,
+          "outWeight": 0,
+          "weightedMode": "none"
+         },
+         {
+          "time": 1,
+          "value": 1,
+          "inTangent": 0,
+          "outTangent": 0,
+          "inWeight": 0,
+          "outWeight": 0,
+          "weightedMode": "none"
+         }
+        ]
+       }
+      },
+      "cycleCount": 1,
+      "repeatInterval": 0.01,
+      "probability": 1
+     }
+    ]
+   },
+   "shape": {
+    "enabled": true,
+    "type": "sphere",
+    "randomDirectionAmount": 0,
+    "sphericalDirectionAmount": 0,
+    "randomPositionAmount": 0,
+    "alignToDirection": false,
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ],
+    "boxThickness": [
+     0,
+     0,
+     0
+    ],
+    "meshShapeType": "vertex",
+    "useMeshMaterialIndex": false,
+    "meshMaterialIndex": 0,
+    "useMeshColors": true,
+    "normalOffset": 0,
+    "meshSpawnMode": "random",
+    "meshSpawnSpread": 0,
+    "meshSpawnSpeed": {
+     "mode": "constant",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "radius": 0.01,
+    "radiusThickness": 1,
+    "angle": 60,
+    "length": 5,
+    "donutRadius": 0.2,
+    "radiusMode": "random",
+    "radiusSpread": 0,
+    "radiusSpeed": {
+     "mode": "constant",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "arc": 360,
+    "arcMode": "random",
+    "arcSpread": 0,
+    "arcSpeed": {
+     "mode": "constant",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "mesh": null
+   },
+   "velocityOverLifetime": {
+    "enabled": false,
+    "x": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "y": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "z": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "orbitalX": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "orbitalY": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "orbitalZ": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "orbitalOffsetX": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "orbitalOffsetY": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "orbitalOffsetZ": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "radial": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "speedModifier": {
+     "mode": "constant",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "space": "local"
+   },
+   "limitVelocityOverLifetime": {
+    "enabled": true,
+    "separateAxes": false,
+    "limit": {
+     "mode": "constant",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "limitX": {
+     "mode": "constant",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "limitY": {
+     "mode": "constant",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "limitZ": {
+     "mode": "constant",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "dampen": 0.1,
+    "space": "local",
+    "drag": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "multiplyDragByParticleSize": false,
+    "multiplyDragByParticleVelocity": false
+   },
+   "inheritVelocity": {
+    "enabled": false,
+    "mode": "initial",
+    "curve": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    }
+   },
+   "lifetimeByEmitterSpeed": {
+    "enabled": false,
+    "curve": {
+     "mode": "curve",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": -0.8,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0.2,
+        "inTangent": -0.8,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "range": [
+     0,
+     1
+    ]
+   },
+   "forceOverLifetime": {
+    "enabled": false,
+    "x": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "y": {
+     "mode": "constant",
+     "min": 0,
+     "max": -8,
+     "multiplier": -8,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "z": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "space": "world",
+    "randomized": false
+   },
+   "colorOverLifetime": {
+    "enabled": true,
+    "color": {
+     "mode": "gradient",
+     "minColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "maxColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "minGradient": {
+      "mode": "blend",
+      "colorKeys": [
+       {
+        "time": 0,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       },
+       {
+        "time": 1,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       }
+      ],
+      "alphaKeys": [
+       {
+        "time": 0,
+        "alpha": 1
+       },
+       {
+        "time": 1,
+        "alpha": 1
+       }
+      ]
+     },
+     "maxGradient": {
+      "mode": "blend",
+      "colorKeys": [
+       {
+        "time": 0,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       },
+       {
+        "time": 1,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       }
+      ],
+      "alphaKeys": [
+       {
+        "time": 0,
+        "alpha": 1
+       },
+       {
+        "time": 0.3735256,
+        "alpha": 1
+       },
+       {
+        "time": 1,
+        "alpha": 0
+       }
+      ]
+     }
+    }
+   },
+   "colorBySpeed": {
+    "enabled": false,
+    "color": {
+     "mode": "gradient",
+     "minColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "maxColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "minGradient": {
+      "mode": "blend",
+      "colorKeys": [
+       {
+        "time": 0,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       },
+       {
+        "time": 1,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       }
+      ],
+      "alphaKeys": [
+       {
+        "time": 0,
+        "alpha": 1
+       },
+       {
+        "time": 1,
+        "alpha": 1
+       }
+      ]
+     },
+     "maxGradient": {
+      "mode": "blend",
+      "colorKeys": [
+       {
+        "time": 0,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       },
+       {
+        "time": 1,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       }
+      ],
+      "alphaKeys": [
+       {
+        "time": 0,
+        "alpha": 1
+       },
+       {
+        "time": 1,
+        "alpha": 1
+       }
+      ]
+     }
+    },
+    "range": [
+     0,
+     1
+    ]
+   },
+   "sizeOverLifetime": {
+    "enabled": true,
+    "separateAxes": false,
+    "x": {
+     "mode": "curve",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 2.45572281,
+        "outTangent": 2.45572281,
+        "inWeight": 0.333333343,
+        "outWeight": 0.101214565,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0.734104156,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 2,
+        "outTangent": 2,
+        "inWeight": 0,
+        "outWeight": 0,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0,
+        "outWeight": 0,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "y": {
+     "mode": "curve",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 2,
+        "outTangent": 2,
+        "inWeight": 0,
+        "outWeight": 0,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0,
+        "outWeight": 0,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "z": {
+     "mode": "curve",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 2,
+        "outTangent": 2,
+        "inWeight": 0,
+        "outWeight": 0,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0,
+        "outWeight": 0,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    }
+   },
+   "sizeBySpeed": {
+    "enabled": false,
+    "separateAxes": false,
+    "x": {
+     "mode": "curve",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 1,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 1,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "y": {
+     "mode": "curve",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 1,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 1,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "z": {
+     "mode": "curve",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 1,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 1,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "range": [
+     0,
+     1
+    ]
+   },
+   "rotationOverLifetime": {
+    "enabled": true,
+    "separateAxes": false,
+    "x": {
+     "mode": "twoConstants",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "y": {
+     "mode": "twoConstants",
+     "min": 0,
+     "max": -10.4719753,
+     "multiplier": -10.4719753,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "z": {
+     "mode": "twoConstants",
+     "min": -0.7853981,
+     "max": 0.7853981,
+     "multiplier": 0.7853981,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    }
+   },
+   "rotationBySpeed": {
+    "enabled": false,
+    "separateAxes": false,
+    "x": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "y": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "z": {
+     "mode": "constant",
+     "min": 0.7853982,
+     "max": 0.7853982,
+     "multiplier": 0.7853982,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "range": [
+     0,
+     1
+    ]
+   },
+   "noise": {
+    "enabled": false,
+    "separateAxes": false,
+    "strengthX": {
+     "mode": "constant",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "strengthY": {
+     "mode": "constant",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "strengthZ": {
+     "mode": "constant",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "frequency": 0.5,
+    "damping": true,
+    "octaveCount": 1,
+    "octaveMultiplier": 0.5,
+    "octaveScale": 2,
+    "quality": "high",
+    "scrollSpeed": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "remapEnabled": false,
+    "remapX": {
+     "mode": "curve",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 1,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 1,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "remapY": {
+     "mode": "curve",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 1,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 1,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "remapZ": {
+     "mode": "curve",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 1,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 1,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "positionAmount": {
+     "mode": "constant",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "rotationAmount": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "sizeAmount": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    }
+   },
+   "textureSheetAnimation": {
+    "enabled": false,
+    "mode": "grid",
+    "numTilesX": 1,
+    "numTilesY": 1,
+    "animation": "wholeSheet",
+    "rowMode": "random",
+    "rowIndex": 0,
+    "timeMode": "lifetime",
+    "fps": 30,
+    "frameOverTime": {
+     "mode": "curve",
+     "min": 0.9999,
+     "max": 0.9999,
+     "multiplier": 0.9999,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 1,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 1,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "speedRange": [
+     0,
+     1
+    ],
+    "startFrame": {
+     "mode": "constant",
+     "min": 0,
+     "max": 0,
+     "multiplier": 0,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 0,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "cycleCount": 1,
+    "uvChannelMask": -1
+   },
+   "trails": {
+    "enabled": false,
+    "mode": "perParticle",
+    "ratio": 1,
+    "lifetime": {
+     "mode": "constant",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "minVertexDistance": 0.2,
+    "textureMode": "stretch",
+    "worldSpace": false,
+    "dieWithParticles": true,
+    "sizeAffectsWidth": true,
+    "sizeAffectsLifetime": false,
+    "inheritParticleColor": true,
+    "colorOverLifetime": {
+     "mode": "color",
+     "minColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "maxColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "minGradient": {
+      "mode": "blend",
+      "colorKeys": [
+       {
+        "time": 0,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       },
+       {
+        "time": 1,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       }
+      ],
+      "alphaKeys": [
+       {
+        "time": 0,
+        "alpha": 1
+       },
+       {
+        "time": 1,
+        "alpha": 1
+       }
+      ]
+     },
+     "maxGradient": {
+      "mode": "blend",
+      "colorKeys": [
+       {
+        "time": 0,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       },
+       {
+        "time": 1,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       }
+      ],
+      "alphaKeys": [
+       {
+        "time": 0,
+        "alpha": 1
+       },
+       {
+        "time": 1,
+        "alpha": 1
+       }
+      ]
+     }
+    },
+    "widthOverTrail": {
+     "mode": "constant",
+     "min": 1,
+     "max": 1,
+     "multiplier": 1,
+     "minCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     },
+     "maxCurve": {
+      "preWrap": "clampForever",
+      "postWrap": "clampForever",
+      "keys": [
+       {
+        "time": 0,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       },
+       {
+        "time": 1,
+        "value": 1,
+        "inTangent": 0,
+        "outTangent": 0,
+        "inWeight": 0.333333343,
+        "outWeight": 0.333333343,
+        "weightedMode": "none"
+       }
+      ]
+     }
+    },
+    "colorOverTrail": {
+     "mode": "color",
+     "minColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "maxColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "minGradient": {
+      "mode": "blend",
+      "colorKeys": [
+       {
+        "time": 0,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       },
+       {
+        "time": 1,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       }
+      ],
+      "alphaKeys": [
+       {
+        "time": 0,
+        "alpha": 1
+       },
+       {
+        "time": 1,
+        "alpha": 1
+       }
+      ]
+     },
+     "maxGradient": {
+      "mode": "blend",
+      "colorKeys": [
+       {
+        "time": 0,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       },
+       {
+        "time": 1,
+        "color": [
+         1,
+         1,
+         1
+        ]
+       }
+      ],
+      "alphaKeys": [
+       {
+        "time": 0,
+        "alpha": 1
+       },
+       {
+        "time": 1,
+        "alpha": 1
+       }
+      ]
+     }
+    },
+    "generateLightingData": false,
+    "shadowBias": 0.5,
+    "ribbonCount": 1,
+    "splitSubEmitterRibbons": false,
+    "attachRibbonsToTransform": false
+   },
+   "renderer": {
+    "renderMode": "stretch",
+    "alignment": "view",
+    "sortMode": "none",
+    "sortingFudge": 0,
+    "normalDirection": 1,
+    "minParticleSize": 0,
+    "maxParticleSize": 32,
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "flip": [
+     0,
+     0.5,
+     0
+    ],
+    "allowRoll": true,
+    "enabled": true,
+    "shadowCastingMode": "off",
+    "receiveShadows": false,
+    "sortingLayerID": 0,
+    "sortingOrder": 0,
+    "renderingLayerMask": 4294967295,
+    "enableGPUInstancing": true,
+    "shadowBias": 0,
+    "cameraVelocityScale": 0,
+    "velocityScale": 0,
+    "lengthScale": 2,
+    "freeformStretching": true,
+    "rotateWithStretchDirection": true,
+    "meshDistribution": "uniformRandom",
+    "applyActiveColorSpace": false,
+    "material": 1,
+    "trailMaterial": null,
+    "meshes": [],
+    "activeVertexStreams": [
+     "position",
+     "normal",
+     "color",
+     "uV",
+     "uV2",
+     "custom1XYZW",
+     "custom2XYZW"
+    ]
+   },
+   "subEmitters": {
+    "enabled": false,
+    "emitters": []
+   }
+  }
+ }
+}

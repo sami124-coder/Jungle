@@ -1,0 +1,8 @@
+﻿workspace_7t6pr4cz | stylized-forest-tree | respawnY=0 jump=0 move=0 spawnPts=0 nodes=1 scripts=1
+workspace_81e2kz42 | hunter-wilds | respawnY=0 jump=0 move=0 spawnPts=0 nodes=19 scripts=1
+workspace_b687xcfn | clay-adventurer | respawnY=0 jump=0 move=0 spawnPts=0 nodes=1 scripts=1
+workspace_fhi4ptvf | skeleton-jungle | respawnY=0 jump=0 move=0 spawnPts=0 nodes=296 scripts=1
+workspace_mdrxmlzl | fantasy-adventurer | respawnY=0 jump=0 move=0 spawnPts=0 nodes=1 scripts=1
+workspace_o52qeu1b | forest-walk | respawnY=0 jump=0 move=0 spawnPts=0 nodes=1020 scripts=1
+workspace_pcetbsxt | forest-walk | respawnY=0 jump=0 move=0 spawnPts=0 nodes=1020 scripts=1
+workspace_zfu7754i | jungle-movement-fix | respawnY=0 jump=0 move=0 spawnPts=0 nodes=1 scripts=1

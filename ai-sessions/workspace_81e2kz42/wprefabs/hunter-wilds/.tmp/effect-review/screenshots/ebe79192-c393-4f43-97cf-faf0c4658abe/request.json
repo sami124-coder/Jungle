@@ -1,0 +1,53 @@
+{
+  "captureId": "ebe79192-c393-4f43-97cf-faf0c4658abe",
+  "sha256": "5b9aa347844f958c306489ef6e3f77d5d300b33851426366d90ce7f3ac866112",
+  "sessionID": "effect-skill-ebe79192-c393-4f43-97cf-faf0c4658abe",
+  "prefabId": "hunter-wilds",
+  "resourceId": "effect-hunter-impact",
+  "plan": {
+    "frames": [
+      3,
+      5,
+      7,
+      8,
+      11,
+      13,
+      16,
+      18,
+      21,
+      24,
+      27,
+      30,
+      33,
+      36,
+      39,
+      42
+    ],
+    "times": [
+      0.05,
+      0.08333333333333333,
+      0.11666666666666667,
+      0.13333333333333333,
+      0.18333333333333332,
+      0.21666666666666667,
+      0.26666666666666666,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7
+    ],
+    "seed": 9137
+  },
+  "renderOptions": {
+    "version": 1,
+    "camera": null,
+    "depthPreset": "empty",
+    "motion": "auto"
+  },
+  "intentSha256": "ae748b7577a8183cf5cba9266154405fab5d8884014479a29baf0195f30b239c"
+}

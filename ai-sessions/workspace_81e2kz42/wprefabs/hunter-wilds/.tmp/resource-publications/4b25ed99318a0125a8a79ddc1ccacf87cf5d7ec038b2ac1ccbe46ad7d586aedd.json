@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "86448744a98fe10919abf5691b5adae8baf492e6711758024383bc4f81e5116c",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "ui.glb",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/b900j5w5z23p01o9.glb",
+    "contentHash": "70e100fb25b6682c2530c9da64f9613fc02cac021c04dbacc3e51fdd3c3a761c",
+    "displayName": "猎杀者战斗界面"
+  }
+}

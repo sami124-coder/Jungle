@@ -1,0 +1,3217 @@
+{
+  "schemaVersion": 2,
+  "summaryStatus": "degraded",
+  "generatedAt": "2026-11-23T01:47:40.321+08:00",
+  "source": {
+    "turnLogPath": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\projects\\project_s57syoic\\ai-sessions\\workspace_81e2kz42_log\\turn_1795369535580_eulh18cr.ndjson"
+  },
+  "turn": {
+    "workspaceId": "workspace_81e2kz42",
+    "turnId": "turn_1795369535580_eulh18cr",
+    "agentId": "mixcore-agent",
+    "sessionId": "ses_dfc03002fffeQ9cUOaOv6Yy3aq",
+    "status": "aborted",
+    "startedAt": "2026-11-23T01:45:46.599+08:00",
+    "finishedAt": "2026-11-23T01:47:39.046+08:00",
+    "durationMs": 112447,
+    "error": ""
+  },
+  "agents": {
+    "main": {
+      "agentId": "mixcore-agent",
+      "allowedSubagents": [
+        "debug-agent",
+        "effect",
+        "map",
+        "mixcore-agent",
+        "module",
+        "ui"
+      ],
+      "configuredToolNames": [],
+      "allowedToolNames": [],
+      "allowedTools": [],
+      "description": "Agent for douyin playable 3D game-world generation.",
+      "mode": "all",
+      "permissions": [
+        {
+          "permission": "*",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "doom_loop",
+          "pattern": "*",
+          "action": "ask"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "*",
+          "action": "ask"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+          "action": "allow"
+        },
+        {
+          "permission": "question",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "plan_enter",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "plan_exit",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "read",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env",
+          "action": "ask"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.*",
+          "action": "ask"
+        },
+        {
+          "permission": "read",
+          "pattern": "*.env.example",
+          "action": "allow"
+        },
+        {
+          "permission": "*",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "read",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "edit",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "glob",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "grep",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "question",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "todowrite",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "bash",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "archive",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "scene_read",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "scene_execute",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "select_topology_generation",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "aigc_generate_topology",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "resource",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "skill",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "skill",
+          "pattern": "game-design",
+          "action": "allow"
+        },
+        {
+          "permission": "skill",
+          "pattern": "hamlet-skill",
+          "action": "allow"
+        },
+        {
+          "permission": "skill",
+          "pattern": "resource-generation",
+          "action": "allow"
+        },
+        {
+          "permission": "skill",
+          "pattern": "prefab-edit",
+          "action": "allow"
+        },
+        {
+          "permission": "task",
+          "pattern": "*",
+          "action": "deny"
+        },
+        {
+          "permission": "task",
+          "pattern": "mixcore-agent",
+          "action": "allow"
+        },
+        {
+          "permission": "task",
+          "pattern": "module",
+          "action": "allow"
+        },
+        {
+          "permission": "task",
+          "pattern": "ui",
+          "action": "allow"
+        },
+        {
+          "permission": "task",
+          "pattern": "map",
+          "action": "allow"
+        },
+        {
+          "permission": "task",
+          "pattern": "effect",
+          "action": "allow"
+        },
+        {
+          "permission": "task",
+          "pattern": "debug-agent",
+          "action": "allow"
+        },
+        {
+          "permission": "task_list",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "task_wait",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "task_cancel",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "generate_audio",
+          "pattern": "*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+          "action": "allow"
+        },
+        {
+          "permission": "external_directory",
+          "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+          "action": "allow"
+        }
+      ],
+      "sourcePath": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\agents\\mixcore-agent.md",
+      "systemPrompt": "<editor_encrypt_content name=\"awc/8aefedda687e444a762aeb32ad072668\" version=\"7b622e2062aa850b62be7ea609188451\"></editor_encrypt_content>"
+    },
+    "subagents": [
+      {
+        "agentId": "debug-agent",
+        "metadata": {
+          "agentId": "debug-agent",
+          "allowedSubagents": [],
+          "configuredToolNames": [],
+          "allowedToolNames": [],
+          "allowedTools": [],
+          "description": "在指定 WPrefab 中真实验证功能点、封装复用已验证操作，通过快速隔离实验和回归定位修复玩法问题。",
+          "mode": "subagent",
+          "permissions": [
+            {
+              "permission": "*",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "doom_loop",
+              "pattern": "*",
+              "action": "ask"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "*",
+              "action": "ask"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "question",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "plan_enter",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "plan_exit",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "read",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "read",
+              "pattern": "*.env",
+              "action": "ask"
+            },
+            {
+              "permission": "read",
+              "pattern": "*.env.*",
+              "action": "ask"
+            },
+            {
+              "permission": "read",
+              "pattern": "*.env.example",
+              "action": "allow"
+            },
+            {
+              "permission": "*",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "read",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "edit",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "bash",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "glob",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "grep",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "scene_read",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "scene_execute",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "archive",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "wprefab_runtime",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "question",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "skill",
+              "pattern": "debug",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "resource-generation",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "prefab-edit",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "hamlet-skill",
+              "action": "allow"
+            },
+            {
+              "permission": "task",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+              "action": "allow"
+            }
+          ],
+          "sourcePath": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\agents\\debug-agent.md",
+          "systemPrompt": "<editor_encrypt_content name=\"awc/9d6d141f6b49ef1ed0030663e75a313f\" version=\"3c5b0eb5bd2ef943a907920387d10be9\"></editor_encrypt_content>"
+        }
+      },
+      {
+        "agentId": "effect",
+        "metadata": {
+          "agentId": "effect",
+          "allowedSubagents": [],
+          "configuredToolNames": [],
+          "allowedToolNames": [],
+          "allowedTools": [],
+          "description": "负责分配的 Effect 资源及相关行为。",
+          "mode": "subagent",
+          "permissions": [
+            {
+              "permission": "*",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "doom_loop",
+              "pattern": "*",
+              "action": "ask"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "*",
+              "action": "ask"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "question",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "plan_enter",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "plan_exit",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "read",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "read",
+              "pattern": "*.env",
+              "action": "ask"
+            },
+            {
+              "permission": "read",
+              "pattern": "*.env.*",
+              "action": "ask"
+            },
+            {
+              "permission": "read",
+              "pattern": "*.env.example",
+              "action": "allow"
+            },
+            {
+              "permission": "*",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "read",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "edit",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "glob",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "grep",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "question",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "todowrite",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "bash",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "archive",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "scene_read",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "scene_execute",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "select_topology_generation",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "aigc_generate_topology",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "resource",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "skill",
+              "pattern": "game-design",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "hamlet-skill",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "resource-generation",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "prefab-edit",
+              "action": "allow"
+            },
+            {
+              "permission": "task_list",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "task_wait",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "task_cancel",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "generate_audio",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "task",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+              "action": "allow"
+            }
+          ],
+          "sourcePath": "",
+          "systemPrompt": "<editor_encrypt_content name=\"awc/8aefedda687e444a762aeb32ad072668\" version=\"7b622e2062aa850b62be7ea609188451\"></editor_encrypt_content>"
+        }
+      },
+      {
+        "agentId": "map",
+        "metadata": {
+          "agentId": "map",
+          "allowedSubagents": [],
+          "configuredToolNames": [],
+          "allowedToolNames": [],
+          "allowedTools": [],
+          "description": "负责分配的 Map 环境、布局与模型批量摆放。",
+          "mode": "subagent",
+          "permissions": [
+            {
+              "permission": "*",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "doom_loop",
+              "pattern": "*",
+              "action": "ask"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "*",
+              "action": "ask"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "question",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "plan_enter",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "plan_exit",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "read",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "read",
+              "pattern": "*.env",
+              "action": "ask"
+            },
+            {
+              "permission": "read",
+              "pattern": "*.env.*",
+              "action": "ask"
+            },
+            {
+              "permission": "read",
+              "pattern": "*.env.example",
+              "action": "allow"
+            },
+            {
+              "permission": "*",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "read",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "edit",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "glob",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "grep",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "question",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "todowrite",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "bash",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "archive",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "scene_read",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "scene_execute",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "select_topology_generation",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "aigc_generate_topology",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "resource",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "skill",
+              "pattern": "game-design",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "hamlet-skill",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "resource-generation",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "prefab-edit",
+              "action": "allow"
+            },
+            {
+              "permission": "task_list",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "task_wait",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "task_cancel",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "generate_audio",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "task",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+              "action": "allow"
+            }
+          ],
+          "sourcePath": "",
+          "systemPrompt": "<editor_encrypt_content name=\"awc/8aefedda687e444a762aeb32ad072668\" version=\"7b622e2062aa850b62be7ea609188451\"></editor_encrypt_content>"
+        }
+      },
+      {
+        "agentId": "module",
+        "metadata": {
+          "agentId": "module",
+          "allowedSubagents": [],
+          "configuredToolNames": [],
+          "allowedToolNames": [],
+          "allowedTools": [],
+          "description": "负责分配的 Model 资源及其一个或多个实例。",
+          "mode": "subagent",
+          "permissions": [
+            {
+              "permission": "*",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "doom_loop",
+              "pattern": "*",
+              "action": "ask"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "*",
+              "action": "ask"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "question",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "plan_enter",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "plan_exit",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "read",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "read",
+              "pattern": "*.env",
+              "action": "ask"
+            },
+            {
+              "permission": "read",
+              "pattern": "*.env.*",
+              "action": "ask"
+            },
+            {
+              "permission": "read",
+              "pattern": "*.env.example",
+              "action": "allow"
+            },
+            {
+              "permission": "*",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "read",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "edit",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "glob",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "grep",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "question",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "todowrite",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "bash",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "archive",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "scene_read",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "scene_execute",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "select_topology_generation",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "aigc_generate_topology",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "resource",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "skill",
+              "pattern": "game-design",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "hamlet-skill",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "resource-generation",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "prefab-edit",
+              "action": "allow"
+            },
+            {
+              "permission": "task_list",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "task_wait",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "task_cancel",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "generate_audio",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "task",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+              "action": "allow"
+            }
+          ],
+          "sourcePath": "",
+          "systemPrompt": "<editor_encrypt_content name=\"awc/8aefedda687e444a762aeb32ad072668\" version=\"7b622e2062aa850b62be7ea609188451\"></editor_encrypt_content>"
+        }
+      },
+      {
+        "agentId": "ui",
+        "metadata": {
+          "agentId": "ui",
+          "allowedSubagents": [],
+          "configuredToolNames": [],
+          "allowedToolNames": [],
+          "allowedTools": [],
+          "description": "负责分配的屏幕 2D Runtime UI 资源、实例及界面交互。",
+          "mode": "subagent",
+          "permissions": [
+            {
+              "permission": "*",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "doom_loop",
+              "pattern": "*",
+              "action": "ask"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "*",
+              "action": "ask"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "question",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "plan_enter",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "plan_exit",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "read",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "read",
+              "pattern": "*.env",
+              "action": "ask"
+            },
+            {
+              "permission": "read",
+              "pattern": "*.env.*",
+              "action": "ask"
+            },
+            {
+              "permission": "read",
+              "pattern": "*.env.example",
+              "action": "allow"
+            },
+            {
+              "permission": "*",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "read",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "edit",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "glob",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "grep",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "question",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "todowrite",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "bash",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "archive",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "scene_read",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "scene_execute",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "select_topology_generation",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "aigc_generate_topology",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "resource",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "skill",
+              "pattern": "game-design",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "hamlet-skill",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "resource-generation",
+              "action": "allow"
+            },
+            {
+              "permission": "skill",
+              "pattern": "prefab-edit",
+              "action": "allow"
+            },
+            {
+              "permission": "task_list",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "task_wait",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "task_cancel",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "generate_audio",
+              "pattern": "*",
+              "action": "allow"
+            },
+            {
+              "permission": "task",
+              "pattern": "*",
+              "action": "deny"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+              "action": "allow"
+            },
+            {
+              "permission": "external_directory",
+              "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+              "action": "allow"
+            }
+          ],
+          "sourcePath": "",
+          "systemPrompt": "<editor_encrypt_content name=\"awc/8aefedda687e444a762aeb32ad072668\" version=\"7b622e2062aa850b62be7ea609188451\"></editor_encrypt_content>"
+        }
+      }
+    ],
+    "metadataByAgent": {
+      "mixcore-agent": {
+        "agentId": "mixcore-agent",
+        "allowedSubagents": [
+          "debug-agent",
+          "effect",
+          "map",
+          "mixcore-agent",
+          "module",
+          "ui"
+        ],
+        "configuredToolNames": [],
+        "allowedToolNames": [],
+        "allowedTools": [],
+        "description": "Agent for douyin playable 3D game-world generation.",
+        "mode": "all",
+        "permissions": [
+          {
+            "permission": "*",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "doom_loop",
+            "pattern": "*",
+            "action": "ask"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "*",
+            "action": "ask"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "question",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "plan_enter",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "plan_exit",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env",
+            "action": "ask"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env.*",
+            "action": "ask"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env.example",
+            "action": "allow"
+          },
+          {
+            "permission": "*",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "edit",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "glob",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "grep",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "question",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "todowrite",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "bash",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "archive",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "scene_read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "scene_execute",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "select_topology_generation",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "aigc_generate_topology",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "resource",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "skill",
+            "pattern": "game-design",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "hamlet-skill",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "resource-generation",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "prefab-edit",
+            "action": "allow"
+          },
+          {
+            "permission": "task",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "task",
+            "pattern": "mixcore-agent",
+            "action": "allow"
+          },
+          {
+            "permission": "task",
+            "pattern": "module",
+            "action": "allow"
+          },
+          {
+            "permission": "task",
+            "pattern": "ui",
+            "action": "allow"
+          },
+          {
+            "permission": "task",
+            "pattern": "map",
+            "action": "allow"
+          },
+          {
+            "permission": "task",
+            "pattern": "effect",
+            "action": "allow"
+          },
+          {
+            "permission": "task",
+            "pattern": "debug-agent",
+            "action": "allow"
+          },
+          {
+            "permission": "task_list",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "task_wait",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "task_cancel",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "generate_audio",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+            "action": "allow"
+          }
+        ],
+        "sourcePath": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\agents\\mixcore-agent.md",
+        "systemPrompt": "<editor_encrypt_content name=\"awc/8aefedda687e444a762aeb32ad072668\" version=\"7b622e2062aa850b62be7ea609188451\"></editor_encrypt_content>"
+      },
+      "debug-agent": {
+        "agentId": "debug-agent",
+        "allowedSubagents": [],
+        "configuredToolNames": [],
+        "allowedToolNames": [],
+        "allowedTools": [],
+        "description": "在指定 WPrefab 中真实验证功能点、封装复用已验证操作，通过快速隔离实验和回归定位修复玩法问题。",
+        "mode": "subagent",
+        "permissions": [
+          {
+            "permission": "*",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "doom_loop",
+            "pattern": "*",
+            "action": "ask"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "*",
+            "action": "ask"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "question",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "plan_enter",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "plan_exit",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env",
+            "action": "ask"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env.*",
+            "action": "ask"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env.example",
+            "action": "allow"
+          },
+          {
+            "permission": "*",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "edit",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "bash",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "glob",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "grep",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "scene_read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "scene_execute",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "archive",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "wprefab_runtime",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "question",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "skill",
+            "pattern": "debug",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "resource-generation",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "prefab-edit",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "hamlet-skill",
+            "action": "allow"
+          },
+          {
+            "permission": "task",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+            "action": "allow"
+          }
+        ],
+        "sourcePath": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\agents\\debug-agent.md",
+        "systemPrompt": "<editor_encrypt_content name=\"awc/9d6d141f6b49ef1ed0030663e75a313f\" version=\"3c5b0eb5bd2ef943a907920387d10be9\"></editor_encrypt_content>"
+      },
+      "effect": {
+        "agentId": "effect",
+        "allowedSubagents": [],
+        "configuredToolNames": [],
+        "allowedToolNames": [],
+        "allowedTools": [],
+        "description": "负责分配的 Effect 资源及相关行为。",
+        "mode": "subagent",
+        "permissions": [
+          {
+            "permission": "*",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "doom_loop",
+            "pattern": "*",
+            "action": "ask"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "*",
+            "action": "ask"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "question",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "plan_enter",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "plan_exit",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env",
+            "action": "ask"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env.*",
+            "action": "ask"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env.example",
+            "action": "allow"
+          },
+          {
+            "permission": "*",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "edit",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "glob",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "grep",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "question",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "todowrite",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "bash",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "archive",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "scene_read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "scene_execute",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "select_topology_generation",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "aigc_generate_topology",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "resource",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "skill",
+            "pattern": "game-design",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "hamlet-skill",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "resource-generation",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "prefab-edit",
+            "action": "allow"
+          },
+          {
+            "permission": "task_list",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "task_wait",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "task_cancel",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "generate_audio",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "task",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+            "action": "allow"
+          }
+        ],
+        "sourcePath": "",
+        "systemPrompt": "<editor_encrypt_content name=\"awc/8aefedda687e444a762aeb32ad072668\" version=\"7b622e2062aa850b62be7ea609188451\"></editor_encrypt_content>"
+      },
+      "map": {
+        "agentId": "map",
+        "allowedSubagents": [],
+        "configuredToolNames": [],
+        "allowedToolNames": [],
+        "allowedTools": [],
+        "description": "负责分配的 Map 环境、布局与模型批量摆放。",
+        "mode": "subagent",
+        "permissions": [
+          {
+            "permission": "*",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "doom_loop",
+            "pattern": "*",
+            "action": "ask"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "*",
+            "action": "ask"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "question",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "plan_enter",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "plan_exit",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env",
+            "action": "ask"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env.*",
+            "action": "ask"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env.example",
+            "action": "allow"
+          },
+          {
+            "permission": "*",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "edit",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "glob",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "grep",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "question",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "todowrite",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "bash",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "archive",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "scene_read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "scene_execute",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "select_topology_generation",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "aigc_generate_topology",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "resource",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "skill",
+            "pattern": "game-design",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "hamlet-skill",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "resource-generation",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "prefab-edit",
+            "action": "allow"
+          },
+          {
+            "permission": "task_list",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "task_wait",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "task_cancel",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "generate_audio",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "task",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+            "action": "allow"
+          }
+        ],
+        "sourcePath": "",
+        "systemPrompt": "<editor_encrypt_content name=\"awc/8aefedda687e444a762aeb32ad072668\" version=\"7b622e2062aa850b62be7ea609188451\"></editor_encrypt_content>"
+      },
+      "module": {
+        "agentId": "module",
+        "allowedSubagents": [],
+        "configuredToolNames": [],
+        "allowedToolNames": [],
+        "allowedTools": [],
+        "description": "负责分配的 Model 资源及其一个或多个实例。",
+        "mode": "subagent",
+        "permissions": [
+          {
+            "permission": "*",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "doom_loop",
+            "pattern": "*",
+            "action": "ask"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "*",
+            "action": "ask"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "question",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "plan_enter",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "plan_exit",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env",
+            "action": "ask"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env.*",
+            "action": "ask"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env.example",
+            "action": "allow"
+          },
+          {
+            "permission": "*",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "edit",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "glob",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "grep",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "question",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "todowrite",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "bash",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "archive",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "scene_read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "scene_execute",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "select_topology_generation",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "aigc_generate_topology",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "resource",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "skill",
+            "pattern": "game-design",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "hamlet-skill",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "resource-generation",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "prefab-edit",
+            "action": "allow"
+          },
+          {
+            "permission": "task_list",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "task_wait",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "task_cancel",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "generate_audio",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "task",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+            "action": "allow"
+          }
+        ],
+        "sourcePath": "",
+        "systemPrompt": "<editor_encrypt_content name=\"awc/8aefedda687e444a762aeb32ad072668\" version=\"7b622e2062aa850b62be7ea609188451\"></editor_encrypt_content>"
+      },
+      "ui": {
+        "agentId": "ui",
+        "allowedSubagents": [],
+        "configuredToolNames": [],
+        "allowedToolNames": [],
+        "allowedTools": [],
+        "description": "负责分配的屏幕 2D Runtime UI 资源、实例及界面交互。",
+        "mode": "subagent",
+        "permissions": [
+          {
+            "permission": "*",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "doom_loop",
+            "pattern": "*",
+            "action": "ask"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "*",
+            "action": "ask"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "question",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "plan_enter",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "plan_exit",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env",
+            "action": "ask"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env.*",
+            "action": "ask"
+          },
+          {
+            "permission": "read",
+            "pattern": "*.env.example",
+            "action": "allow"
+          },
+          {
+            "permission": "*",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "edit",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "glob",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "grep",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "question",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "todowrite",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "bash",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "archive",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "scene_read",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "scene_execute",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "select_topology_generation",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "aigc_generate_topology",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "resource",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "skill",
+            "pattern": "game-design",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "hamlet-skill",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "resource-generation",
+            "action": "allow"
+          },
+          {
+            "permission": "skill",
+            "pattern": "prefab-edit",
+            "action": "allow"
+          },
+          {
+            "permission": "task_list",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "task_wait",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "task_cancel",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "generate_audio",
+            "pattern": "*",
+            "action": "allow"
+          },
+          {
+            "permission": "task",
+            "pattern": "*",
+            "action": "deny"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Roaming\\AI World Creator\\.opencode\\data\\opencode\\tool-output\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\opencode\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\.claude\\skills\\douyin-game-creator\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\resource-generation\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\game-design\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\hamlet-skill\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\debug\\*",
+            "action": "allow"
+          },
+          {
+            "permission": "external_directory",
+            "pattern": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\造世界编辑器\\resources\\addon\\agent-runtime\\skills\\prefab-edit\\*",
+            "action": "allow"
+          }
+        ],
+        "sourcePath": "",
+        "systemPrompt": "<editor_encrypt_content name=\"awc/8aefedda687e444a762aeb32ad072668\" version=\"7b622e2062aa850b62be7ea609188451\"></editor_encrypt_content>"
+      }
+    }
+  },
+  "conversation": {
+    "prompt": "<user_config>\n<mode>auto</mode>\n<aigc_generate_topology>\n<algorithm>0 (Douyin 3D)</algorithm>\n<style>2 (Minimal / Realistic)</style>\n<!-- The algorithm and style values above are defaults only if aigc_generate_topology is called. Unless the user explicitly requests other supported values, use these defaults when calling the tool. This block does not require the tool to be called or determine the generation route. Use supported alternatives when these defaults are not feasible. -->\n</aigc_generate_topology>\n</user_config>\n<user_request>\nImportant correction: All fixes must be applied directly to my ORIGINAL existing map and scene.\n\nDo NOT create a new map, duplicate the world, generate another scene, or replace the original environment.\n\nRequirements:\n1. Open and modify the original map that already contains my mountains, lake, forests, rocks, trees, and buildings.\n2. Fix the character movement, ground detection, collision, and jitter issues directly in the original map.\n3. Ensure BornPoint is positioned correctly inside the original map, on valid ground.\n4. Make sure all fixes are applied to the original scene and its existing gameplay systems.\n5. Preserve all existing terrain, assets, object positions, character models, animations, and environment settings.\n6. Do not create a separate prefab or alternative world as a workaround.\n7. Test the actual original map after saving and reloading it.\n\nBefore making changes, identify and confirm the exact original scene file. Do not proceed if you cannot identify it.\n\nThe final result must be my original world, fully functional, with the movement and collision problems fixed.\n</user_request>",
+    "assistantText": "",
+    "messages": []
+  },
+  "tools": {
+    "calls": [],
+    "byName": {},
+    "failures": []
+  },
+  "diagnostics": {
+    "warnings": [
+      "session.messages unavailable: terminated"
+    ],
+    "errors": [],
+    "errorCount": 0
+  }
+}

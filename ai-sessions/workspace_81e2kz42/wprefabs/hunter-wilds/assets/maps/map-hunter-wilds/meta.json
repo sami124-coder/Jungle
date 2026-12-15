@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 4,
+  "resourceId": "map-hunter-wilds",
+  "displayName": "战斗测试场",
+  "summary": "320m见方的战斗测试场：地面网格完全透明不可见，只作为 y=0 的隐形可行走碰撞面，场景中没有植被、岩石、水体、建筑、装饰或墙体。"
+}

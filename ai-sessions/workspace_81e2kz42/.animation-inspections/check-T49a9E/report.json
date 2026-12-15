@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 3,
+  "mode": "probe-joint",
+  "status": "completed",
+  "createdAt": "2026-11-22T16:04:16.207Z",
+  "source": {
+    "modelPath": "wprefabs/hunter-wilds/assets/models/model-hunter/topology/model.glb",
+    "sha256": "65e44f67f2dd731e948b4a36c3a6f2868d0dac49123e95c11edc1b06c7c71613",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": null
+  },
+  "request": {
+    "modelPath": "wprefabs/hunter-wilds/assets/models/model-hunter/topology/model.glb",
+    "probeJoint": "{\"joint\":\"wing_01.R\",\"observe\":[\"wing_02.R\"],\"angle\":0.5,\"axis\":\"x\"}"
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "completed",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "not_run"
+    },
+    "warnings": [],
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts.",
+    "joint": {
+      "nodeIndex": 13,
+      "name": "wing_01.R"
+    },
+    "samples": [
+      {
+        "axis": "x",
+        "angle": 0.5,
+        "nodes": [
+          {
+            "nodeIndex": 12,
+            "name": "wing_02.R",
+            "restPosition": [
+              -0.6199999525330347,
+              1.8649999472974526,
+              -0.23999994934408608
+            ],
+            "position": [
+              -0.5563429241155885,
+              2.139573067600959,
+              -0.21061978934675565
+            ],
+            "displacement": [
+              0.06365702841744625,
+              0.27457312030350645,
+              0.02938015999733043
+            ],
+            "restAxes": {
+              "x": [
+                0.2893894474654904,
+                -6.920261889718888e-8,
+                -0.9572114435669966
+              ],
+              "y": [
+                -0.9572114387195285,
+                6.1455767477217e-9,
+                -0.2893894634994339
+              ],
+              "z": [
+                7.179395461518761e-8,
+                0.9999999999999942,
+                -8.130812290848333e-8
+              ]
+            },
+            "axes": {
+              "x": [
+                0.30476965942461426,
+                0.06633969532855337,
+                -0.9501128877759313
+              ],
+              "y": [
+                -0.8471306401201568,
+                0.4748134967125758,
+                -0.23858294555393111
+              ],
+              "z": [
+                0.4352990130016288,
+                0.877582524459259,
+                0.20090714781590463
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "axis": "x",
+        "angle": -0.5,
+        "nodes": [
+          {
+            "nodeIndex": 12,
+            "name": "wing_02.R",
+            "restPosition": [
+              -0.6199999525330347,
+              1.8649999472974526,
+              -0.23999994934408608
+            ],
+            "position": [
+              -0.556342858599954,
+              1.5904268483020794,
+              -0.21061973903342965
+            ],
+            "displacement": [
+              0.06365709393308072,
+              -0.2745730989953732,
+              0.029380210310656435
+            ],
+            "restAxes": {
+              "x": [
+                0.2893894474654904,
+                -6.920261889718888e-8,
+                -0.9572114435669966
+              ],
+              "y": [
+                -0.9572114387195285,
+                6.1455767477217e-9,
+                -0.2893894634994339
+              ],
+              "z": [
+                7.179395461518761e-8,
+                0.9999999999999942,
+                -8.130812290848333e-8
+              ]
+            },
+            "axes": {
+              "x": [
+                0.30476967192769927,
+                -0.06633982914000694,
+                -0.9501128744221695
+              ],
+              "y": [
+                -0.8471306587420655,
+                -0.4748134727571116,
+                -0.23858292710830312
+              ],
+              "z": [
+                -0.4352988775250745,
+                0.8775825556222651,
+                -0.20090730522533048
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-T49a9E/report.json",
+    "frames": []
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/hunter-wilds/assets/models/model-hunter/topology/model.glb",
+    "sourceSha256": "65e44f67f2dd731e948b4a36c3a6f2868d0dac49123e95c11edc1b06c7c71613",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "head.x"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "neck.x"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "hand.l"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "forearm_stretch.l"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "arm_stretch.l"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "shoulder.l"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "hand.r"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "forearm_stretch.r"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "arm_stretch.r"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "shoulder.r"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "wing_02.L"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "wing_01.L"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "wing_02.R"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "wing_01.R"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "spine_03.x"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "spine_02.x"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "spine_01.x"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "toes_01.l"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "foot.l"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "leg_stretch.l"
+      },
+      {
+        "nodeIndex": 20,
+        "name": "thigh_stretch.l"
+      },
+      {
+        "nodeIndex": 21,
+        "name": "toes_01.r"
+      },
+      {
+        "nodeIndex": 22,
+        "name": "foot.r"
+      },
+      {
+        "nodeIndex": 23,
+        "name": "leg_stretch.r"
+      },
+      {
+        "nodeIndex": 24,
+        "name": "thigh_stretch.r"
+      },
+      {
+        "nodeIndex": 25,
+        "name": "root.x"
+      },
+      {
+        "nodeIndex": 26,
+        "name": "model"
+      },
+      {
+        "nodeIndex": 27,
+        "name": "Armature"
+      }
+    ],
+    "joint": {
+      "nodeIndex": 13,
+      "name": "wing_01.R"
+    },
+    "samples": [
+      {
+        "axis": "x",
+        "angle": 0.5,
+        "nodes": [
+          {
+            "nodeIndex": 12,
+            "name": "wing_02.R",
+            "restPosition": [
+              -0.6199999525330347,
+              1.8649999472974526,
+              -0.23999994934408608
+            ],
+            "position": [
+              -0.5563429241155885,
+              2.139573067600959,
+              -0.21061978934675565
+            ],
+            "displacement": [
+              0.06365702841744625,
+              0.27457312030350645,
+              0.02938015999733043
+            ],
+            "restAxes": {
+              "x": [
+                0.2893894474654904,
+                -6.920261889718888e-8,
+                -0.9572114435669966
+              ],
+              "y": [
+                -0.9572114387195285,
+                6.1455767477217e-9,
+                -0.2893894634994339
+              ],
+              "z": [
+                7.179395461518761e-8,
+                0.9999999999999942,
+                -8.130812290848333e-8
+              ]
+            },
+            "axes": {
+              "x": [
+                0.30476965942461426,
+                0.06633969532855337,
+                -0.9501128877759313
+              ],
+              "y": [
+                -0.8471306401201568,
+                0.4748134967125758,
+                -0.23858294555393111
+              ],
+              "z": [
+                0.4352990130016288,
+                0.877582524459259,
+                0.20090714781590463
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "axis": "x",
+        "angle": -0.5,
+        "nodes": [
+          {
+            "nodeIndex": 12,
+            "name": "wing_02.R",
+            "restPosition": [
+              -0.6199999525330347,
+              1.8649999472974526,
+              -0.23999994934408608
+            ],
+            "position": [
+              -0.556342858599954,
+              1.5904268483020794,
+              -0.21061973903342965
+            ],
+            "displacement": [
+              0.06365709393308072,
+              -0.2745730989953732,
+              0.029380210310656435
+            ],
+            "restAxes": {
+              "x": [
+                0.2893894474654904,
+                -6.920261889718888e-8,
+                -0.9572114435669966
+              ],
+              "y": [
+                -0.9572114387195285,
+                6.1455767477217e-9,
+                -0.2893894634994339
+              ],
+              "z": [
+                7.179395461518761e-8,
+                0.9999999999999942,
+                -8.130812290848333e-8
+              ]
+            },
+            "axes": {
+              "x": [
+                0.30476967192769927,
+                -0.06633982914000694,
+                -0.9501128744221695
+              ],
+              "y": [
+                -0.8471306587420655,
+                -0.4748134727571116,
+                -0.23858292710830312
+              ],
+              "z": [
+                -0.4352988775250745,
+                0.8775825556222651,
+                -0.20090730522533048
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

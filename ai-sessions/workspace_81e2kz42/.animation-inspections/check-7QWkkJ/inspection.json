@@ -1,0 +1,147 @@
+{
+  "modelPath": "wprefabs/hunter-wilds/assets/models/model-hunter/blender/augmented.glb",
+  "sourceSha256": "5b7a9baa59bc7b8f1be7458f60d09a9ffbbb3f2645937b79f21f2574fe02072b",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "head.x"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "neck.x"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "hand.l"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "forearm_stretch.l"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "arm_stretch.l"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "shoulder.l"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "hand.r"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "forearm_stretch.r"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "arm_stretch.r"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "shoulder.r"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "wing_02.L"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "wing_01.L"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "wing_02.R"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "wing_01.R"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "spine_03.x"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "spine_02.x"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "spine_01.x"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "toes_01.l"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "foot.l"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "leg_stretch.l"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "thigh_stretch.l"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "toes_01.r"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "foot.r"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "leg_stretch.r"
+    },
+    {
+      "nodeIndex": 24,
+      "name": "thigh_stretch.r"
+    },
+    {
+      "nodeIndex": 25,
+      "name": "root.x"
+    },
+    {
+      "nodeIndex": 26,
+      "name": "model"
+    },
+    {
+      "nodeIndex": 27,
+      "name": "Armature"
+    }
+  ],
+  "rigging": {
+    "status": "bound",
+    "skinCount": 1,
+    "jointCount": 26,
+    "activeSkinCount": 1,
+    "issues": []
+  },
+  "sampledSha256": "5b7a9baa59bc7b8f1be7458f60d09a9ffbbb3f2645937b79f21f2574fe02072b",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-7QWkkJ/0-mesh.png",
+      "skeleton": ".animation-inspections/check-7QWkkJ/0-skeleton.png"
+    }
+  ]
+}

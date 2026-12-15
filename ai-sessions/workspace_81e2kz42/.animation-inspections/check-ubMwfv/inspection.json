@@ -1,0 +1,131 @@
+{
+  "modelPath": "wprefabs/hunter-wilds/assets/models/model-hunter/topology/model.glb",
+  "sourceSha256": "bf959ac30fff2f85f4322dcf879eec0ed95f91bb5bc90de1117a3f7e80a71dcf",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "head.x"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "neck.x"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "hand.l"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "forearm_stretch.l"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "arm_stretch.l"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "shoulder.l"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "hand.r"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "forearm_stretch.r"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "arm_stretch.r"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "shoulder.r"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "spine_03.x"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "spine_02.x"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "spine_01.x"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "toes_01.l"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "foot.l"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "leg_stretch.l"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "thigh_stretch.l"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "toes_01.r"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "foot.r"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "leg_stretch.r"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "thigh_stretch.r"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "root.x"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "model"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "Armature"
+    }
+  ],
+  "rigging": {
+    "status": "bound",
+    "skinCount": 1,
+    "jointCount": 22,
+    "activeSkinCount": 1,
+    "issues": []
+  },
+  "sampledSha256": "bf959ac30fff2f85f4322dcf879eec0ed95f91bb5bc90de1117a3f7e80a71dcf",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-ubMwfv/0-mesh.png",
+      "skeleton": ".animation-inspections/check-ubMwfv/0-skeleton.png"
+    }
+  ]
+}

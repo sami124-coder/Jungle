@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 3,
+  "mode": "probe-joint",
+  "status": "completed",
+  "createdAt": "2026-11-22T16:04:25.164Z",
+  "source": {
+    "modelPath": "wprefabs/hunter-wilds/assets/models/model-hunter/topology/model.glb",
+    "sha256": "65e44f67f2dd731e948b4a36c3a6f2868d0dac49123e95c11edc1b06c7c71613",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": null
+  },
+  "request": {
+    "modelPath": "wprefabs/hunter-wilds/assets/models/model-hunter/topology/model.glb",
+    "probeJoint": "{\"joint\":\"leg_stretch.r\",\"observe\":[\"foot.r\"],\"angle\":0.5,\"axis\":\"x\"}"
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "completed",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "not_run"
+    },
+    "warnings": [],
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts.",
+    "joint": {
+      "nodeIndex": 23,
+      "name": "leg_stretch.r"
+    },
+    "samples": [
+      {
+        "axis": "x",
+        "angle": 0.5,
+        "nodes": [
+          {
+            "nodeIndex": 22,
+            "name": "foot.r",
+            "restPosition": [
+              -0.3198014795954891,
+              0.28694936874034577,
+              0.30693168615478156
+            ],
+            "position": [
+              -0.34908048026365224,
+              0.3658447864706519,
+              0.1303858156419505
+            ],
+            "displacement": [
+              -0.029279000668163135,
+              0.07889541773030612,
+              -0.17654587051283105
+            ],
+            "restAxes": {
+              "x": [
+                0.9954399193239396,
+                -0.08871439830154274,
+                -0.03505884411020944
+              ],
+              "y": [
+                -0.03504000894445095,
+                -0.6818994571805189,
+                0.7306061374434836
+              ],
+              "z": [
+                -0.08872144554125871,
+                -0.7260455271460385,
+                -0.681899111021785
+              ]
+            },
+            "axes": {
+              "x": [
+                0.9778408358866872,
+                -0.20931488030857,
+                0.003818449139860714
+              ],
+              "y": [
+                -0.1987046506303531,
+                -0.9222201078910508,
+                0.3317024787656678
+              ],
+              "z": [
+                -0.06590838406991278,
+                -0.32511042336545903,
+                -0.9433765406922228
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "axis": "x",
+        "angle": -0.5,
+        "nodes": [
+          {
+            "nodeIndex": 22,
+            "name": "foot.r",
+            "restPosition": [
+              -0.3198014795954891,
+              0.28694936874034577,
+              0.30693168615478156
+            ],
+            "position": [
+              -0.26591756201703765,
+              0.3010054692594812,
+              0.49441273841309785
+            ],
+            "displacement": [
+              0.05388391757845146,
+              0.014056100519135417,
+              0.1874810522583163
+            ],
+            "restAxes": {
+              "x": [
+                0.9954399193239396,
+                -0.08871439830154274,
+                -0.03505884411020944
+              ],
+              "y": [
+                -0.03504000894445095,
+                -0.6818994571805189,
+                0.7306061374434836
+              ],
+              "z": [
+                -0.08872144554125871,
+                -0.7260455271460385,
+                -0.681899111021785
+              ]
+            },
+            "axes": {
+              "x": [
+                0.9920935563254869,
+                0.0017117157375977448,
+                -0.12548882630211056
+              ],
+              "y": [
+                0.1212563776989485,
+                -0.2709114353551412,
+                0.9549365869319005
+              ],
+              "z": [
+                -0.03236113198390751,
+                -0.96260270729442,
+                -0.26897729466661824
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-7DPfXX/report.json",
+    "frames": []
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/hunter-wilds/assets/models/model-hunter/topology/model.glb",
+    "sourceSha256": "65e44f67f2dd731e948b4a36c3a6f2868d0dac49123e95c11edc1b06c7c71613",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "head.x"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "neck.x"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "hand.l"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "forearm_stretch.l"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "arm_stretch.l"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "shoulder.l"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "hand.r"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "forearm_stretch.r"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "arm_stretch.r"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "shoulder.r"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "wing_02.L"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "wing_01.L"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "wing_02.R"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "wing_01.R"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "spine_03.x"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "spine_02.x"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "spine_01.x"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "toes_01.l"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "foot.l"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "leg_stretch.l"
+      },
+      {
+        "nodeIndex": 20,
+        "name": "thigh_stretch.l"
+      },
+      {
+        "nodeIndex": 21,
+        "name": "toes_01.r"
+      },
+      {
+        "nodeIndex": 22,
+        "name": "foot.r"
+      },
+      {
+        "nodeIndex": 23,
+        "name": "leg_stretch.r"
+      },
+      {
+        "nodeIndex": 24,
+        "name": "thigh_stretch.r"
+      },
+      {
+        "nodeIndex": 25,
+        "name": "root.x"
+      },
+      {
+        "nodeIndex": 26,
+        "name": "model"
+      },
+      {
+        "nodeIndex": 27,
+        "name": "Armature"
+      }
+    ],
+    "joint": {
+      "nodeIndex": 23,
+      "name": "leg_stretch.r"
+    },
+    "samples": [
+      {
+        "axis": "x",
+        "angle": 0.5,
+        "nodes": [
+          {
+            "nodeIndex": 22,
+            "name": "foot.r",
+            "restPosition": [
+              -0.3198014795954891,
+              0.28694936874034577,
+              0.30693168615478156
+            ],
+            "position": [
+              -0.34908048026365224,
+              0.3658447864706519,
+              0.1303858156419505
+            ],
+            "displacement": [
+              -0.029279000668163135,
+              0.07889541773030612,
+              -0.17654587051283105
+            ],
+            "restAxes": {
+              "x": [
+                0.9954399193239396,
+                -0.08871439830154274,
+                -0.03505884411020944
+              ],
+              "y": [
+                -0.03504000894445095,
+                -0.6818994571805189,
+                0.7306061374434836
+              ],
+              "z": [
+                -0.08872144554125871,
+                -0.7260455271460385,
+                -0.681899111021785
+              ]
+            },
+            "axes": {
+              "x": [
+                0.9778408358866872,
+                -0.20931488030857,
+                0.003818449139860714
+              ],
+              "y": [
+                -0.1987046506303531,
+                -0.9222201078910508,
+                0.3317024787656678
+              ],
+              "z": [
+                -0.06590838406991278,
+                -0.32511042336545903,
+                -0.9433765406922228
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "axis": "x",
+        "angle": -0.5,
+        "nodes": [
+          {
+            "nodeIndex": 22,
+            "name": "foot.r",
+            "restPosition": [
+              -0.3198014795954891,
+              0.28694936874034577,
+              0.30693168615478156
+            ],
+            "position": [
+              -0.26591756201703765,
+              0.3010054692594812,
+              0.49441273841309785
+            ],
+            "displacement": [
+              0.05388391757845146,
+              0.014056100519135417,
+              0.1874810522583163
+            ],
+            "restAxes": {
+              "x": [
+                0.9954399193239396,
+                -0.08871439830154274,
+                -0.03505884411020944
+              ],
+              "y": [
+                -0.03504000894445095,
+                -0.6818994571805189,
+                0.7306061374434836
+              ],
+              "z": [
+                -0.08872144554125871,
+                -0.7260455271460385,
+                -0.681899111021785
+              ]
+            },
+            "axes": {
+              "x": [
+                0.9920935563254869,
+                0.0017117157375977448,
+                -0.12548882630211056
+              ],
+              "y": [
+                0.1212563776989485,
+                -0.2709114353551412,
+                0.9549365869319005
+              ],
+              "z": [
+                -0.03236113198390751,
+                -0.96260270729442,
+                -0.26897729466661824
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

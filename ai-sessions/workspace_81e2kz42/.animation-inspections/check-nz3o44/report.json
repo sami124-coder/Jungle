@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-11-22T14:57:10.929Z",
+  "source": {
+    "modelPath": "wprefabs/hunter-wilds/assets/models/model-hunter/blender/prepared.glb",
+    "sha256": "8c5350f3d567c499140d960113cd2375baf19301c89da44bf39bfd90680bbf5f",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "8c5350f3d567c499140d960113cd2375baf19301c89da44bf39bfd90680bbf5f"
+  },
+  "request": {
+    "modelPath": "wprefabs/hunter-wilds/assets/models/model-hunter/blender/prepared.glb",
+    "render": true
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "images_ready"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "animationCount": 0,
+    "animations": [],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-nz3o44/report.json",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-nz3o44/0-mesh.png"
+      }
+    ]
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/hunter-wilds/assets/models/model-hunter/blender/prepared.glb",
+    "sourceSha256": "8c5350f3d567c499140d960113cd2375baf19301c89da44bf39bfd90680bbf5f",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "model"
+      }
+    ],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "sampledSha256": "8c5350f3d567c499140d960113cd2375baf19301c89da44bf39bfd90680bbf5f",
+    "animations": [],
+    "warnings": [],
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ],
+    "renderOptions": {
+      "views": [
+        "+Z",
+        "+X",
+        "-Z"
+      ]
+    },
+    "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-nz3o44/0-mesh.png"
+      }
+    ]
+  }
+}

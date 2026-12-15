@@ -1,0 +1,233 @@
+{
+  "modelPath": "wprefabs/hunter-wilds/assets/models/model-hunter/topology/model.glb",
+  "sourceSha256": "65e44f67f2dd731e948b4a36c3a6f2868d0dac49123e95c11edc1b06c7c71613",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "head.x"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "neck.x"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "hand.l"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "forearm_stretch.l"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "arm_stretch.l"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "shoulder.l"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "hand.r"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "forearm_stretch.r"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "arm_stretch.r"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "shoulder.r"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "wing_02.L"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "wing_01.L"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "wing_02.R"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "wing_01.R"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "spine_03.x"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "spine_02.x"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "spine_01.x"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "toes_01.l"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "foot.l"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "leg_stretch.l"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "thigh_stretch.l"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "toes_01.r"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "foot.r"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "leg_stretch.r"
+    },
+    {
+      "nodeIndex": 24,
+      "name": "thigh_stretch.r"
+    },
+    {
+      "nodeIndex": 25,
+      "name": "root.x"
+    },
+    {
+      "nodeIndex": 26,
+      "name": "model"
+    },
+    {
+      "nodeIndex": 27,
+      "name": "Armature"
+    }
+  ],
+  "rigging": {
+    "status": "bound",
+    "skinCount": 1,
+    "jointCount": 26,
+    "activeSkinCount": 1,
+    "issues": []
+  },
+  "sampledSha256": "298d7165c3d40b1eb8ad7c7e52deba99e5179d7a9db05f554611c44623ea956f",
+  "animations": [],
+  "warnings": [],
+  "pose": {
+    "joints": [
+      {
+        "joint": "arm_stretch.r",
+        "rotation": [
+          -1.25,
+          0,
+          0
+        ]
+      },
+      {
+        "joint": "forearm_stretch.r",
+        "rotation": [
+          -0.32,
+          0,
+          0
+        ]
+      },
+      {
+        "joint": "hand.r",
+        "rotation": [
+          0.8,
+          0,
+          0
+        ]
+      }
+    ],
+    "observe": [
+      "hand.r"
+    ]
+  },
+  "nodes": [
+    {
+      "nodeIndex": 6,
+      "name": "hand.r",
+      "restPosition": [
+        -0.7776117930190234,
+        1.5710568962304354,
+        0.3404291579876941
+      ],
+      "position": [
+        -0.25970025991298973,
+        1.0934054112977096,
+        0.40704715795816215
+      ],
+      "displacement": [
+        0.5179115331060337,
+        -0.4776514849327258,
+        0.06661799997046808
+      ],
+      "restAxes": {
+        "x": [
+          -0.6756408245933773,
+          -0.12647067313513602,
+          -0.726302034266411
+        ],
+        "y": [
+          -0.7263020125640963,
+          -0.05481851741704109,
+          0.6851863372058297
+        ],
+        "z": [
+          -0.12647060890596434,
+          0.9904544978372368,
+          -0.05481854427966526
+        ]
+      },
+      "axes": {
+        "x": [
+          0.15598586423150354,
+          -0.7821410569936008,
+          -0.6032609527599841
+        ],
+        "y": [
+          -0.7078795215911423,
+          -0.5144641251292629,
+          0.4839764941263962
+        ],
+        "z": [
+          -0.6888939871834183,
+          0.3515425034395866,
+          -0.6339108318193974
+        ]
+      }
+    }
+  ],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-nQsh2P/0-mesh.png",
+      "skeleton": ".animation-inspections/check-nQsh2P/0-skeleton.png"
+    }
+  ]
+}

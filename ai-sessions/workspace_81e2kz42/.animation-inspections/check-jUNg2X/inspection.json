@@ -1,0 +1,38 @@
+{
+  "modelPath": "wprefabs/hunter-wilds/assets/models/model-hunter/topology/model.glb",
+  "sourceSha256": "5efdc5198047ce66d63aba62069f3c4a60f4887c36f4cf410a8b52585537ae3a",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "model"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "5efdc5198047ce66d63aba62069f3c4a60f4887c36f4cf410a8b52585537ae3a",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-jUNg2X/0-mesh.png"
+    }
+  ]
+}

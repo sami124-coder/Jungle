@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "fde84869965f2e95e561cb87e59bbf572e5d5b85aaea028dc0969a228eb0a708",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "ui.glb",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/gkza9t3xe4o6027b.glb",
+    "contentHash": "d48768cb568cbaf71a67d314f8817f4ba1f0a2de5d660749175eada00fe19b44",
+    "displayName": "猎杀者战斗 HUD"
+  }
+}

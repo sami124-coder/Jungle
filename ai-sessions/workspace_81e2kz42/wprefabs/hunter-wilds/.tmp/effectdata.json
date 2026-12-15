@@ -1,0 +1,2774 @@
+{
+ "materials": [
+  {
+   "material": 0,
+   "shader": {
+    "id": "douyin.ai.common-vfx",
+    "version": 1
+   },
+   "renderState": {
+    "blend": "additive",
+    "cull": "off",
+    "renderQueue": 3000,
+    "gpuInstancing": false
+   },
+   "features": {
+    "onceUv": false,
+    "secondDisturbance": false,
+    "fresnelHardEdge": false,
+    "colorMapping": {
+     "enabled": false,
+     "mode": "texture"
+    },
+    "dissolve": {
+     "custom": false,
+     "invert": false,
+     "mode": "soft"
+    }
+   },
+   "properties": {
+    "depthFade": 1,
+    "base": {
+     "strength": 1,
+     "rgbOffset": 0,
+     "desaturate": 0,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": 0,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "base2": {
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "mask": {
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "clampUv": true,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance1": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance2": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "colorMapping": {
+     "strength": 0,
+     "color0": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "color1": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "dissolve": {
+     "rotation": 0,
+     "power": 1,
+     "strength": 0,
+     "useVertexAlpha": false,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "edgeSize": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "followDisturbance1U": 0,
+     "followDisturbance1V": 0,
+     "followDisturbance2U": 0,
+     "followDisturbance2V": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "fresnel": {
+     "strength": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "edgeSize": 1,
+     "centreSize": 0,
+     "uvSpeed": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "modelSoftEdge": {
+     "amount": 0,
+     "strength": 1
+    },
+    "vertexOffset": {
+     "strength": 0,
+     "axis": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axisStrength": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "rotation": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    }
+   }
+  },
+  {
+   "material": 1,
+   "shader": {
+    "id": "douyin.ai.common-vfx",
+    "version": 1
+   },
+   "renderState": {
+    "blend": "additive",
+    "cull": "off",
+    "renderQueue": 3000,
+    "gpuInstancing": false
+   },
+   "features": {
+    "onceUv": false,
+    "secondDisturbance": false,
+    "fresnelHardEdge": false,
+    "colorMapping": {
+     "enabled": false,
+     "mode": "texture"
+    },
+    "dissolve": {
+     "custom": false,
+     "invert": false,
+     "mode": "hard"
+    }
+   },
+   "properties": {
+    "depthFade": 1,
+    "base": {
+     "strength": 5,
+     "rgbOffset": 0,
+     "desaturate": 0,
+     "color": [
+      0,
+      11.9798574,
+      50.238205,
+      1
+     ],
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": 1,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "base2": {
+     "uSpeed": -1,
+     "vSpeed": -1,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": 2,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "mask": {
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "clampUv": true,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance1": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance2": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "colorMapping": {
+     "strength": 0,
+     "color0": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "color1": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "dissolve": {
+     "rotation": 0,
+     "power": 0,
+     "strength": 0,
+     "useVertexAlpha": true,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "edgeSize": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "followDisturbance1U": 0,
+     "followDisturbance1V": 0,
+     "followDisturbance2U": 0,
+     "followDisturbance2V": 0,
+     "texture": {
+      "texture": 3,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       0.5,
+       0.5
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "fresnel": {
+     "strength": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "edgeSize": 1,
+     "centreSize": 0,
+     "uvSpeed": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "modelSoftEdge": {
+     "amount": 0,
+     "strength": 1
+    },
+    "vertexOffset": {
+     "strength": 0,
+     "axis": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axisStrength": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "rotation": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    }
+   }
+  },
+  {
+   "material": 2,
+   "shader": {
+    "id": "douyin.ai.common-vfx",
+    "version": 1
+   },
+   "renderState": {
+    "blend": "additive",
+    "cull": "off",
+    "renderQueue": 3000,
+    "gpuInstancing": false
+   },
+   "features": {
+    "onceUv": false,
+    "secondDisturbance": false,
+    "fresnelHardEdge": false,
+    "colorMapping": {
+     "enabled": false,
+     "mode": "texture"
+    },
+    "dissolve": {
+     "custom": false,
+     "invert": false,
+     "mode": "soft"
+    }
+   },
+   "properties": {
+    "depthFade": 0,
+    "base": {
+     "strength": 5,
+     "rgbOffset": 0,
+     "desaturate": 0,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": 4,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "base2": {
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "mask": {
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "clampUv": true,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance1": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance2": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "colorMapping": {
+     "strength": 0,
+     "color0": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "color1": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "dissolve": {
+     "rotation": 0,
+     "power": 1,
+     "strength": 0,
+     "useVertexAlpha": false,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "edgeSize": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "followDisturbance1U": 0,
+     "followDisturbance1V": 0,
+     "followDisturbance2U": 0,
+     "followDisturbance2V": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "fresnel": {
+     "strength": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "edgeSize": 1,
+     "centreSize": 0,
+     "uvSpeed": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "modelSoftEdge": {
+     "amount": 0,
+     "strength": 1
+    },
+    "vertexOffset": {
+     "strength": 0,
+     "axis": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axisStrength": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "rotation": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    }
+   }
+  },
+  {
+   "material": 3,
+   "shader": {
+    "id": "douyin.ai.common-vfx",
+    "version": 1
+   },
+   "renderState": {
+    "blend": "additive",
+    "cull": "off",
+    "renderQueue": 3000,
+    "gpuInstancing": false
+   },
+   "features": {
+    "onceUv": false,
+    "secondDisturbance": false,
+    "fresnelHardEdge": false,
+    "colorMapping": {
+     "enabled": false,
+     "mode": "texture"
+    },
+    "dissolve": {
+     "custom": false,
+     "invert": false,
+     "mode": "soft"
+    }
+   },
+   "properties": {
+    "depthFade": 0,
+    "base": {
+     "strength": 5,
+     "rgbOffset": 0,
+     "desaturate": 0,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": 5,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "base2": {
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "mask": {
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "clampUv": true,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance1": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance2": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "colorMapping": {
+     "strength": 0,
+     "color0": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "color1": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "dissolve": {
+     "rotation": 0,
+     "power": 1,
+     "strength": 0,
+     "useVertexAlpha": false,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "edgeSize": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "followDisturbance1U": 0,
+     "followDisturbance1V": 0,
+     "followDisturbance2U": 0,
+     "followDisturbance2V": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "fresnel": {
+     "strength": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "edgeSize": 1,
+     "centreSize": 0,
+     "uvSpeed": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "modelSoftEdge": {
+     "amount": 0,
+     "strength": 1
+    },
+    "vertexOffset": {
+     "strength": 0,
+     "axis": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axisStrength": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "rotation": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    }
+   }
+  },
+  {
+   "material": 4,
+   "shader": {
+    "id": "douyin.ai.common-vfx",
+    "version": 1
+   },
+   "renderState": {
+    "blend": "additive",
+    "cull": "off",
+    "renderQueue": 3000,
+    "gpuInstancing": false
+   },
+   "features": {
+    "onceUv": false,
+    "secondDisturbance": false,
+    "fresnelHardEdge": false,
+    "colorMapping": {
+     "enabled": false,
+     "mode": "texture"
+    },
+    "dissolve": {
+     "custom": false,
+     "invert": false,
+     "mode": "hard"
+    }
+   },
+   "properties": {
+    "depthFade": 0,
+    "base": {
+     "strength": 5,
+     "rgbOffset": 0,
+     "desaturate": 0,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": 6,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "base2": {
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "mask": {
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "clampUv": true,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance1": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance2": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "colorMapping": {
+     "strength": 0,
+     "color0": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "color1": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "dissolve": {
+     "rotation": 0,
+     "power": 0,
+     "strength": 0,
+     "useVertexAlpha": true,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "edgeSize": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "followDisturbance1U": 0,
+     "followDisturbance1V": 0,
+     "followDisturbance2U": 0,
+     "followDisturbance2V": 0,
+     "texture": {
+      "texture": 3,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "fresnel": {
+     "strength": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "edgeSize": 1,
+     "centreSize": 0,
+     "uvSpeed": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "modelSoftEdge": {
+     "amount": 0,
+     "strength": 1
+    },
+    "vertexOffset": {
+     "strength": 0,
+     "axis": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axisStrength": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "rotation": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    }
+   }
+  },
+  {
+   "material": 5,
+   "shader": {
+    "id": "douyin.ai.common-vfx",
+    "version": 1
+   },
+   "renderState": {
+    "blend": "alpha",
+    "cull": "back",
+    "renderQueue": 3000,
+    "gpuInstancing": false
+   },
+   "features": {
+    "onceUv": false,
+    "secondDisturbance": false,
+    "fresnelHardEdge": false,
+    "colorMapping": {
+     "enabled": false,
+     "mode": "texture"
+    },
+    "dissolve": {
+     "custom": false,
+     "invert": false,
+     "mode": "soft"
+    }
+   },
+   "properties": {
+    "depthFade": 0,
+    "base": {
+     "strength": 3,
+     "rgbOffset": 0,
+     "desaturate": 0,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 0,
+     "texture": {
+      "texture": 7,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "base2": {
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "mask": {
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "clampUv": true,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance1": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance2": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "colorMapping": {
+     "strength": 0,
+     "color0": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "color1": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "dissolve": {
+     "rotation": 0,
+     "power": 1,
+     "strength": 0,
+     "useVertexAlpha": true,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "edgeSize": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "followDisturbance1U": 0,
+     "followDisturbance1V": 0,
+     "followDisturbance2U": 0,
+     "followDisturbance2V": 0,
+     "texture": {
+      "texture": 8,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "fresnel": {
+     "strength": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "edgeSize": 1,
+     "centreSize": 0,
+     "uvSpeed": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "modelSoftEdge": {
+     "amount": 0,
+     "strength": 1
+    },
+    "vertexOffset": {
+     "strength": 0,
+     "axis": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axisStrength": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "rotation": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    }
+   }
+  },
+  {
+   "material": 6,
+   "shader": {
+    "id": "douyin.ai.common-vfx",
+    "version": 1
+   },
+   "renderState": {
+    "blend": "alpha",
+    "cull": "off",
+    "renderQueue": 3000,
+    "gpuInstancing": false
+   },
+   "features": {
+    "onceUv": false,
+    "secondDisturbance": false,
+    "fresnelHardEdge": false,
+    "colorMapping": {
+     "enabled": false,
+     "mode": "texture"
+    },
+    "dissolve": {
+     "custom": false,
+     "invert": false,
+     "mode": "soft"
+    }
+   },
+   "properties": {
+    "depthFade": 1,
+    "base": {
+     "strength": 1,
+     "rgbOffset": 0,
+     "desaturate": 0,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": 9,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "base2": {
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "mask": {
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "clampUv": true,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance1": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance2": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "colorMapping": {
+     "strength": 0,
+     "color0": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "color1": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "dissolve": {
+     "rotation": 0,
+     "power": 1,
+     "strength": 0,
+     "useVertexAlpha": false,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "edgeSize": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "followDisturbance1U": 0,
+     "followDisturbance1V": 0,
+     "followDisturbance2U": 0,
+     "followDisturbance2V": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "fresnel": {
+     "strength": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "edgeSize": 1,
+     "centreSize": 0,
+     "uvSpeed": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "modelSoftEdge": {
+     "amount": 0,
+     "strength": 1
+    },
+    "vertexOffset": {
+     "strength": 0,
+     "axis": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axisStrength": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "rotation": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    }
+   }
+  },
+  {
+   "material": 7,
+   "shader": {
+    "id": "douyin.ai.common-vfx",
+    "version": 1
+   },
+   "renderState": {
+    "blend": "additive",
+    "cull": "off",
+    "renderQueue": 3000,
+    "gpuInstancing": false
+   },
+   "features": {
+    "onceUv": false,
+    "secondDisturbance": false,
+    "fresnelHardEdge": false,
+    "colorMapping": {
+     "enabled": false,
+     "mode": "texture"
+    },
+    "dissolve": {
+     "custom": false,
+     "invert": false,
+     "mode": "hard"
+    }
+   },
+   "properties": {
+    "depthFade": 1,
+    "base": {
+     "strength": 1,
+     "rgbOffset": 0,
+     "desaturate": 0,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 270,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": 10,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "base2": {
+     "uSpeed": -0.2,
+     "vSpeed": 0.2,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": 8,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "mask": {
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "clampUv": true,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance1": {
+     "rotation": 0,
+     "uStrength": 1,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0.5,
+     "texture": {
+      "texture": 8,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "disturbance2": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "colorMapping": {
+     "strength": 0,
+     "color0": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "color1": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "dissolve": {
+     "rotation": 0,
+     "power": 1,
+     "strength": 0,
+     "useVertexAlpha": false,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "edgeSize": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "followDisturbance1U": 0,
+     "followDisturbance1V": 0,
+     "followDisturbance2U": 0,
+     "followDisturbance2V": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "fresnel": {
+     "strength": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "edgeSize": 1,
+     "centreSize": 0,
+     "uvSpeed": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "modelSoftEdge": {
+     "amount": 0,
+     "strength": 1
+    },
+    "vertexOffset": {
+     "strength": 0,
+     "axis": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axisStrength": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "rotation": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    }
+   }
+  },
+  {
+   "material": 8,
+   "shader": {
+    "id": "douyin.ai.common-vfx",
+    "version": 1
+   },
+   "renderState": {
+    "blend": "additive",
+    "cull": "off",
+    "renderQueue": 3000,
+    "gpuInstancing": false
+   },
+   "features": {
+    "onceUv": false,
+    "secondDisturbance": false,
+    "fresnelHardEdge": false,
+    "colorMapping": {
+     "enabled": false,
+     "mode": "texture"
+    },
+    "dissolve": {
+     "custom": false,
+     "invert": false,
+     "mode": "hard"
+    }
+   },
+   "properties": {
+    "depthFade": 1,
+    "base": {
+     "strength": 5,
+     "rgbOffset": 0,
+     "desaturate": 0,
+     "color": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 270,
+     "autoRotate": false,
+     "rotationSpeed": 0,
+     "texture": {
+      "texture": 10,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "base2": {
+     "uSpeed": -0.5,
+     "vSpeed": 0.5,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 0,
+     "texture": {
+      "texture": 8,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "mask": {
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "clampUv": true,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance1": {
+     "rotation": 0,
+     "uStrength": 1,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0.5,
+     "texture": {
+      "texture": 8,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "disturbance2": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "colorMapping": {
+     "strength": 0,
+     "color0": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "color1": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "dissolve": {
+     "rotation": 0,
+     "power": 1,
+     "strength": 0,
+     "useVertexAlpha": false,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "edgeSize": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "followDisturbance1U": 0,
+     "followDisturbance1V": 0,
+     "followDisturbance2U": 0,
+     "followDisturbance2V": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "fresnel": {
+     "strength": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "edgeSize": 1,
+     "centreSize": 0,
+     "uvSpeed": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "modelSoftEdge": {
+     "amount": 0,
+     "strength": 1
+    },
+    "vertexOffset": {
+     "strength": 0,
+     "axis": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axisStrength": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "rotation": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    }
+   }
+  },
+  {
+   "material": 9,
+   "shader": {
+    "id": "douyin.ai.common-vfx",
+    "version": 1
+   },
+   "renderState": {
+    "blend": "additive",
+    "cull": "off",
+    "renderQueue": 3000,
+    "gpuInstancing": false
+   },
+   "features": {
+    "onceUv": false,
+    "secondDisturbance": false,
+    "fresnelHardEdge": false,
+    "colorMapping": {
+     "enabled": false,
+     "mode": "texture"
+    },
+    "dissolve": {
+     "custom": false,
+     "invert": false,
+     "mode": "soft"
+    }
+   },
+   "properties": {
+    "depthFade": 0,
+    "base": {
+     "strength": 5,
+     "rgbOffset": 0,
+     "desaturate": 0,
+     "color": [
+      5.872463,
+      20.5257053,
+      25.3146629,
+      1
+     ],
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": 11,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "srgb"
+     }
+    },
+    "base2": {
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "mask": {
+     "rotation": 0,
+     "autoRotate": false,
+     "rotationSpeed": 1,
+     "clampUv": true,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance1": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "disturbance2": {
+     "rotation": 0,
+     "uStrength": 0,
+     "vStrength": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "colorMapping": {
+     "strength": 0,
+     "color0": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "color1": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "dissolve": {
+     "rotation": 0,
+     "power": 1,
+     "strength": 0,
+     "useVertexAlpha": false,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "edgeSize": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "followDisturbance1U": 0,
+     "followDisturbance1V": 0,
+     "followDisturbance2U": 0,
+     "followDisturbance2V": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "fresnel": {
+     "strength": 0,
+     "edgeColor": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "edgeSize": 1,
+     "centreSize": 0,
+     "uvSpeed": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    },
+    "modelSoftEdge": {
+     "amount": 0,
+     "strength": 1
+    },
+    "vertexOffset": {
+     "strength": 0,
+     "axis": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "axisStrength": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "rotation": 0,
+     "uSpeed": 0,
+     "vSpeed": 0,
+     "texture": {
+      "texture": null,
+      "texCoord": 0,
+      "offset": [
+       0,
+       0
+      ],
+      "scale": [
+       1,
+       1
+      ],
+      "colorSpace": "linear"
+     }
+    }
+   }
+  }
+ ],
+ "textures": [
+  {
+   "textureRefId": 2,
+   "srgb": true,
+   "generateMipmaps": false,
+   "filter": "bilinear",
+   "wrapU": "clamp",
+   "wrapV": "clamp",
+   "wrapW": "clamp",
+   "anisoLevel": 1,
+   "mipMapBias": 0
+  },
+  {
+   "textureRefId": 3,
+   "srgb": true,
+   "generateMipmaps": false,
+   "filter": "bilinear",
+   "wrapU": "repeat",
+   "wrapV": "repeat",
+   "wrapW": "repeat",
+   "anisoLevel": 1,
+   "mipMapBias": 0
+  },
+  {
+   "textureRefId": 4,
+   "srgb": true,
+   "generateMipmaps": false,
+   "filter": "bilinear",
+   "wrapU": "repeat",
+   "wrapV": "repeat",
+   "wrapW": "repeat",
+   "anisoLevel": 1,
+   "mipMapBias": 0
+  },
+  {
+   "textureRefId": 5,
+   "srgb": true,
+   "generateMipmaps": false,
+   "filter": "bilinear",
+   "wrapU": "repeat",
+   "wrapV": "repeat",
+   "wrapW": "repeat",
+   "anisoLevel": 2,
+   "mipMapBias": 0
+  },
+  {
+   "textureRefId": 6,
+   "srgb": true,
+   "generateMipmaps": false,
+   "filter": "bilinear",
+   "wrapU": "clamp",
+   "wrapV": "clamp",
+   "wrapW": "clamp",
+   "anisoLevel": 1,
+   "mipMapBias": 0
+  },
+  {
+   "textureRefId": 7,
+   "srgb": true,
+   "generateMipmaps": false,
+   "filter": "bilinear",
+   "wrapU": "repeat",
+   "wrapV": "repeat",
+   "wrapW": "repeat",
+   "anisoLevel": 1,
+   "mipMapBias": 0
+  },
+  {
+   "textureRefId": 8,
+   "srgb": true,
+   "generateMipmaps": false,
+   "filter": "bilinear",
+   "wrapU": "clamp",
+   "wrapV": "clamp",
+   "wrapW": "clamp",
+   "anisoLevel": 1,
+   "mipMapBias": 0
+  },
+  {
+   "textureRefId": 9,
+   "srgb": true,
+   "generateMipmaps": false,
+   "filter": "bilinear",
+   "wrapU": "clamp",
+   "wrapV": "clamp",
+   "wrapW": "clamp",
+   "anisoLevel": 1,
+   "mipMapBias": 0
+  },
+  {
+   "textureRefId": 10,
+   "srgb": true,
+   "generateMipmaps": false,
+   "filter": "bilinear",
+   "wrapU": "repeat",
+   "wrapV": "repeat",
+   "wrapW": "repeat",
+   "anisoLevel": 2,
+   "mipMapBias": 0
+  },
+  {
+   "textureRefId": 11,
+   "srgb": true,
+   "generateMipmaps": false,
+   "filter": "bilinear",
+   "wrapU": "clamp",
+   "wrapV": "clamp",
+   "wrapW": "clamp",
+   "anisoLevel": 1,
+   "mipMapBias": 0
+  },
+  {
+   "textureRefId": 12,
+   "srgb": true,
+   "generateMipmaps": false,
+   "filter": "bilinear",
+   "wrapU": "clamp",
+   "wrapV": "clamp",
+   "wrapW": "clamp",
+   "anisoLevel": 1,
+   "mipMapBias": 0
+  },
+  {
+   "textureRefId": 13,
+   "srgb": true,
+   "generateMipmaps": true,
+   "filter": "bilinear",
+   "wrapU": "repeat",
+   "wrapV": "repeat",
+   "wrapW": "repeat",
+   "anisoLevel": 1,
+   "mipMapBias": 0
+  }
+ ],
+ "meshes": [
+  {
+   "meshRefId": 1,
+   "meshIndex": 0
+  }
+ ]
+}

@@ -1,0 +1,387 @@
+﻿== meta.json ==
+{"prefabId":"skeleton-jungle","displayName":"蓝花骷髅丛林","summary":"蓝花丛林场景中，多具骷髅在林间空地自由游荡"}
+== docs ==
+== scripts ==
+SCRIPT: skeleton-wander.lua
+---@id 8841778d-f907-4e88-a04e-0e63bec1979f
+---@referenceName skeleton-wander.lua
+-- 骷髅游荡：在出生点附近选点、平滑转身、行走与待机切换
+---@displayName 骷髅游荡
+---@start
+---@var MoveSpeed:number=0.55
+---@name 移动速度
+---@desc 游荡时每秒前进的距离（米）
+---@group 游荡
+---@var WanderRadius:number=2.5
+---@name 游荡半径
+---@desc 以出生点为中心随机选点的最大半径（米）
+---@group 游荡
+---@var BoundsRadius:number=11.5
+---@name 活动边界
+---@desc 目标点和实际位置离世界原点的最大距离（米）
+---@group 游荡
+---@var InitialDelay:number=0.8
+---@name 起步延迟
+---@desc 开始后原地待机的基础秒数，额外叠加少量随机
+---@group 游荡
+---@var PauseMin:number=1.2
+---@name 最短停留
+---@desc 到达目标后停留的最短秒数
+---@group 停留
+---@var PauseMax:number=3.0
+---@name 最长停留
+---@desc 到达目标后停留的最长秒数
+---@group 停留
+---@end
+
+local Vector3 = CS.UnityEngine.Vector3
+local Quaternion = CS.UnityEngine.Quaternion
+local Time = CS.UnityEngine.Time
+local Logger = require("official.core.logger")
+local RuntimeScope = require("official.core.runtime_scope")
+
+local logger = Logger.create("skeleton-wander")
+local runtimeScope, scopeReason = RuntimeScope.from(self)
+
+-- 行为常量：动作名与模型配置里的播放名保持一致
+local WALK_CLIP = "Walk"
+local IDLE_CLIP = "Idle"
+local TURN_SPEED_DEG = 180
+local ARRIVE_DISTANCE = 0.15
+local ANIM_RETRY_INTERVAL = 0.5
+local TARGET_ATTEMPTS = 24
+local MAX_DELTA = 0.1
+local EXTRA_DELAY = 0.35
+local MAX_INITIAL_DELAY = 2
+
+-- 本实例专属状态
+local resourceRoot = nil
+local rootTransform = nil
+local spawnX = 0
+local spawnZ = 0
+local groundY = 0
+local started = false
+local active = false
+local phase = "idle"
+local phaseTimer = 0
+local targetX = 0
+local targetZ = 0
+local rngState = 1
+local ugcAnimator = nil
+local currentAnim = nil
+local pendingAnim = nil
+local animRetryTimer = 0
+
+-- 实例内自用的线性同余随机数，避免多个实例同时起步
+local function randomUnit()
+  rngState = (rngState * 1664525 + 1013904223) % 4294967296
+  return rngState / 4294967296
+end
+
+local function shortestAngle(fromDeg, toDeg)
+  local diff = (toDeg - fromDeg) % 360
+  if diff > 180 then
+    diff = diff - 360
+  end
+  return diff
+end
+
+-- 用单参数 atan 求方向角，避免依赖不同 Lua 版本的 math.atan2
+local function yawToward(dx, dz)
+  local ax = math.abs(dx)
+  local az = math.abs(dz)
+  if ax == 0 and az == 0 then
+    return 0
+  end
+  local angle
+  if az >= ax then
+    angle = math.atan(ax / az)
+    if dz < 0 then
+      angle = math.pi - angle
+    end
+  else
+    angle = math.pi * 0.5 - math.atan(az / ax)
+    if dz < 0 then
+      angle = math.pi - angle
+    end
+  end
+  if dx < 0 then
+    angle = -angle
+  end
+  return math.deg(angle)
+end
+
+local function resolveAnimator()
+  if resourceRoot == nil then
+    return nil
+  end
+  local okType, ugcType = pcall(function()
+    return typeof(CS.ModularAnim.Runtime.UGCAnimator)
+  end)
+  if not okType or ugcType == nil then
+    return nil
+  end
+  local animator = resourceRoot:GetComponent(ugcType)
+  if animator == nil then
+    animator = resourceRoot:GetComponentInChildren(ugcType)
+  end
+  return animator
+end
+
+local function playAnimation(name)
+  if ugcAnimator == nil then
+    ugcAnimator = resolveAnimator()
+  end
+  if ugcAnimator == nil then
+    logger:warnOnce("animator-missing", "UGCAnimator unavailable on skeleton instance, retrying")
+    return false
+  end
+  if not ugcAnimator.enabled or ugcAnimator.Controller == nil then
+    logger:warnOnce("animator-not-ready", "UGCAnimator not ready, retrying")
+    return false
+  end
+  local ok, played = pcall(function()
+    return ugcAnimator:Play(name)
+  end)
+  if not ok then
+    logger:warnOnce("animator-play-error", "UGCAnimator:Play failed for", name)
+    return false
+  end
+  if played ~= true then
+    logger:warnOnce("animator-play-rejected", "UGCAnimator rejected animation", name)
+    return false
+  end
+  return true
+end
+
+-- 只在状态切换时提交播放请求，失败后按固定间隔重试
+local function requestAnimation(name)
+  if name == nil or name == currentAnim then
+    return
+  end
+  pendingAnim = name
+  animRetryTimer = 0
+end
+
+local function updatePendingAnimation(dt)
+  if pendingAnim == nil then
+    return
+  end
+  if pendingAnim == currentAnim then
+    pendingAnim = nil
+    return
+  end
+  animRetryTimer = animRetryTimer - dt
+  if animRetryTimer > 0 then
+    return
+  end
+  animRetryTimer = ANIM_RETRY_INTERVAL
+  if playAnimation(pendingAnim) then
+    currentAnim = pendingAnim
+    pendingAnim = nil
+  end
+end
+
+local function pickTarget()
+  local limitSq = BoundsRadius * BoundsRadius
+  local radiusLimit = WanderRadius
+  if radiusLimit < 0 then
+    radiusLimit = 0
+  end
+  for _ = 1, TARGET_ATTEMPTS do
+    local angle = randomUnit() * math.pi * 2
+    local radius = math.sqrt(randomUnit()) * radiusLimit
+    local tx = spawnX + math.cos(angle) * radius
+    local tz = spawnZ + math.sin(angle) * radius
+    if tx * tx + tz * tz <= limitSq then
+      targetX = tx
+      targetZ = tz
+      return true
+    end
+  end
+  targetX = spawnX
+  targetZ = spawnZ
+  return false
+end
+
+local function beginPause()
+  local pauseMin = PauseMin
+  local pauseMax = PauseMax
+  if pauseMin < 0 then
+    pauseMin = 0
+  end
+  if pauseMax < pauseMin then
+    pauseMax = pauseMin
+  end
+  phase = "idle"
+  phaseTimer = pauseMin + randomUnit() * (pauseMax - pauseMin)
+  requestAnimation(IDLE_CLIP)
+end
+
+local function beginWalk()
+  pickTarget()
+  phase = "walk"
+  requestAnimation(WALK_CLIP)
+end
+
+local function stepWalk(dt)
+  if rootTransform == nil then
+    return
+  end
+  local position = rootTransform.position
+  local dx = targetX - position.x
+  local dz = targetZ - position.z
+  local distance = math.sqrt(dx * dx + dz * dz)
+  if distance <= ARRIVE_DISTANCE then
+    beginPause()
+    return
+  end
+
+  local yaw = rootTransform.eulerAngles.y
+  local desiredYaw = yawToward(dx, dz)
+  local remaining = shortestAngle(yaw, desiredYaw)
+  local maxStep = TURN_SPEED_DEG * dt
+  local turnStep = remaining
+  if turnStep > maxStep then
+    turnStep = maxStep
+  elseif turnStep < -maxStep then
+    turnStep = -maxStep
+  end
+  local newYaw = yaw + turnStep
+  rootTransform.rotation = Quaternion.Euler(0, newYaw, 0)
+
+  local facing = math.cos(math.rad(remaining))
+  if facing < 0 then
+    facing = 0
+  end
+  local speed = MoveSpeed
+  if speed < 0 then
+    speed = 0
+  end
+  local step = speed * facing * dt
+  if step > distance then
+    step = distance
+  end
+  if step <= 0 then
+    return
+  end
+
+  local yawRad = math.rad(newYaw)
+  local nextX = position.x + math.sin(yawRad) * step
+  local nextZ = position.z + math.cos(yawRad) * step
+
+  -- 活动边界：离世界原点不超过 BoundsRadius
+  local limit = BoundsRadius
+  if limit < 0 then
+    limit = 0
+  end
+  local lengthSq = nextX * nextX + nextZ * nextZ
+  if lengthSq > limit * limit and lengthSq > 0 then
+    local scale = limit / math.sqrt(lengthSq)
+    nextX = nextX * scale
+    nextZ = nextZ * scale
+  end
+
+  -- 固定贴地：只保留出生点记录的离地高度
+  rootTransform.position = Vector3(nextX, groundY, nextZ)
+end
+
+function Start()
+  if runtimeScope == nil then
+    logger:warnOnce("scope-unavailable", "RuntimeScope unavailable:", tostring(scopeReason))
+    return
+  end
+  resourceRoot = runtimeScope:GetResourceRoot()
+  if resourceRoot == nil then
+    logger:warnOnce("root-unavailable", "skeleton resource root unavailable")
+    return
+  end
+  rootTransform = resourceRoot.transform
+  if rootTransform == nil then
+    logger:warnOnce("transform-unavailable", "skeleton root transform unavailable")
+    return
+  end
+
+  local position = rootTransform.position
+  spawnX = position.x
+  spawnZ = position.z
+  groundY = position.y
+  rngState = (math.floor(math.abs(spawnX) * 10007 + math.abs(spawnZ) * 7919) + 17) % 4294967296
+
+  started = true
+  active = true
+  phase = "delay"
+  local baseDelay = InitialDelay
+  if baseDelay < 0 then
+    baseDelay = 0
+  elseif baseDelay > MAX_INITIAL_DELAY then
+    baseDelay = MAX_INITIAL_DELAY
+  end
+  phaseTimer = baseDelay + randomUnit() * EXTRA_DELAY
+  if phaseTimer > MAX_INITIAL_DELAY then
+    phaseTimer = MAX_INITIAL_DELAY
+  end
+  requestAnimation(IDLE_CLIP)
+end
+
+function Update()
+  if not active or rootTransform == nil then
+    return
+  end
+  local dt = Time.deltaTime
+  if dt <= 0 then
+    return
+  end
+  if dt > MAX_DELTA then
+    dt = MAX_DELTA
+  end
+
+  updatePendingAnimation(dt)
+
+  if phase == "delay" or phase == "idle" then
+    phaseTimer = phaseTimer - dt
+    if phaseTimer <= 0 then
+      beginWalk()
+    end
+    return
+  end
+
+  if phase == "walk" then
+    stepWalk(dt)
+  end
+end
+
+function OnEnable()
+  if not started then
+    return
+  end
+  active = true
+  if phase ~= "walk" then
+    phase = "idle"
+    phaseTimer = 0.5
+    requestAnimation(IDLE_CLIP)
+  end
+end
+
+function OnDisable()
+  active = false
+  phase = "idle"
+  phaseTimer = 0
+  pendingAnim = nil
+  currentAnim = nil
+  animRetryTimer = 0
+end
+
+function OnDestroy()
+  active = false
+  started = false
+  phase = "idle"
+  phaseTimer = 0
+  pendingAnim = nil
+  currentAnim = nil
+  animRetryTimer = 0
+  ugcAnimator = nil
+  rootTransform = nil
+  resourceRoot = nil
+end
+

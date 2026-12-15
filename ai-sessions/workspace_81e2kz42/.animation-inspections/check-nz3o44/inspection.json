@@ -1,0 +1,38 @@
+{
+  "modelPath": "wprefabs/hunter-wilds/assets/models/model-hunter/blender/prepared.glb",
+  "sourceSha256": "8c5350f3d567c499140d960113cd2375baf19301c89da44bf39bfd90680bbf5f",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "model"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "8c5350f3d567c499140d960113cd2375baf19301c89da44bf39bfd90680bbf5f",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-nz3o44/0-mesh.png"
+    }
+  ]
+}
