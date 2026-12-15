@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "72212286de905ad80b9363b9aeeebbe8b3bb40c6fdcf1fbb399024917a99e61a",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "model.glb",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/qs5zis3mcx5kvyb2.glb",
+    "contentHash": "2129f7a0aa4a37064261a4e6e4106d1d133ca0710d6fd6f74897f64d54219a1f",
+    "displayName": "城堡组件 大型建筑02（可进入城堡）"
+  }
+}

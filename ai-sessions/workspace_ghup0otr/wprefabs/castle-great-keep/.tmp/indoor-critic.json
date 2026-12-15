@@ -1,0 +1,7 @@
+{
+  "action": "advance",
+  "prefabId": "castle-great-keep",
+  "resourceId": "model-castle-keep",
+  "stage": "critic",
+  "note": "review.json 已按当前采集指纹复核：外观、大厅、楼梯、三间上层房与照明元件均有正式 GLB 实拍证据；状态 ready，运行碰撞与步进列入 limitations。"
+}

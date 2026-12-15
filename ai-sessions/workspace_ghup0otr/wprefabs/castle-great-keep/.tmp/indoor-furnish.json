@@ -1,0 +1,7 @@
+{
+  "action": "advance",
+  "prefabId": "castle-great-keep",
+  "resourceId": "model-castle-keep",
+  "stage": "furnish",
+  "note": "陈设、灯具与房间内表面已在同一模型中完成；preview.json 记录正式 GLB 的外观与室内实拍。"
+}

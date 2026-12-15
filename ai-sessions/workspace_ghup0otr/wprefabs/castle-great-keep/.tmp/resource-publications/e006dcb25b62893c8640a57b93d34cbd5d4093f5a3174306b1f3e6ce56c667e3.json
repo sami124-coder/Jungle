@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "f691d7c8bce2a2609edeb865f8d33caf894557c912bdcbe384ffca22fc6b3059",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "model.glb",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/g9j10ij34abkzpnd.glb",
+    "contentHash": "c3b1fb04a588e20b4c028156651eac57c8dc41822cdf7714cfebab13fd1bf9a8",
+    "displayName": "城堡内部检查副本"
+  }
+}

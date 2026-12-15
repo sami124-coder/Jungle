@@ -1,0 +1,7 @@
+{
+  "action": "advance",
+  "prefabId": "castle-great-keep",
+  "resourceId": "model-castle-keep",
+  "stage": "regions",
+  "note": "入口层与上层各区域的主体、配套、朝向与通路已写入 regions.md，并按实际源码位置核对。"
+}

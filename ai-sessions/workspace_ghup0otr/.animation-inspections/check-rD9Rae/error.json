@@ -1,0 +1,10 @@
+{
+  "status": "error",
+  "createdAt": "2026-11-26T03:10:42.164Z",
+  "error": {
+    "code": "INSPECTION_FAILED",
+    "message": "renderOptions.views requires 1–3 distinct views: +Z, +X, -Z, +Y or oblique",
+    "name": "Error",
+    "stack": "Error: renderOptions.views requires 1–3 distinct views: +Z, +X, -Z, +Y or oblique\n    at ModelInspectionRenderOptions.parse (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/lib/cli/chunk-LI4PFFYL.mjs:3269:13)\n    at #inspect (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:498:97)\n    at ModelInspectionCli.run (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:485:26)\n    at file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:638:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:643:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:116:5)"
+  }
+}

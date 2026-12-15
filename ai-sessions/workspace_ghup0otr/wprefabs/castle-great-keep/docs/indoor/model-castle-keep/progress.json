@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "prefabId": "castle-great-keep",
+  "resourceId": "model-castle-keep",
+  "request": "将场景中的城堡组件大型建筑02改造成可进入城堡：保留体量比例与朝向；含主入口、大厅（地板、墙壁、天花板、装饰柱与室内灯光）、完整屋顶、楼梯、走廊、上层房间及完整碰撞；入口完成面局部Y=0，+Z为正面。",
+  "budgetSeconds": 2400,
+  "startedAt": 1795661051073,
+  "stageStartedAt": 1795663145451,
+  "completed": [
+    {
+      "stage": "style",
+      "finishedAt": 1795661350570,
+      "elapsedSeconds": 299.497,
+      "note": "设计已保存：尺度、空间组织、动线、身份特征、材质与碰撞约定均已确定。"
+    },
+    {
+      "stage": "architecture",
+      "finishedAt": 1795663051404,
+      "elapsedSeconds": 1700.834,
+      "note": "墙体真实开洞、门楼尖拱、四角楼、双坡屋顶与老虎窗、双跑石梯、上层隔墙已保存并通过正式 GLB 检查；外观与室内实拍已确认。"
+    },
+    {
+      "stage": "regions",
+      "finishedAt": 1795663077734,
+      "elapsedSeconds": 26.33,
+      "note": "入口层与上层各区域的主体、配套、朝向与通路已写入 regions.md，并按实际源码位置核对。"
+    },
+    {
+      "stage": "furnish",
+      "finishedAt": 1795663103908,
+      "elapsedSeconds": 26.174,
+      "note": "陈设、灯具与房间内表面已在同一模型中完成；preview.json 记录正式 GLB 的外观与室内实拍。"
+    },
+    {
+      "stage": "critic",
+      "finishedAt": 1795663145451,
+      "elapsedSeconds": 41.543,
+      "note": "review.json 已按当前采集指纹复核：外观、大厅、楼梯、三间上层房与照明元件均有正式 GLB 实拍证据；状态 ready，运行碰撞与步进列入 limitations。"
+    }
+  ],
+  "revisions": [],
+  "capture": {
+    "sourceFingerprint": "cf898ec46dc3ec5988cd58bddc612724974289b9573b0801fddaa1a4bc5c5b8f",
+    "modelFingerprint": "2129f7a0aa4a37064261a4e6e4106d1d133ca0710d6fd6f74897f64d54219a1f",
+    "images": [
+      {
+        "file": ".animation-inspections/check-FfXhMv/0-mesh.png",
+        "fingerprint": "d5b81d7b54b8b70488ac8840af546b48ac7a2d9f164f80155c77c58c7c4f2a6a"
+      },
+      {
+        "file": ".animation-inspections/check-EHf9KS/0-mesh.png",
+        "fingerprint": "a3be671118d83b1392c0ef30f03b7b05c36a3f895e5d238d18b3ec1078016344"
+      },
+      {
+        "file": ".animation-inspections/check-uIBFp7/0-mesh.png",
+        "fingerprint": "af4736e5ec78c1afcfae942db20d303ccc7bcbf4e29b779696d7f8c8271e3a26"
+      },
+      {
+        "file": ".animation-inspections/check-KNfaro/0-mesh.png",
+        "fingerprint": "a7927315e2103d10d6f01e4499fb90618adbf25e61bca257dfc51f5b650a1d2f"
+      },
+      {
+        "file": ".animation-inspections/check-EWlNtX/0-mesh.png",
+        "fingerprint": "4070b4ea52e898bcd2aa3c3d2a7b95ce2abfc73ce599b0f3b67451924b1fb3f5"
+      },
+      {
+        "file": ".animation-inspections/check-8JHqJ6/0-mesh.png",
+        "fingerprint": "11781646608f5fa51d7dffb54279613928720fde41e6e82f85412bbafd5f2489"
+      }
+    ]
+  },
+  "reviewStatus": "ready",
+  "reviewedCaptureFingerprint": "0084a8267d435ea6f0d2794bfa144de814769941a8e0518b57d9225711155370"
+}

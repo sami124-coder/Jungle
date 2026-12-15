@@ -1,0 +1,7 @@
+{
+  "action": "start",
+  "prefabId": "castle-great-keep",
+  "resourceId": "model-castle-keep",
+  "request": "将场景中的城堡组件大型建筑02改造成可进入城堡：保留体量比例与朝向；含主入口、大厅（地板、墙壁、天花板、装饰柱与室内灯光）、完整屋顶、楼梯、走廊、上层房间及完整碰撞；入口完成面局部Y=0，+Z为正面。",
+  "budgetSeconds": 2400
+}

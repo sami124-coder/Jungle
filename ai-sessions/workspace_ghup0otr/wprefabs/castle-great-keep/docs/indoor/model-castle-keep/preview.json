@@ -1,0 +1,35 @@
+{
+  "views_checked": [
+    {
+      "name": "exterior",
+      "file": ".animation-inspections/check-FfXhMv/0-mesh.png",
+      "checks": "+Z 正立面门楼尖拱、铁闸、双开橡木门、城齿与望楼；+X 东翼石墙腰线、隅石、旗与盾徽、双坡瓦顶；-Z 后立面上层窗、百叶、檐口与屋面。"
+    },
+    {
+      "name": "great-hall",
+      "file": ".animation-inspections/check-EHf9KS/0-mesh.png",
+      "checks": "大厅北望高台、王座、王旗、北墙挂毯与两排石柱；南望长桌、长凳、烛台、餐具、蓝毯与内门尖拱；西望壁炉火光、石柱、铁艺吊灯、梁板天花。"
+    },
+    {
+      "name": "stairs",
+      "file": ".animation-inspections/check-uIBFp7/0-mesh.png",
+      "checks": "双跑石梯踏步、中央石脊柱墙、北端转向平台；东墙火把与旗帜、顶部栏杆与上层出口。"
+    },
+    {
+      "name": "lords-chamber",
+      "file": ".animation-inspections/check-KNfaro/0-mesh.png",
+      "checks": "四柱床与红幔、床毯、小桌与椅、壁炉火光、红毯；上层木梁天花与石墙窗洞。"
+    },
+    {
+      "name": "solar",
+      "file": ".animation-inspections/check-EWlNtX/0-mesh.png",
+      "checks": "起居室桌椅、边柜陶罐、蓝毯与金底挂毯、红门开启；南墙两扇拱窗与窗座、木梁天花。"
+    },
+    {
+      "name": "library",
+      "file": ".animation-inspections/check-8JHqJ6/0-mesh.png",
+      "checks": "三组书架与彩色书册、阅读桌与椅、烛台、梯凳；红毯、挂毯、拱窗、木梁天花与开启木门。"
+    }
+  ],
+  "notes": "所有图片均由正式 package/model.glb 通过本机模型检查器生成；室内视角将相机置于大厅/房间内部实拍，未删除屋顶或外壳。预览版本为 archive 结果 qs5zis3mcx5kvyb2.glb。"
+}

@@ -1,0 +1,7 @@
+{
+  "action": "advance",
+  "prefabId": "castle-great-keep",
+  "resourceId": "model-castle-keep",
+  "stage": "style",
+  "note": "设计已保存：尺度、空间组织、动线、身份特征、材质与碰撞约定均已确定。"
+}

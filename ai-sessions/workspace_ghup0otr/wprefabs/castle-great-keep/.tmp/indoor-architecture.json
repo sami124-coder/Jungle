@@ -1,0 +1,7 @@
+{
+  "action": "advance",
+  "prefabId": "castle-great-keep",
+  "resourceId": "model-castle-keep",
+  "stage": "architecture",
+  "note": "墙体真实开洞、门楼尖拱、四角楼、双坡屋顶与老虎窗、双跑石梯、上层隔墙已保存并通过正式 GLB 检查；外观与室内实拍已确认。"
+}

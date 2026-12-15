@@ -1,0 +1,634 @@
+{
+  "modelPath": "wprefabs/castle-great-keep/assets/models/model-castle-interior-review/package/model.glb",
+  "sourceSha256": "c3b1fb04a588e20b4c028156651eac57c8dc41822cdf7714cfebab13fd1bf9a8",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "CastleKeep"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "Exterior_1"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "Interior_2"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "GreatHall_3"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "Column_214"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "ColumnTorch_227"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "Column_233"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "ColumnTorch_246"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "Column_252"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "ColumnTorch_265"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "Column_271"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "ColumnTorch_284"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "Column_290"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "ColumnTorch_303"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "Column_309"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "ColumnTorch_322"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "Fireplace_328"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "HearthFire_336"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "DaisRug_349"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "HallRunner_353"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "Throne_357"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "Seat_359"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "ThroneBanner_368"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "FeastTable_380"
+    },
+    {
+      "nodeIndex": 24,
+      "name": "BenchFront_390"
+    },
+    {
+      "nodeIndex": 25,
+      "name": "Seat_391"
+    },
+    {
+      "nodeIndex": 26,
+      "name": "BenchBack_396"
+    },
+    {
+      "nodeIndex": 27,
+      "name": "Seat_397"
+    },
+    {
+      "nodeIndex": 28,
+      "name": "HallChest_421"
+    },
+    {
+      "nodeIndex": 29,
+      "name": "StoolSeat_427"
+    },
+    {
+      "nodeIndex": 30,
+      "name": "StoolSeat_432"
+    },
+    {
+      "nodeIndex": 31,
+      "name": "NorthTapestry_437"
+    },
+    {
+      "nodeIndex": 32,
+      "name": "NorthTapestry2_446"
+    },
+    {
+      "nodeIndex": 33,
+      "name": "HallBanner_455"
+    },
+    {
+      "nodeIndex": 34,
+      "name": "HallBanner_467"
+    },
+    {
+      "nodeIndex": 35,
+      "name": "HallBanner_479"
+    },
+    {
+      "nodeIndex": 36,
+      "name": "HallBanner_491"
+    },
+    {
+      "nodeIndex": 37,
+      "name": "HallTorchEast_503"
+    },
+    {
+      "nodeIndex": 38,
+      "name": "HallTorchEast_509"
+    },
+    {
+      "nodeIndex": 39,
+      "name": "HallTorchWest_515"
+    },
+    {
+      "nodeIndex": 40,
+      "name": "HallTorchWest_521"
+    },
+    {
+      "nodeIndex": 41,
+      "name": "HallChandelier1_527"
+    },
+    {
+      "nodeIndex": 42,
+      "name": "HallChandelier2_566"
+    },
+    {
+      "nodeIndex": 43,
+      "name": "StairWing_605"
+    },
+    {
+      "nodeIndex": 44,
+      "name": "StairTorch_652"
+    },
+    {
+      "nodeIndex": 45,
+      "name": "StairTorch2_658"
+    },
+    {
+      "nodeIndex": 46,
+      "name": "StairBanner_664"
+    },
+    {
+      "nodeIndex": 47,
+      "name": "UpperFloor_676"
+    },
+    {
+      "nodeIndex": 48,
+      "name": "CorridorWestWall_911"
+    },
+    {
+      "nodeIndex": 49,
+      "name": "LordsDoor_913"
+    },
+    {
+      "nodeIndex": 50,
+      "name": "LordsDoor_Single_Pivot_919"
+    },
+    {
+      "nodeIndex": 51,
+      "name": "LordsDoor_Single_Leaf_920"
+    },
+    {
+      "nodeIndex": 52,
+      "name": "SolarDoor_934"
+    },
+    {
+      "nodeIndex": 53,
+      "name": "SolarDoor_Single_Pivot_940"
+    },
+    {
+      "nodeIndex": 54,
+      "name": "SolarDoor_Single_Leaf_941"
+    },
+    {
+      "nodeIndex": 55,
+      "name": "BedroomWall_955"
+    },
+    {
+      "nodeIndex": 56,
+      "name": "SolarLibraryWall_957"
+    },
+    {
+      "nodeIndex": 57,
+      "name": "LibraryDoor_959"
+    },
+    {
+      "nodeIndex": 58,
+      "name": "LibraryDoor_Single_Pivot_965"
+    },
+    {
+      "nodeIndex": 59,
+      "name": "LibraryDoor_Single_Leaf_966"
+    },
+    {
+      "nodeIndex": 60,
+      "name": "CorridorRug_982"
+    },
+    {
+      "nodeIndex": 61,
+      "name": "CorridorBench_986"
+    },
+    {
+      "nodeIndex": 62,
+      "name": "Seat_987"
+    },
+    {
+      "nodeIndex": 63,
+      "name": "ArmorStand_992"
+    },
+    {
+      "nodeIndex": 64,
+      "name": "CorridorTorch1_1005"
+    },
+    {
+      "nodeIndex": 65,
+      "name": "CorridorTorch2_1011"
+    },
+    {
+      "nodeIndex": 66,
+      "name": "CorridorTorch3_1017"
+    },
+    {
+      "nodeIndex": 67,
+      "name": "CorridorTapestry_1023"
+    },
+    {
+      "nodeIndex": 68,
+      "name": "LordsChamber_1032"
+    },
+    {
+      "nodeIndex": 69,
+      "name": "CanopyBed_1033"
+    },
+    {
+      "nodeIndex": 70,
+      "name": "BedRug_1049"
+    },
+    {
+      "nodeIndex": 71,
+      "name": "LordsRug_1053"
+    },
+    {
+      "nodeIndex": 72,
+      "name": "LordsTable_1057"
+    },
+    {
+      "nodeIndex": 73,
+      "name": "LordsChair1_1067"
+    },
+    {
+      "nodeIndex": 74,
+      "name": "Seat_1068"
+    },
+    {
+      "nodeIndex": 75,
+      "name": "LordsChair2_1078"
+    },
+    {
+      "nodeIndex": 76,
+      "name": "Seat_1079"
+    },
+    {
+      "nodeIndex": 77,
+      "name": "LordsChest_1089"
+    },
+    {
+      "nodeIndex": 78,
+      "name": "LordsBanner_1095"
+    },
+    {
+      "nodeIndex": 79,
+      "name": "LordsTapestry_1107"
+    },
+    {
+      "nodeIndex": 80,
+      "name": "LordsFireplace_1116"
+    },
+    {
+      "nodeIndex": 81,
+      "name": "LordsFire_1124"
+    },
+    {
+      "nodeIndex": 82,
+      "name": "Solar_1136"
+    },
+    {
+      "nodeIndex": 83,
+      "name": "SolarRug_1137"
+    },
+    {
+      "nodeIndex": 84,
+      "name": "SolarTable_1141"
+    },
+    {
+      "nodeIndex": 85,
+      "name": "SolarChair1_1151"
+    },
+    {
+      "nodeIndex": 86,
+      "name": "Seat_1152"
+    },
+    {
+      "nodeIndex": 87,
+      "name": "SolarChair2_1162"
+    },
+    {
+      "nodeIndex": 88,
+      "name": "Seat_1163"
+    },
+    {
+      "nodeIndex": 89,
+      "name": "SolarChair3_1173"
+    },
+    {
+      "nodeIndex": 90,
+      "name": "Seat_1174"
+    },
+    {
+      "nodeIndex": 91,
+      "name": "SolarSideboard_1184"
+    },
+    {
+      "nodeIndex": 92,
+      "name": "SolarTapestry_1193"
+    },
+    {
+      "nodeIndex": 93,
+      "name": "WindowSeat_1205"
+    },
+    {
+      "nodeIndex": 94,
+      "name": "WindowSeatCushion_1206"
+    },
+    {
+      "nodeIndex": 95,
+      "name": "SolarTapestry2_1207"
+    },
+    {
+      "nodeIndex": 96,
+      "name": "Library_1216"
+    },
+    {
+      "nodeIndex": 97,
+      "name": "ShelfWest_1217"
+    },
+    {
+      "nodeIndex": 98,
+      "name": "ShelfNorth_1311"
+    },
+    {
+      "nodeIndex": 99,
+      "name": "ShelfSouth_1409"
+    },
+    {
+      "nodeIndex": 100,
+      "name": "ReadingTable_1507"
+    },
+    {
+      "nodeIndex": 101,
+      "name": "ReadingChair1_1517"
+    },
+    {
+      "nodeIndex": 102,
+      "name": "Seat_1518"
+    },
+    {
+      "nodeIndex": 103,
+      "name": "ReadingChair2_1528"
+    },
+    {
+      "nodeIndex": 104,
+      "name": "Seat_1529"
+    },
+    {
+      "nodeIndex": 105,
+      "name": "LibraryRug_1541"
+    },
+    {
+      "nodeIndex": 106,
+      "name": "Ladder_1548"
+    },
+    {
+      "nodeIndex": 107,
+      "name": "LibraryTapestry_1557"
+    },
+    {
+      "nodeIndex": 108,
+      "name": "WingTrusses_1581"
+    },
+    {
+      "nodeIndex": 109,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 110,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 111,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 112,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 113,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 114,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 115,
+      "name": "__optimized_merged_material_6"
+    },
+    {
+      "nodeIndex": 116,
+      "name": "__optimized_merged_material_7"
+    },
+    {
+      "nodeIndex": 117,
+      "name": "__optimized_merged_material_8"
+    },
+    {
+      "nodeIndex": 118,
+      "name": "__optimized_merged_material_9"
+    },
+    {
+      "nodeIndex": 119,
+      "name": "__optimized_merged_material_10"
+    },
+    {
+      "nodeIndex": 120,
+      "name": "__optimized_merged_material_11"
+    },
+    {
+      "nodeIndex": 121,
+      "name": "__optimized_merged_material_12"
+    },
+    {
+      "nodeIndex": 122,
+      "name": "__optimized_merged_material_13"
+    },
+    {
+      "nodeIndex": 123,
+      "name": "__optimized_merged_material_14"
+    },
+    {
+      "nodeIndex": 124,
+      "name": "__optimized_merged_material_15"
+    },
+    {
+      "nodeIndex": 125,
+      "name": "__optimized_merged_material_16"
+    },
+    {
+      "nodeIndex": 126,
+      "name": "__optimized_merged_material_17"
+    },
+    {
+      "nodeIndex": 127,
+      "name": "__optimized_merged_material_18"
+    },
+    {
+      "nodeIndex": 128,
+      "name": "__optimized_merged_material_19"
+    },
+    {
+      "nodeIndex": 129,
+      "name": "__optimized_merged_material_20"
+    },
+    {
+      "nodeIndex": 130,
+      "name": "__optimized_merged_material_21"
+    },
+    {
+      "nodeIndex": 131,
+      "name": "__optimized_merged_material_22"
+    },
+    {
+      "nodeIndex": 132,
+      "name": "__optimized_merged_material_23"
+    },
+    {
+      "nodeIndex": 133,
+      "name": "__optimized_merged_material_10"
+    },
+    {
+      "nodeIndex": 134,
+      "name": "__optimized_merged_material_9"
+    },
+    {
+      "nodeIndex": 135,
+      "name": "__optimized_merged_material_12"
+    },
+    {
+      "nodeIndex": 136,
+      "name": "__optimized_merged_material_10"
+    },
+    {
+      "nodeIndex": 137,
+      "name": "__optimized_merged_material_9"
+    },
+    {
+      "nodeIndex": 138,
+      "name": "__optimized_merged_material_12"
+    },
+    {
+      "nodeIndex": 139,
+      "name": "__optimized_merged_material_10"
+    },
+    {
+      "nodeIndex": 140,
+      "name": "__optimized_merged_material_9"
+    },
+    {
+      "nodeIndex": 141,
+      "name": "__optimized_merged_material_12"
+    },
+    {
+      "nodeIndex": 142,
+      "name": "__optimized_merged_material_24"
+    },
+    {
+      "nodeIndex": 143,
+      "name": "__optimized_merged_material_25"
+    },
+    {
+      "nodeIndex": 144,
+      "name": "__optimized_merged_material_26"
+    },
+    {
+      "nodeIndex": 145,
+      "name": "__optimized_merged_material_27"
+    },
+    {
+      "nodeIndex": 146,
+      "name": "__optimized_merged_material_28"
+    },
+    {
+      "nodeIndex": 147,
+      "name": "__optimized_merged_material_29"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "c3b1fb04a588e20b4c028156651eac57c8dc41822cdf7714cfebab13fd1bf9a8",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "oblique"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "oblique"
+    ],
+    "focus": {
+      "center": [
+        0,
+        2,
+        -0.5
+      ],
+      "radius": 6.6
+    }
+  },
+  "framing": "Fixed model-space focus; inspect the full model separately.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-eZkN5v/0-mesh.png"
+    }
+  ]
+}
