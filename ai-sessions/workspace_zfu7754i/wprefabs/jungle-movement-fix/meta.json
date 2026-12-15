@@ -1,0 +1,1 @@
+{"prefabId":"jungle-movement-fix","displayName":"丛林移动与重生修正","summary":"隔离的运行时修正节点：关闭旧隐形空气墙碰撞、把出生点与玩家带到中央森林地面并记录抖动数据；注意引擎实际读取场景配置 respawnHeightY，需在场景设置中把重生高度从 2343 改为 -100。"}
