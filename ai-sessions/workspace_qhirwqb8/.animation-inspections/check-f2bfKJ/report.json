@@ -1,0 +1,1451 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-11-26T09:01:01.040Z",
+  "source": {
+    "modelPath": "wprefabs/moon-spring-fountain/assets/models/model-moon-fountain/package/model.glb",
+    "sha256": "b5dedb5c3f97763ea78c1423c51f49479b01f444550c0e9a6265fa6031e79542",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "b5dedb5c3f97763ea78c1423c51f49479b01f444550c0e9a6265fa6031e79542"
+  },
+  "request": {
+    "modelPath": "wprefabs/moon-spring-fountain/assets/models/model-moon-fountain/package/model.glb",
+    "render": true,
+    "renderOptions": "{\"views\":[\"+Z\",\"+Y\",\"oblique\"]}"
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "images_ready"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "animationCount": 0,
+    "animations": [],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-f2bfKJ/report.json",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-f2bfKJ/0-mesh.png"
+      }
+    ]
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/moon-spring-fountain/assets/models/model-moon-fountain/package/model.glb",
+    "sourceSha256": "b5dedb5c3f97763ea78c1423c51f49479b01f444550c0e9a6265fa6031e79542",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "MoonSpringFountain"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "BasePlatform"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "BasePlatform_LowerStep"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "BasePlatform_UpperStep"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "BasePlatform_LowerPaving_1"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "BasePlatform_UpperPaving_1"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "BasePlatform_LowerPaving_2"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "BasePlatform_UpperPaving_2"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "BasePlatform_LowerPaving_3"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "BasePlatform_UpperPaving_3"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "BasePlatform_LowerPaving_4"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "BasePlatform_UpperPaving_4"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "BasePlatform_LowerPaving_5"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "BasePlatform_UpperPaving_5"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "BasePlatform_LowerPaving_6"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "BasePlatform_UpperPaving_6"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "BasePlatform_LowerPaving_7"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "BasePlatform_UpperPaving_7"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "BasePlatform_LowerPaving_8"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "BasePlatform_UpperPaving_8"
+      },
+      {
+        "nodeIndex": 20,
+        "name": "BasePlatform_LowerPaving_9"
+      },
+      {
+        "nodeIndex": 21,
+        "name": "BasePlatform_UpperPaving_9"
+      },
+      {
+        "nodeIndex": 22,
+        "name": "BasePlatform_LowerPaving_10"
+      },
+      {
+        "nodeIndex": 23,
+        "name": "BasePlatform_UpperPaving_10"
+      },
+      {
+        "nodeIndex": 24,
+        "name": "BasePlatform_LowerPaving_11"
+      },
+      {
+        "nodeIndex": 25,
+        "name": "BasePlatform_UpperPaving_11"
+      },
+      {
+        "nodeIndex": 26,
+        "name": "BasePlatform_LowerPaving_12"
+      },
+      {
+        "nodeIndex": 27,
+        "name": "BasePlatform_UpperPaving_12"
+      },
+      {
+        "nodeIndex": 28,
+        "name": "BasePlatform_LowerPaving_13"
+      },
+      {
+        "nodeIndex": 29,
+        "name": "BasePlatform_UpperPaving_13"
+      },
+      {
+        "nodeIndex": 30,
+        "name": "BasePlatform_LowerPaving_14"
+      },
+      {
+        "nodeIndex": 31,
+        "name": "BasePlatform_UpperPaving_14"
+      },
+      {
+        "nodeIndex": 32,
+        "name": "BasePlatform_LowerPaving_15"
+      },
+      {
+        "nodeIndex": 33,
+        "name": "BasePlatform_UpperPaving_15"
+      },
+      {
+        "nodeIndex": 34,
+        "name": "BasePlatform_LowerPaving_16"
+      },
+      {
+        "nodeIndex": 35,
+        "name": "BasePlatform_UpperPaving_16"
+      },
+      {
+        "nodeIndex": 36,
+        "name": "BasePlatform_LowerPaving_17"
+      },
+      {
+        "nodeIndex": 37,
+        "name": "BasePlatform_UpperPaving_17"
+      },
+      {
+        "nodeIndex": 38,
+        "name": "BasePlatform_LowerPaving_18"
+      },
+      {
+        "nodeIndex": 39,
+        "name": "BasePlatform_UpperPaving_18"
+      },
+      {
+        "nodeIndex": 40,
+        "name": "BasePlatform_LowerPaving_19"
+      },
+      {
+        "nodeIndex": 41,
+        "name": "BasePlatform_UpperPaving_19"
+      },
+      {
+        "nodeIndex": 42,
+        "name": "BasePlatform_LowerPaving_20"
+      },
+      {
+        "nodeIndex": 43,
+        "name": "BasePlatform_UpperPaving_20"
+      },
+      {
+        "nodeIndex": 44,
+        "name": "BasePlatform_LowerPaving_21"
+      },
+      {
+        "nodeIndex": 45,
+        "name": "BasePlatform_UpperPaving_21"
+      },
+      {
+        "nodeIndex": 46,
+        "name": "BasePlatform_LowerPaving_22"
+      },
+      {
+        "nodeIndex": 47,
+        "name": "BasePlatform_UpperPaving_22"
+      },
+      {
+        "nodeIndex": 48,
+        "name": "BasePlatform_LowerPaving_23"
+      },
+      {
+        "nodeIndex": 49,
+        "name": "BasePlatform_UpperPaving_23"
+      },
+      {
+        "nodeIndex": 50,
+        "name": "BasePlatform_LowerPaving_24"
+      },
+      {
+        "nodeIndex": 51,
+        "name": "BasePlatform_UpperPaving_24"
+      },
+      {
+        "nodeIndex": 52,
+        "name": "BasePlatform_FrontPier"
+      },
+      {
+        "nodeIndex": 53,
+        "name": "FrontPier_PlinthLow"
+      },
+      {
+        "nodeIndex": 54,
+        "name": "FrontPier_PlinthHigh"
+      },
+      {
+        "nodeIndex": 55,
+        "name": "FrontPier_Shaft"
+      },
+      {
+        "nodeIndex": 56,
+        "name": "FrontPier_UpperShaft"
+      },
+      {
+        "nodeIndex": 57,
+        "name": "FrontPier_Cap"
+      },
+      {
+        "nodeIndex": 58,
+        "name": "FrontPier_BlueBand"
+      },
+      {
+        "nodeIndex": 59,
+        "name": "BasePlatform_FrontPier_GoldDiamond"
+      },
+      {
+        "nodeIndex": 60,
+        "name": "BasePlatform_FrontPier_BlueDiamond"
+      },
+      {
+        "nodeIndex": 61,
+        "name": "FrontPier_GoldCollar"
+      },
+      {
+        "nodeIndex": 62,
+        "name": "BasinWall"
+      },
+      {
+        "nodeIndex": 63,
+        "name": "BasinWall_LowerBlock_1"
+      },
+      {
+        "nodeIndex": 64,
+        "name": "BasinWall_UpperBlock_1"
+      },
+      {
+        "nodeIndex": 65,
+        "name": "BasinWall_CordonBlock_1"
+      },
+      {
+        "nodeIndex": 66,
+        "name": "BasinWall_SkirtBlock_1"
+      },
+      {
+        "nodeIndex": 67,
+        "name": "BasinWall_RimBlock_1"
+      },
+      {
+        "nodeIndex": 68,
+        "name": "BasinWall_LowerBlock_2"
+      },
+      {
+        "nodeIndex": 69,
+        "name": "BasinWall_UpperBlock_2"
+      },
+      {
+        "nodeIndex": 70,
+        "name": "BasinWall_CordonBlock_2"
+      },
+      {
+        "nodeIndex": 71,
+        "name": "BasinWall_SkirtBlock_2"
+      },
+      {
+        "nodeIndex": 72,
+        "name": "BasinWall_RimBlock_2"
+      },
+      {
+        "nodeIndex": 73,
+        "name": "BasinWall_LowerBlock_3"
+      },
+      {
+        "nodeIndex": 74,
+        "name": "BasinWall_UpperBlock_3"
+      },
+      {
+        "nodeIndex": 75,
+        "name": "BasinWall_CordonBlock_3"
+      },
+      {
+        "nodeIndex": 76,
+        "name": "BasinWall_SkirtBlock_3"
+      },
+      {
+        "nodeIndex": 77,
+        "name": "BasinWall_RimBlock_3"
+      },
+      {
+        "nodeIndex": 78,
+        "name": "BasinWall_LowerBlock_4"
+      },
+      {
+        "nodeIndex": 79,
+        "name": "BasinWall_UpperBlock_4"
+      },
+      {
+        "nodeIndex": 80,
+        "name": "BasinWall_CordonBlock_4"
+      },
+      {
+        "nodeIndex": 81,
+        "name": "BasinWall_SkirtBlock_4"
+      },
+      {
+        "nodeIndex": 82,
+        "name": "BasinWall_RimBlock_4"
+      },
+      {
+        "nodeIndex": 83,
+        "name": "BasinWall_LowerBlock_5"
+      },
+      {
+        "nodeIndex": 84,
+        "name": "BasinWall_UpperBlock_5"
+      },
+      {
+        "nodeIndex": 85,
+        "name": "BasinWall_CordonBlock_5"
+      },
+      {
+        "nodeIndex": 86,
+        "name": "BasinWall_SkirtBlock_5"
+      },
+      {
+        "nodeIndex": 87,
+        "name": "BasinWall_RimBlock_5"
+      },
+      {
+        "nodeIndex": 88,
+        "name": "BasinWall_LowerBlock_6"
+      },
+      {
+        "nodeIndex": 89,
+        "name": "BasinWall_UpperBlock_6"
+      },
+      {
+        "nodeIndex": 90,
+        "name": "BasinWall_CordonBlock_6"
+      },
+      {
+        "nodeIndex": 91,
+        "name": "BasinWall_SkirtBlock_6"
+      },
+      {
+        "nodeIndex": 92,
+        "name": "BasinWall_RimBlock_6"
+      },
+      {
+        "nodeIndex": 93,
+        "name": "BasinWall_LowerBlock_7"
+      },
+      {
+        "nodeIndex": 94,
+        "name": "BasinWall_UpperBlock_7"
+      },
+      {
+        "nodeIndex": 95,
+        "name": "BasinWall_CordonBlock_7"
+      },
+      {
+        "nodeIndex": 96,
+        "name": "BasinWall_SkirtBlock_7"
+      },
+      {
+        "nodeIndex": 97,
+        "name": "BasinWall_RimBlock_7"
+      },
+      {
+        "nodeIndex": 98,
+        "name": "BasinWall_LowerBlock_8"
+      },
+      {
+        "nodeIndex": 99,
+        "name": "BasinWall_UpperBlock_8"
+      },
+      {
+        "nodeIndex": 100,
+        "name": "BasinWall_CordonBlock_8"
+      },
+      {
+        "nodeIndex": 101,
+        "name": "BasinWall_SkirtBlock_8"
+      },
+      {
+        "nodeIndex": 102,
+        "name": "BasinWall_RimBlock_8"
+      },
+      {
+        "nodeIndex": 103,
+        "name": "BasinWall_LowerBlock_9"
+      },
+      {
+        "nodeIndex": 104,
+        "name": "BasinWall_UpperBlock_9"
+      },
+      {
+        "nodeIndex": 105,
+        "name": "BasinWall_CordonBlock_9"
+      },
+      {
+        "nodeIndex": 106,
+        "name": "BasinWall_SkirtBlock_9"
+      },
+      {
+        "nodeIndex": 107,
+        "name": "BasinWall_RimBlock_9"
+      },
+      {
+        "nodeIndex": 108,
+        "name": "BasinWall_LowerBlock_10"
+      },
+      {
+        "nodeIndex": 109,
+        "name": "BasinWall_UpperBlock_10"
+      },
+      {
+        "nodeIndex": 110,
+        "name": "BasinWall_CordonBlock_10"
+      },
+      {
+        "nodeIndex": 111,
+        "name": "BasinWall_SkirtBlock_10"
+      },
+      {
+        "nodeIndex": 112,
+        "name": "BasinWall_RimBlock_10"
+      },
+      {
+        "nodeIndex": 113,
+        "name": "BasinWall_LowerBlock_11"
+      },
+      {
+        "nodeIndex": 114,
+        "name": "BasinWall_UpperBlock_11"
+      },
+      {
+        "nodeIndex": 115,
+        "name": "BasinWall_CordonBlock_11"
+      },
+      {
+        "nodeIndex": 116,
+        "name": "BasinWall_SkirtBlock_11"
+      },
+      {
+        "nodeIndex": 117,
+        "name": "BasinWall_RimBlock_11"
+      },
+      {
+        "nodeIndex": 118,
+        "name": "BasinWall_LowerBlock_12"
+      },
+      {
+        "nodeIndex": 119,
+        "name": "BasinWall_UpperBlock_12"
+      },
+      {
+        "nodeIndex": 120,
+        "name": "BasinWall_CordonBlock_12"
+      },
+      {
+        "nodeIndex": 121,
+        "name": "BasinWall_SkirtBlock_12"
+      },
+      {
+        "nodeIndex": 122,
+        "name": "BasinWall_RimBlock_12"
+      },
+      {
+        "nodeIndex": 123,
+        "name": "BasinWall_LowerBlock_13"
+      },
+      {
+        "nodeIndex": 124,
+        "name": "BasinWall_UpperBlock_13"
+      },
+      {
+        "nodeIndex": 125,
+        "name": "BasinWall_CordonBlock_13"
+      },
+      {
+        "nodeIndex": 126,
+        "name": "BasinWall_SkirtBlock_13"
+      },
+      {
+        "nodeIndex": 127,
+        "name": "BasinWall_RimBlock_13"
+      },
+      {
+        "nodeIndex": 128,
+        "name": "BasinWall_LowerBlock_14"
+      },
+      {
+        "nodeIndex": 129,
+        "name": "BasinWall_UpperBlock_14"
+      },
+      {
+        "nodeIndex": 130,
+        "name": "BasinWall_CordonBlock_14"
+      },
+      {
+        "nodeIndex": 131,
+        "name": "BasinWall_SkirtBlock_14"
+      },
+      {
+        "nodeIndex": 132,
+        "name": "BasinWall_RimBlock_14"
+      },
+      {
+        "nodeIndex": 133,
+        "name": "BasinWall_LowerBlock_15"
+      },
+      {
+        "nodeIndex": 134,
+        "name": "BasinWall_UpperBlock_15"
+      },
+      {
+        "nodeIndex": 135,
+        "name": "BasinWall_CordonBlock_15"
+      },
+      {
+        "nodeIndex": 136,
+        "name": "BasinWall_SkirtBlock_15"
+      },
+      {
+        "nodeIndex": 137,
+        "name": "BasinWall_RimBlock_15"
+      },
+      {
+        "nodeIndex": 138,
+        "name": "BasinWall_LowerBlock_16"
+      },
+      {
+        "nodeIndex": 139,
+        "name": "BasinWall_UpperBlock_16"
+      },
+      {
+        "nodeIndex": 140,
+        "name": "BasinWall_CordonBlock_16"
+      },
+      {
+        "nodeIndex": 141,
+        "name": "BasinWall_SkirtBlock_16"
+      },
+      {
+        "nodeIndex": 142,
+        "name": "BasinWall_RimBlock_16"
+      },
+      {
+        "nodeIndex": 143,
+        "name": "BasinWall_LowerBlock_17"
+      },
+      {
+        "nodeIndex": 144,
+        "name": "BasinWall_UpperBlock_17"
+      },
+      {
+        "nodeIndex": 145,
+        "name": "BasinWall_CordonBlock_17"
+      },
+      {
+        "nodeIndex": 146,
+        "name": "BasinWall_SkirtBlock_17"
+      },
+      {
+        "nodeIndex": 147,
+        "name": "BasinWall_RimBlock_17"
+      },
+      {
+        "nodeIndex": 148,
+        "name": "BasinWall_LowerBlock_18"
+      },
+      {
+        "nodeIndex": 149,
+        "name": "BasinWall_UpperBlock_18"
+      },
+      {
+        "nodeIndex": 150,
+        "name": "BasinWall_CordonBlock_18"
+      },
+      {
+        "nodeIndex": 151,
+        "name": "BasinWall_SkirtBlock_18"
+      },
+      {
+        "nodeIndex": 152,
+        "name": "BasinWall_RimBlock_18"
+      },
+      {
+        "nodeIndex": 153,
+        "name": "BasinWall_LowerBlock_19"
+      },
+      {
+        "nodeIndex": 154,
+        "name": "BasinWall_UpperBlock_19"
+      },
+      {
+        "nodeIndex": 155,
+        "name": "BasinWall_CordonBlock_19"
+      },
+      {
+        "nodeIndex": 156,
+        "name": "BasinWall_SkirtBlock_19"
+      },
+      {
+        "nodeIndex": 157,
+        "name": "BasinWall_RimBlock_19"
+      },
+      {
+        "nodeIndex": 158,
+        "name": "BasinWall_LowerBlock_20"
+      },
+      {
+        "nodeIndex": 159,
+        "name": "BasinWall_UpperBlock_20"
+      },
+      {
+        "nodeIndex": 160,
+        "name": "BasinWall_CordonBlock_20"
+      },
+      {
+        "nodeIndex": 161,
+        "name": "BasinWall_SkirtBlock_20"
+      },
+      {
+        "nodeIndex": 162,
+        "name": "BasinWall_RimBlock_20"
+      },
+      {
+        "nodeIndex": 163,
+        "name": "BasinWall_ArchAlcove_1"
+      },
+      {
+        "nodeIndex": 164,
+        "name": "Alcove_PanelLower"
+      },
+      {
+        "nodeIndex": 165,
+        "name": "Alcove_PanelArch"
+      },
+      {
+        "nodeIndex": 166,
+        "name": "Alcove_StoneFrame"
+      },
+      {
+        "nodeIndex": 167,
+        "name": "Alcove_JambLeft"
+      },
+      {
+        "nodeIndex": 168,
+        "name": "Alcove_JambRight"
+      },
+      {
+        "nodeIndex": 169,
+        "name": "Alcove_Sill"
+      },
+      {
+        "nodeIndex": 170,
+        "name": "Alcove_GoldCrescent"
+      },
+      {
+        "nodeIndex": 171,
+        "name": "Alcove_GoldStar"
+      },
+      {
+        "nodeIndex": 172,
+        "name": "BasinWall_ArchAlcove_2"
+      },
+      {
+        "nodeIndex": 173,
+        "name": "Alcove_PanelLower"
+      },
+      {
+        "nodeIndex": 174,
+        "name": "Alcove_PanelArch"
+      },
+      {
+        "nodeIndex": 175,
+        "name": "Alcove_StoneFrame"
+      },
+      {
+        "nodeIndex": 176,
+        "name": "Alcove_JambLeft"
+      },
+      {
+        "nodeIndex": 177,
+        "name": "Alcove_JambRight"
+      },
+      {
+        "nodeIndex": 178,
+        "name": "Alcove_Sill"
+      },
+      {
+        "nodeIndex": 179,
+        "name": "Alcove_GoldCrescent"
+      },
+      {
+        "nodeIndex": 180,
+        "name": "Alcove_GoldStar"
+      },
+      {
+        "nodeIndex": 181,
+        "name": "BasinWall_ArchAlcove_3"
+      },
+      {
+        "nodeIndex": 182,
+        "name": "Alcove_PanelLower"
+      },
+      {
+        "nodeIndex": 183,
+        "name": "Alcove_PanelArch"
+      },
+      {
+        "nodeIndex": 184,
+        "name": "Alcove_StoneFrame"
+      },
+      {
+        "nodeIndex": 185,
+        "name": "Alcove_JambLeft"
+      },
+      {
+        "nodeIndex": 186,
+        "name": "Alcove_JambRight"
+      },
+      {
+        "nodeIndex": 187,
+        "name": "Alcove_Sill"
+      },
+      {
+        "nodeIndex": 188,
+        "name": "Alcove_GoldCrescent"
+      },
+      {
+        "nodeIndex": 189,
+        "name": "Alcove_GoldStar"
+      },
+      {
+        "nodeIndex": 190,
+        "name": "BasinWall_ArchAlcove_4"
+      },
+      {
+        "nodeIndex": 191,
+        "name": "Alcove_PanelLower"
+      },
+      {
+        "nodeIndex": 192,
+        "name": "Alcove_PanelArch"
+      },
+      {
+        "nodeIndex": 193,
+        "name": "Alcove_StoneFrame"
+      },
+      {
+        "nodeIndex": 194,
+        "name": "Alcove_JambLeft"
+      },
+      {
+        "nodeIndex": 195,
+        "name": "Alcove_JambRight"
+      },
+      {
+        "nodeIndex": 196,
+        "name": "Alcove_Sill"
+      },
+      {
+        "nodeIndex": 197,
+        "name": "Alcove_GoldCrescent"
+      },
+      {
+        "nodeIndex": 198,
+        "name": "Alcove_GoldStar"
+      },
+      {
+        "nodeIndex": 199,
+        "name": "BasinWall_DiamondStud_1"
+      },
+      {
+        "nodeIndex": 200,
+        "name": "WallStud_GoldFrame"
+      },
+      {
+        "nodeIndex": 201,
+        "name": "WallStud_BlueInlay"
+      },
+      {
+        "nodeIndex": 202,
+        "name": "BasinWall_DiamondStud_2"
+      },
+      {
+        "nodeIndex": 203,
+        "name": "WallStud_GoldFrame"
+      },
+      {
+        "nodeIndex": 204,
+        "name": "WallStud_BlueInlay"
+      },
+      {
+        "nodeIndex": 205,
+        "name": "BasinWall_DiamondStud_3"
+      },
+      {
+        "nodeIndex": 206,
+        "name": "WallStud_GoldFrame"
+      },
+      {
+        "nodeIndex": 207,
+        "name": "WallStud_BlueInlay"
+      },
+      {
+        "nodeIndex": 208,
+        "name": "WaterFeature"
+      },
+      {
+        "nodeIndex": 209,
+        "name": "WaterFeature_PoolSurface"
+      },
+      {
+        "nodeIndex": 210,
+        "name": "WaterFeature_CenterGlow"
+      },
+      {
+        "nodeIndex": 211,
+        "name": "WaterFeature_RippleRing_1"
+      },
+      {
+        "nodeIndex": 212,
+        "name": "WaterFeature_RippleRing_2"
+      },
+      {
+        "nodeIndex": 213,
+        "name": "WaterFeature_RippleRing_3"
+      },
+      {
+        "nodeIndex": 214,
+        "name": "WaterFeature_Swirl_1"
+      },
+      {
+        "nodeIndex": 215,
+        "name": "WaterFeature_Swirl_2"
+      },
+      {
+        "nodeIndex": 216,
+        "name": "WaterFeature_Swirl_3"
+      },
+      {
+        "nodeIndex": 217,
+        "name": "WaterFeature_Swirl_4"
+      },
+      {
+        "nodeIndex": 218,
+        "name": "WaterFeature_Swirl_5"
+      },
+      {
+        "nodeIndex": 219,
+        "name": "WaterFeature_Swirl_6"
+      },
+      {
+        "nodeIndex": 220,
+        "name": "WaterFeature_StoneSpout_L"
+      },
+      {
+        "nodeIndex": 221,
+        "name": "WaterFeature_SpoutCollar_L"
+      },
+      {
+        "nodeIndex": 222,
+        "name": "WaterFeature_Stream_L"
+      },
+      {
+        "nodeIndex": 223,
+        "name": "WaterFeature_StreamThin_L"
+      },
+      {
+        "nodeIndex": 224,
+        "name": "WaterFeature_SplashRing_L"
+      },
+      {
+        "nodeIndex": 225,
+        "name": "WaterFeature_SplashCore_L"
+      },
+      {
+        "nodeIndex": 226,
+        "name": "WaterFeature_Foam_L_1"
+      },
+      {
+        "nodeIndex": 227,
+        "name": "WaterFeature_Foam_L_2"
+      },
+      {
+        "nodeIndex": 228,
+        "name": "WaterFeature_Foam_L_3"
+      },
+      {
+        "nodeIndex": 229,
+        "name": "WaterFeature_StoneSpout_R"
+      },
+      {
+        "nodeIndex": 230,
+        "name": "WaterFeature_SpoutCollar_R"
+      },
+      {
+        "nodeIndex": 231,
+        "name": "WaterFeature_Stream_R"
+      },
+      {
+        "nodeIndex": 232,
+        "name": "WaterFeature_StreamThin_R"
+      },
+      {
+        "nodeIndex": 233,
+        "name": "WaterFeature_SplashRing_R"
+      },
+      {
+        "nodeIndex": 234,
+        "name": "WaterFeature_SplashCore_R"
+      },
+      {
+        "nodeIndex": 235,
+        "name": "WaterFeature_Foam_R_1"
+      },
+      {
+        "nodeIndex": 236,
+        "name": "WaterFeature_Foam_R_2"
+      },
+      {
+        "nodeIndex": 237,
+        "name": "WaterFeature_Foam_R_3"
+      },
+      {
+        "nodeIndex": 238,
+        "name": "CanopyFrame"
+      },
+      {
+        "nodeIndex": 239,
+        "name": "CanopyFrame_Column_L"
+      },
+      {
+        "nodeIndex": 240,
+        "name": "Column_Plinth"
+      },
+      {
+        "nodeIndex": 241,
+        "name": "Column_BaseMolding"
+      },
+      {
+        "nodeIndex": 242,
+        "name": "Column_Shaft"
+      },
+      {
+        "nodeIndex": 243,
+        "name": "Column_Colonnette_1"
+      },
+      {
+        "nodeIndex": 244,
+        "name": "Column_Colonnette_2"
+      },
+      {
+        "nodeIndex": 245,
+        "name": "Column_Colonnette_3"
+      },
+      {
+        "nodeIndex": 246,
+        "name": "Column_Colonnette_4"
+      },
+      {
+        "nodeIndex": 247,
+        "name": "Column_BandLow"
+      },
+      {
+        "nodeIndex": 248,
+        "name": "Column_BandHigh"
+      },
+      {
+        "nodeIndex": 249,
+        "name": "Column_Capital"
+      },
+      {
+        "nodeIndex": 250,
+        "name": "Column_ImpostBand"
+      },
+      {
+        "nodeIndex": 251,
+        "name": "Column_Abacus"
+      },
+      {
+        "nodeIndex": 252,
+        "name": "CanopyFrame_Column_R"
+      },
+      {
+        "nodeIndex": 253,
+        "name": "Column_Plinth"
+      },
+      {
+        "nodeIndex": 254,
+        "name": "Column_BaseMolding"
+      },
+      {
+        "nodeIndex": 255,
+        "name": "Column_Shaft"
+      },
+      {
+        "nodeIndex": 256,
+        "name": "Column_Colonnette_1"
+      },
+      {
+        "nodeIndex": 257,
+        "name": "Column_Colonnette_2"
+      },
+      {
+        "nodeIndex": 258,
+        "name": "Column_Colonnette_3"
+      },
+      {
+        "nodeIndex": 259,
+        "name": "Column_Colonnette_4"
+      },
+      {
+        "nodeIndex": 260,
+        "name": "Column_BandLow"
+      },
+      {
+        "nodeIndex": 261,
+        "name": "Column_BandHigh"
+      },
+      {
+        "nodeIndex": 262,
+        "name": "Column_Capital"
+      },
+      {
+        "nodeIndex": 263,
+        "name": "Column_ImpostBand"
+      },
+      {
+        "nodeIndex": 264,
+        "name": "Column_Abacus"
+      },
+      {
+        "nodeIndex": 265,
+        "name": "CanopyFrame_ArchAssembly"
+      },
+      {
+        "nodeIndex": 266,
+        "name": "CanopyFrame_ArchBand"
+      },
+      {
+        "nodeIndex": 267,
+        "name": "CanopyFrame_ArchTrim"
+      },
+      {
+        "nodeIndex": 268,
+        "name": "CanopyFrame_ApexPendant"
+      },
+      {
+        "nodeIndex": 269,
+        "name": "CanopyFrame_ApexBead"
+      },
+      {
+        "nodeIndex": 270,
+        "name": "CanopyFrame_Roof"
+      },
+      {
+        "nodeIndex": 271,
+        "name": "CanopyFrame_RoofLower"
+      },
+      {
+        "nodeIndex": 272,
+        "name": "CanopyFrame_RoofUpper"
+      },
+      {
+        "nodeIndex": 273,
+        "name": "CanopyFrame_RoofEave"
+      },
+      {
+        "nodeIndex": 274,
+        "name": "CanopyFrame_RoofShingle"
+      },
+      {
+        "nodeIndex": 275,
+        "name": "CanopyFrame_FinialBall"
+      },
+      {
+        "nodeIndex": 276,
+        "name": "CanopyFrame_FinialSpire"
+      },
+      {
+        "nodeIndex": 277,
+        "name": "CanopyFrame_MoonFinial"
+      },
+      {
+        "nodeIndex": 278,
+        "name": "CrystalCore"
+      },
+      {
+        "nodeIndex": 279,
+        "name": "CrystalCore_Assembly"
+      },
+      {
+        "nodeIndex": 280,
+        "name": "CrystalCore_UpperCone"
+      },
+      {
+        "nodeIndex": 281,
+        "name": "CrystalCore_Girdle"
+      },
+      {
+        "nodeIndex": 282,
+        "name": "CrystalCore_LowerCone"
+      },
+      {
+        "nodeIndex": 283,
+        "name": "CrystalCore_InnerCore"
+      },
+      {
+        "nodeIndex": 284,
+        "name": "CrystalCore_HaloRing"
+      },
+      {
+        "nodeIndex": 285,
+        "name": "CrystalCore_HaloRingTilt"
+      },
+      {
+        "nodeIndex": 286,
+        "name": "LanternPillars"
+      },
+      {
+        "nodeIndex": 287,
+        "name": "LanternPillar_1"
+      },
+      {
+        "nodeIndex": 288,
+        "name": "Lantern_BaseBlock"
+      },
+      {
+        "nodeIndex": 289,
+        "name": "Lantern_BaseMolding"
+      },
+      {
+        "nodeIndex": 290,
+        "name": "Lantern_Shaft"
+      },
+      {
+        "nodeIndex": 291,
+        "name": "Lantern_BlueBandLow"
+      },
+      {
+        "nodeIndex": 292,
+        "name": "Lantern_BlueBandHigh"
+      },
+      {
+        "nodeIndex": 293,
+        "name": "Lantern_Capital"
+      },
+      {
+        "nodeIndex": 294,
+        "name": "Lantern_CageBase"
+      },
+      {
+        "nodeIndex": 295,
+        "name": "Lantern_GoldDiamond"
+      },
+      {
+        "nodeIndex": 296,
+        "name": "Lantern_BlueDiamond"
+      },
+      {
+        "nodeIndex": 297,
+        "name": "Lantern_GlassFront"
+      },
+      {
+        "nodeIndex": 298,
+        "name": "Lantern_GlassBack"
+      },
+      {
+        "nodeIndex": 299,
+        "name": "Lantern_GlassLeft"
+      },
+      {
+        "nodeIndex": 300,
+        "name": "Lantern_GlassRight"
+      },
+      {
+        "nodeIndex": 301,
+        "name": "Lantern_Mullion_1"
+      },
+      {
+        "nodeIndex": 302,
+        "name": "Lantern_Mullion_2"
+      },
+      {
+        "nodeIndex": 303,
+        "name": "Lantern_Mullion_3"
+      },
+      {
+        "nodeIndex": 304,
+        "name": "Lantern_Mullion_4"
+      },
+      {
+        "nodeIndex": 305,
+        "name": "Lantern_CageCap"
+      },
+      {
+        "nodeIndex": 306,
+        "name": "Lantern_RoofRing"
+      },
+      {
+        "nodeIndex": 307,
+        "name": "Lantern_Roof"
+      },
+      {
+        "nodeIndex": 308,
+        "name": "Lantern_FinialBall"
+      },
+      {
+        "nodeIndex": 309,
+        "name": "Lantern_FinialSpire"
+      },
+      {
+        "nodeIndex": 310,
+        "name": "LanternPillar_2"
+      },
+      {
+        "nodeIndex": 311,
+        "name": "Lantern_BaseBlock"
+      },
+      {
+        "nodeIndex": 312,
+        "name": "Lantern_BaseMolding"
+      },
+      {
+        "nodeIndex": 313,
+        "name": "Lantern_Shaft"
+      },
+      {
+        "nodeIndex": 314,
+        "name": "Lantern_BlueBandLow"
+      },
+      {
+        "nodeIndex": 315,
+        "name": "Lantern_BlueBandHigh"
+      },
+      {
+        "nodeIndex": 316,
+        "name": "Lantern_Capital"
+      },
+      {
+        "nodeIndex": 317,
+        "name": "Lantern_CageBase"
+      },
+      {
+        "nodeIndex": 318,
+        "name": "Lantern_GoldDiamond"
+      },
+      {
+        "nodeIndex": 319,
+        "name": "Lantern_BlueDiamond"
+      },
+      {
+        "nodeIndex": 320,
+        "name": "Lantern_GlassFront"
+      },
+      {
+        "nodeIndex": 321,
+        "name": "Lantern_GlassBack"
+      },
+      {
+        "nodeIndex": 322,
+        "name": "Lantern_GlassLeft"
+      },
+      {
+        "nodeIndex": 323,
+        "name": "Lantern_GlassRight"
+      },
+      {
+        "nodeIndex": 324,
+        "name": "Lantern_Mullion_1"
+      },
+      {
+        "nodeIndex": 325,
+        "name": "Lantern_Mullion_2"
+      },
+      {
+        "nodeIndex": 326,
+        "name": "Lantern_Mullion_3"
+      },
+      {
+        "nodeIndex": 327,
+        "name": "Lantern_Mullion_4"
+      },
+      {
+        "nodeIndex": 328,
+        "name": "Lantern_CageCap"
+      },
+      {
+        "nodeIndex": 329,
+        "name": "Lantern_RoofRing"
+      },
+      {
+        "nodeIndex": 330,
+        "name": "Lantern_Roof"
+      },
+      {
+        "nodeIndex": 331,
+        "name": "Lantern_FinialBall"
+      },
+      {
+        "nodeIndex": 332,
+        "name": "Lantern_FinialSpire"
+      },
+      {
+        "nodeIndex": 333,
+        "name": "FlowerBed"
+      },
+      {
+        "nodeIndex": 334,
+        "name": "FlowerBed_Petals"
+      },
+      {
+        "nodeIndex": 335,
+        "name": "FlowerBed_Centers"
+      },
+      {
+        "nodeIndex": 336,
+        "name": "FlowerBed_Stems"
+      },
+      {
+        "nodeIndex": 337,
+        "name": "FlowerBed_Leaves"
+      },
+      {
+        "nodeIndex": 338,
+        "name": "MagicMotes"
+      },
+      {
+        "nodeIndex": 339,
+        "name": "MagicMotes_Instances"
+      }
+    ],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "sampledSha256": "b5dedb5c3f97763ea78c1423c51f49479b01f444550c0e9a6265fa6031e79542",
+    "animations": [],
+    "warnings": [],
+    "views": [
+      "+Z",
+      "+Y",
+      "oblique"
+    ],
+    "renderOptions": {
+      "views": [
+        "+Z",
+        "+Y",
+        "oblique"
+      ]
+    },
+    "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-f2bfKJ/0-mesh.png"
+      }
+    ]
+  }
+}
