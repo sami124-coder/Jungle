@@ -1,0 +1,38 @@
+{
+  "modelPath": "wprefabs/fairy-pavilion/assets/models/model-pavilion/topology/model.glb",
+  "sourceSha256": "38111f6deeacafb0cbc23b4c1fbdd83e620a72b35a0a46cc7c1387948f94c610",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "model"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "38111f6deeacafb0cbc23b4c1fbdd83e620a72b35a0a46cc7c1387948f94c610",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-yHYY6T/0-mesh.png"
+    }
+  ]
+}
