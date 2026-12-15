@@ -1,0 +1,10 @@
+{
+  "status": "error",
+  "createdAt": "2026-11-27T04:06:31.605Z",
+  "error": {
+    "code": "INSPECTION_FAILED",
+    "message": "Inspection requires a nonempty GLB of at most 32 MiB.",
+    "name": "Error",
+    "stack": "Error: Inspection requires a nonempty GLB of at most 32 MiB.\n    at WorldplayAnimationTools.readInput (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/lib/cli/worldplay-animation-tools-E64WB6C4.mjs:282:13)\n    at WorldplayAnimationTools.inspectSource (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/lib/cli/worldplay-animation-tools-E64WB6C4.mjs:206:37)\n    at #inspect (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:514:36)\n    at async ModelInspectionCli.run (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:485:7)\n    at async file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:638:3"
+  }
+}

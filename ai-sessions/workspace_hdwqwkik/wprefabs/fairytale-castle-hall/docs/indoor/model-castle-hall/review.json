@@ -1,0 +1,65 @@
+{
+  "captureFingerprint": "00b23276bd872b7511958ebf820eeb0bec7bfc05e0b14fdaa4c8b17367a57dd8",
+  "status": "ready",
+  "summary": "外观保留参考的奶油白墙体、浅米色石材、深蓝灰陡坡屋顶、双圆塔、金色主门、尖拱暖光窗和蓝色旗帜；正面山墙有金色圆环与百合徽章。模型是完整三层建筑：L1 入口大厅、接待、休息、客房、储藏与两座塔基；L2 回廊、阳台、图书馆、会议、客房、起居与西塔书房；L3 观景室、连接走廊、星图室、秘密房间与东塔观景层。中央 27 级大楼梯、东侧 23 级 L2-L3 楼梯和东塔螺旋梯均以真实踏步建模。室内门洞全部常开并保留门套，主门保留双扇可开合门扇；家具、吊灯、壁灯、旗帜和百合地纹均已进入 GLB。当前模型可进入整图装配，运行通过性仍需实机验证。",
+  "issues": [
+    "渲染复核使用同一 GLB 的精简副本：仅删除未被网格引用的 bufferView，几何、节点和材质与最终 package 一致；完整 package 44.99MB 超过 inspect-model 的 32MiB 渲染上限。",
+    "室内暖光由自发光窗/烛焰与 prefab 上 6 个暖色点光源共同提供；实际游戏的曝光、阴影和亮度仍需运行确认。",
+    "未运行游戏：角色碰撞、楼梯步进、临空防护、主门交互与多人门状态尚未实机验证。",
+    "后立面窗列与塔楼层次比正面简单，属于外观丰富度差距，不影响主体使用。",
+    "为保证每个侧房可进入，室内门扇已改为常开，仅主门可开合；室内只保留门套与门槛。",
+    "观景室/走廊渲染中蓝色旗帜在暖光下偏橄榄色；材质本身为蓝色布料，实际光照下需复核。"
+  ],
+  "views_checked": [
+    {
+      "name": "exterior-front",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/exterior-front.png",
+      "checks": "正面山墙、金色圆环与百合徽章、双圆塔、主门、三层暖光窗、蓝旗与双色石材"
+    },
+    {
+      "name": "exterior-side-rear",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/exterior-side-rear.png",
+      "checks": "侧立面窗列、深蓝灰屋面、东塔柱廊、背面塔楼与后窗"
+    },
+    {
+      "name": "entrance-gate",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/entrance-gate.png",
+      "checks": "双扇木门、金色横带与圆环门把、墙体真实门洞、门内侧大厅"
+    },
+    {
+      "name": "grand-stair",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/grand-stair.png",
+      "checks": "27级真实踏步、蓝色地毯、金扶手与石栏、顶部暖光窗、L1-L2连接"
+    },
+    {
+      "name": "upper-stair",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/upper-stair.png",
+      "checks": "23级真实踏步、蓝色地毯、扶手、到达L3走廊"
+    },
+    {
+      "name": "library",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/library.png",
+      "checks": "通高书架、阅读桌与椅、吊灯与蜡烛、二层房间围合"
+    },
+    {
+      "name": "observatory",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/observatory.png",
+      "checks": "大型环形吊灯、三面尖拱窗、望远镜与星图桌、蓝色地毯与金色百合地纹、蓝旗"
+    },
+    {
+      "name": "upper-corridor",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/corridor.png",
+      "checks": "常开尖拱门洞、走廊壁灯与旗帜、门洞后家具、三层连通"
+    },
+    {
+      "name": "east-tower-spiral",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/tower-spiral.png",
+      "checks": "中央梯柱、连续螺旋踏步、石踏步、开放梯井、塔基拱门"
+    }
+  ],
+  "limitations": [
+    "未运行游戏，不能证明角色实际碰撞、楼梯步进、防坠、门交互与多人同步通过。",
+    "渲染使用精简 GLB 与检查器默认光照，不能代替游戏内暖光和材质表现。",
+    "模型可进入整图装配，但 gameplayVerified=false。"
+  ]
+}

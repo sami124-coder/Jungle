@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "prefabId": "fairytale-castle-hall",
+  "resourceId": "model-castle-hall",
+  "request": "大型可进入童话幻想城堡大厅建筑：三层，含入口大厅、接待区、休息室、多个独立房间、图书馆、会议室、走廊、观景阳台、大型观景室、塔楼内部、秘密房间与连接走廊；多座圆塔与尖塔、真实地板墙体天花板、可通行楼梯、可开关木制大门；奶油白墙、浅米色石材、深蓝灰屋顶、金色装饰、哥特尖拱窗、暖黄照明、蓝色皇家旗帜与金色百合花徽章；禁止十字架、基督教标志、宗教雕像与宗教图案。入口完成面局部Y=0，+Z为建筑正面。",
+  "budgetSeconds": 3600,
+  "startedAt": 1795749397783,
+  "stageStartedAt": 1795757037035,
+  "completed": [
+    {
+      "stage": "style",
+      "finishedAt": 1795749433029,
+      "elapsedSeconds": 35.246,
+      "note": "设计与入口坐标、楼层标高、房间动线、材质与交互构件计划已保存"
+    },
+    {
+      "stage": "architecture",
+      "finishedAt": 1795756810372,
+      "elapsedSeconds": 7377.343,
+      "note": "三层墙板、真实门窗洞口、L1/L2/L3楼板、中央大楼梯、东侧L2-L3楼梯、东塔旋梯、主屋顶与双塔锥顶已完成；室内门洞改为常开，仅主门保留双扇；源码与GLB已更新。"
+    },
+    {
+      "stage": "regions",
+      "finishedAt": 1795756821354,
+      "elapsedSeconds": 10.982,
+      "note": "regions.md 已按三层记录入口大厅、接待、休息、客房、储藏、图书馆、会议、起居、回廊、阳台、观景室、星图室、秘密房间、塔楼与上下楼梯的使用关系、家具组合、朝向和常开门洞通路。"
+    },
+    {
+      "stage": "furnish",
+      "finishedAt": 1795756849351,
+      "elapsedSeconds": 27.997,
+      "note": "当前 package/model.glb 已由正式 archive 重新准备；已实际查看外观正面、侧面/背面、主门、中央大楼梯、L2-L3楼梯、图书馆、观景室、三层走廊与东塔旋梯共9张图，记录在 preview.json。室内门扇改为常开，仅主门保留可开合双扇。"
+    },
+    {
+      "stage": "critic",
+      "finishedAt": 1795757037035,
+      "elapsedSeconds": 187.684,
+      "note": "已按 captureFingerprint 00b23276bd872b7511958ebf820eeb0bec7bfc05e0b14fdaa4c8b17367a57dd8 复核9张图；外观、三层空间、两段楼梯、塔内旋梯、家具、门洞与照明均已覆盖；已记录精简GLB渲染、未实机验证和旗帜暖光偏色等限制。"
+    }
+  ],
+  "revisions": [],
+  "capture": {
+    "sourceFingerprint": "087c3a868018dc6dac19735fed3425c414c58c252112948249a338ca73d34427",
+    "modelFingerprint": "064567a6431fe4934660e9d62bbc0addf067b6d0a7560503516ea87e874c3efd",
+    "images": [
+      {
+        "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/exterior-front.png",
+        "fingerprint": "512576f25ff7a5334f7b2e789ce2f73bf049e40025e108dced8d7d5d347b6722"
+      },
+      {
+        "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/exterior-side-rear.png",
+        "fingerprint": "c2d867d85c2beeb2eb6503154a6c9d5ef20604fa88be6aee76a447a5a9783a3b"
+      },
+      {
+        "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/entrance-gate.png",
+        "fingerprint": "b400fd86d7bcc32fcf56d26920032277ea52b7ff0d13951686371b6971bda011"
+      },
+      {
+        "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/grand-stair.png",
+        "fingerprint": "352e0dbc75d039a86034568be02578265066e4c77e07425308d5e9d07fbcf52c"
+      },
+      {
+        "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/upper-stair.png",
+        "fingerprint": "c45b24d550803bf81e9af05d3903764aff073530a09ae0c07ec607aed7aba1cc"
+      },
+      {
+        "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/library.png",
+        "fingerprint": "8507058fcbc1a5a81527cb69f6b9ce5cb362669b31d747129468af6784b36b76"
+      },
+      {
+        "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/observatory.png",
+        "fingerprint": "f010709e5b46b9d0e5b4f7291a803cfd5c1af106a7a22886a0d491821b362593"
+      },
+      {
+        "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/corridor.png",
+        "fingerprint": "833c53bd5edd30ab1816d253d48cfe1a6fc9ef8a6397c929b33ddebea763f90d"
+      },
+      {
+        "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/tower-spiral.png",
+        "fingerprint": "0b226de44c8cc815b36ac12058c84c0eaa459597d82c640ff8d608b96e173136"
+      }
+    ]
+  },
+  "reviewStatus": "ready",
+  "reviewedCaptureFingerprint": "00b23276bd872b7511958ebf820eeb0bec7bfc05e0b14fdaa4c8b17367a57dd8"
+}

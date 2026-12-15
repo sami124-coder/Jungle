@@ -1,0 +1,49 @@
+{
+  "views_checked": [
+    {
+      "name": "exterior-front",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/exterior-front.png",
+      "checks": "正面山墙金色圆环与百合徽章、东西圆塔蓝色锥顶、金色主门、三层暖光尖拱窗、蓝色旗帜、奶油白墙与浅米色石材"
+    },
+    {
+      "name": "exterior-side-rear",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/exterior-side-rear.png",
+      "checks": "侧立面窗列节奏、深蓝灰陡坡屋面与屋脊、东塔柱廊与锥顶、背面塔楼与后窗"
+    },
+    {
+      "name": "entrance-gate",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/entrance-gate.png",
+      "checks": "双扇木门、金色横带与圆环门把、门洞为墙体真实开口、门内侧可见大厅"
+    },
+    {
+      "name": "grand-stair",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/grand-stair.png",
+      "checks": "27级真实踏步与完整踏面、蓝色地毯、金色扶手与石栏、顶部暖光窗、楼梯连接一层与二层回廊"
+    },
+    {
+      "name": "upper-stair",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/upper-stair.png",
+      "checks": "23级真实踏步、蓝色地毯、单侧扶手、楼梯到达三层走廊洞口"
+    },
+    {
+      "name": "library",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/library.png",
+      "checks": "通高书架与层板、阅读桌与椅、金色环形吊灯与蜡烛、二层房间围合"
+    },
+    {
+      "name": "observatory",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/observatory.png",
+      "checks": "大型金色环形吊灯、三面尖拱暖光窗、黄铜望远镜与星图桌、蓝色地毯与金色百合地纹、蓝色旗帜、三层房间围合"
+    },
+    {
+      "name": "upper-corridor",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/corridor.png",
+      "checks": "宽尖拱门洞无封闭门扇、走廊壁灯与旗帜、门洞后可见桌子、三层走廊连接观景室与侧房"
+    },
+    {
+      "name": "east-tower-spiral",
+      "file": "wprefabs/fairytale-castle-hall/docs/indoor/model-castle-hall/tower-spiral.png",
+      "checks": "围绕中央梯柱的连续螺旋踏步、石踏步、开放梯井、塔基拱门"
+    }
+  ]
+}

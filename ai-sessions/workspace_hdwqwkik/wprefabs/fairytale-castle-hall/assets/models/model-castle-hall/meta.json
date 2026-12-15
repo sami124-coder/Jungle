@@ -1,0 +1,7 @@
+﻿{
+  "schemaVersion": 4,
+  "resourceId": "model-castle-hall",
+  "displayName": "童话幻想城堡大厅",
+  "summary": "三层可进入的奶油白童话城堡：双圆塔与后塔、可通行大楼梯与塔内旋梯、真实门窗洞口、可开合主门、暖光吊灯、蓝旗与金色百合花徽章，含大厅、接待室、休息室、图书馆、会议室、观景室、秘密房间等完整房间。",
+  "nodeMergeBlacklist": ["PreviewModuleRoot/DoorRoot"]
+}
