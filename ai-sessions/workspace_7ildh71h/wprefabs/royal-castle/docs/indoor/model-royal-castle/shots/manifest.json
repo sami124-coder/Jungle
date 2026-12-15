@@ -1,0 +1,42 @@
+[
+  {
+    "name": "exterior",
+    "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/exterior.png",
+    "report": ".animation-inspections/check-fzJTY6/report.json"
+  },
+  {
+    "name": "gate",
+    "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/gate.png",
+    "report": ".animation-inspections/check-t1fM2I/report.json"
+  },
+  {
+    "name": "entrance",
+    "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/entrance.png",
+    "report": ".animation-inspections/check-Jcsc2V/report.json"
+  },
+  {
+    "name": "library",
+    "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/library.png",
+    "report": ".animation-inspections/check-BE0Aj5/report.json"
+  },
+  {
+    "name": "royal",
+    "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/royal.png",
+    "report": ".animation-inspections/check-mOcFWL/report.json"
+  },
+  {
+    "name": "stair",
+    "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/stair.png",
+    "report": ".animation-inspections/check-HR0YgT/report.json"
+  },
+  {
+    "name": "lookout",
+    "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/lookout.png",
+    "report": ".animation-inspections/check-VFL7iR/report.json"
+  },
+  {
+    "name": "dining",
+    "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/dining.png",
+    "report": ".animation-inspections/check-fBZXs1/report.json"
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "views_checked": [
+    {
+      "name": "exterior",
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/exterior.png",
+      "checks": "正立面/斜视/俯视：奶油白石墙、浅米线脚、深蓝四坡屋顶、四角锥顶塔楼、成排拱窗暖光、蓝底金百合旗、中央门廊与石阶均出现；体量为 36m 宽四层城堡。"
+    },
+    {
+      "name": "gate",
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/gate.png",
+      "checks": "正门为双扇拱形木门，金色门钉、金环把手与百合徽章；室内侧有壁灯与旗帜；门扇与门洞尺寸匹配，可绕铰链开合。"
+    },
+    {
+      "name": "entrance",
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/entrance.png",
+      "checks": "入口大厅：石拱、金色吊灯、地毯、壁灯、旗帜、二层栏杆与通道关系可见。"
+    },
+    {
+      "name": "library",
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/library.png",
+      "checks": "二层图书馆：整墙书架、阅览桌与蓝椅、吊灯、地球仪、盆栽、阳台落地拱门与旗帜；暖光窗与石墙材质可辨。"
+    },
+    {
+      "name": "royal",
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/royal.png",
+      "checks": "三层皇家大厅：王座台基、侧座、蓝金地毯、四根石柱、吊灯、旗帜与楼梯上口；后墙与楼板关系完整。"
+    },
+    {
+      "name": "stairA",
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/stairA.png",
+      "checks": "大楼梯近景：双跑石梯、蓝金踏步地毯、连续栏杆、休息平台与楼板洞口；踏面宽度和净空可辨。"
+    },
+    {
+      "name": "stairTop",
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/stairTop.png",
+      "checks": "楼梯上端与楼板洞口：上层栏杆、吊灯、通往各层的开口与平台连接。"
+    },
+    {
+      "name": "lookoutIn",
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/lookoutIn.png",
+      "checks": "前塔瞭望室：环形观景廊、8 柱开敞拱廊、环梁与锥顶；塔身与主屋顶交接可见。"
+    },
+    {
+      "name": "dining",
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/dining.png",
+      "checks": "餐厅：拱窗、窗台花箱、蓝调地毯、角部圆塔弧形墙；门洞与家具避让。"
+    },
+    {
+      "name": "stair",
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/stair.png",
+      "checks": "楼梯区域整体：楼梯与接待大厅、拱门、吊灯、栏杆的空间关系。"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "captureFingerprint": "72bdc8c1f22506f05629b819547b58a5df5119d363528ea561bc041a688e49a2",
+  "status": "ready",
+  "summary": "城堡外观保留了参考的奶油白石墙、浅米线脚、深蓝四坡屋顶、四角锥顶塔楼、成排拱窗暖光、蓝底金百合旗与中央门廊；内部四层均具备真实楼板、隔墙与天花，入口大厅、接待厅、餐厅、客厅、书房、图书馆、会议室、卧室、休息室、皇家大厅、观景室、秘密房间、四层瞭望大厅与隐藏阁楼均可通过门洞和双跑楼梯到达；正门为独立铰链的双扇拱形木门，塔楼可进入，前塔设螺旋梯至瞭望室。",
+  "issues": [
+    "查看器顶光偏强，奶油石面与大理石地面接近纯白；实例中会补暖色点光并在游戏光照下复核。",
+    "圆塔塔身采用内嵌发光窗龛，不是真实洞口；主楼外墙的窗与门均为真实拱形洞口。",
+    "栏板柱为简化方柱，未做参考图中的花瓶式栏杆；主要轮廓、扶手与连续栏板成立。",
+    "窗棂只保留竖向分格，已移除会形成十字形的横向窗棂，符合无十字架/宗教符号要求。"
+  ],
+  "views_checked": [
+    {
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/exterior.png",
+      "name": "exterior",
+      "checks": "外观体量、双坡屋顶群、四角塔、拱窗暖光、旗帜、门廊与石阶"
+    },
+    {
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/gate.png",
+      "name": "gate",
+      "checks": "双扇拱形木门、门钉、把手、徽章与门洞尺寸"
+    },
+    {
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/entrance.png",
+      "name": "entrance",
+      "checks": "入口大厅、石拱、吊灯、地毯、壁灯、旗帜与上层栏杆"
+    },
+    {
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/library.png",
+      "name": "library",
+      "checks": "图书馆书架、阅览桌椅、吊灯、地球仪、阳台落地门"
+    },
+    {
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/royal.png",
+      "name": "royal",
+      "checks": "王座台基、侧座、石柱、吊灯、旗帜、地毯与楼梯上口"
+    },
+    {
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/stairA.png",
+      "name": "stairA",
+      "checks": "双跑楼梯踏面、踏步地毯、栏杆、平台与洞口"
+    },
+    {
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/stairTop.png",
+      "name": "stairTop",
+      "checks": "楼梯上端、上层洞口栏杆与相邻大厅"
+    },
+    {
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/lookoutIn.png",
+      "name": "lookoutIn",
+      "checks": "前塔瞭望室柱廊、观景廊、环梁与锥顶"
+    },
+    {
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/dining.png",
+      "name": "dining",
+      "checks": "餐厅拱窗、花箱、地毯与角部塔楼弧墙"
+    },
+    {
+      "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/stair.png",
+      "name": "stair",
+      "checks": "楼梯与接待大厅、拱门、吊灯的整体关系"
+    }
+  ],
+  "limitations": [
+    "未进行运行时角色碰撞、步进、寻路与防坠验证；0.15m 级高、1.8m 门洞与 4m 梯宽按建模尺度检查，需在实例与游戏中实测。",
+    "正门多人共享开关与碰撞阻挡将在 WPrefab 实例阶段配置并运行验证，本文件只确认模型门扇与铰链节点存在。",
+    "查看器额外顶光较强，室内暖光呈 emissive 表现；未把查看器曝光视为已随 GLB 导入的照明。",
+    "玻璃为半透明发光材质，未启用真实透射/折射。"
+  ]
+}

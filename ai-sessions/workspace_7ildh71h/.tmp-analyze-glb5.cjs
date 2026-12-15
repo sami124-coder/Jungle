@@ -1,0 +1,11 @@
+﻿const fs = require('fs');
+const p = 'wprefabs/royal-castle/assets/models/model-royal-castle/package/model.glb';
+const b = fs.readFileSync(p);
+const jsonLen = b.readUInt32LE(12);
+const json = JSON.parse(b.slice(20, 20 + jsonLen).toString('utf8'));
+console.log('bv75', json.bufferViews[75]);
+console.log('bv76', json.bufferViews[76]);
+(json.accessors||[]).forEach((a,i)=>{ if(a.bufferView===75||a.bufferView===76) console.log('accessor',i,a); });
+console.log('animations', (json.animations||[]).length);
+console.log('extensions', JSON.stringify(json.extensions));
+console.log('scene extras keys', Object.keys(json));

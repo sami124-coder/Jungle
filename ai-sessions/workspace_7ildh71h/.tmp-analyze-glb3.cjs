@@ -1,0 +1,20 @@
+﻿const fs = require('fs');
+const p = 'wprefabs/royal-castle/assets/models/model-royal-castle/package/model.glb';
+const b = fs.readFileSync(p);
+const jsonLen = b.readUInt32LE(12);
+const json = JSON.parse(b.slice(20, 20 + jsonLen).toString('utf8'));
+let unique=0; const seen=new Set();
+(json.bufferViews||[]).forEach((bv,i)=>{ if(!seen.has(i)){ unique+=bv.byteLength; seen.add(i);} });
+console.log('unique bufferView bytes', unique, 'bin length', b.length - (20+jsonLen+8));
+const attrs = {};
+(json.meshes||[]).forEach(m=>m.primitives.forEach(pr=>{ Object.keys(pr.attributes).forEach(k=>attrs[k]=(attrs[k]||0)+1); }));
+console.log('attribute usage', attrs);
+const a=json.accessors[0];
+console.log('accessor0', a);
+const bv = json.bufferViews[a.bufferView];
+console.log('bv0', bv);
+let sum=0; (json.bufferViews||[]).forEach((bv,i)=>{ sum+=bv.byteLength; });
+console.log('sum bufferViews', sum);
+// check for byteStride / sparse
+console.log('bufferViews with stride', (json.bufferViews||[]).filter(v=>v.byteStride).length);
+console.log('sample bufferViews', (json.bufferViews||[]).slice(0,8));

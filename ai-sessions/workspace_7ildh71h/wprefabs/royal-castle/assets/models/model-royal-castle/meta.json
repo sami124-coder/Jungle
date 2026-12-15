@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 4,
+  "resourceId": "model-royal-castle",
+  "displayName": "皇家童话城堡",
+  "summary": "四层可探索的奶油白石材皇家城堡，含真实拱窗暖光、双跑大楼梯、四角塔楼、图书馆与王座大厅、可开关拱形大门。",
+  "nodeMergeBlacklist": [
+    "RoyalCastle/Exterior/Entrance/GateDoors",
+    "RoyalCastle/Exterior/Entrance/GateDoors/LeftPivot",
+    "RoyalCastle/Exterior/Entrance/GateDoors/RightPivot"
+  ]
+}

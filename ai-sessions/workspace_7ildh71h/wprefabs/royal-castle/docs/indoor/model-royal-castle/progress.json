@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "prefabId": "royal-castle",
+  "resourceId": "model-royal-castle",
+  "request": "四层可探索的宏伟童话幻想皇家城堡：奶油白石墙、浅米色石材、深蓝灰屋顶、金色装饰、蓝色皇家旗帜与金色百合纹章；一层入口大厅/接待大厅/客厅/餐厅/多房间，二层大型图书馆/会议室/卧室/休息室/阳台，三层皇家大厅/观景室/秘密房间/走廊，四层塔楼内部/瞭望室/隐藏探索区；每层完整地板墙体天花板，大型木门可开关，楼梯连通所有楼层，塔楼内部可进入；金色吊灯、壁灯、烛台与窗内暖光；richness 3；入口完成面局部 Y=0，主正面 +Z；自带入口石阶与前庭平台",
+  "budgetSeconds": 7200,
+  "startedAt": 1795750734466,
+  "stageStartedAt": 1795756715707,
+  "completed": [
+    {
+      "stage": "style",
+      "finishedAt": 1795750858770,
+      "elapsedSeconds": 124.304,
+      "note": "设计已保存：36x26m 四层，入口Y=0，前庭-0.6，层高3.6，四角塔与双跑楼梯方案确定"
+    },
+    {
+      "stage": "architecture",
+      "finishedAt": 1795752237702,
+      "elapsedSeconds": 1378.932,
+      "note": "四层楼板、真实拱形门窗洞口、外墙、双跑石梯、四角塔楼、锥顶、屋顶、门廊、前庭石阶与正门铰链节点已保存"
+    },
+    {
+      "stage": "regions",
+      "finishedAt": 1795752263910,
+      "elapsedSeconds": 26.208,
+      "note": "四层房间、塔室、阳台、走廊与楼梯的功能、家具组合、使用朝向和通路已保存"
+    },
+    {
+      "stage": "furnish",
+      "finishedAt": 1795756605113,
+      "elapsedSeconds": 4341.203,
+      "note": "四层室内家具、塔室、吊灯/壁灯/烛台、旗帜与窗内暖光完成；已按当前 GLB 渲染外观、正门、入口、图书馆、王座厅、楼梯、瞭望室与餐厅共 10 组视图"
+    },
+    {
+      "stage": "critic",
+      "finishedAt": 1795756715707,
+      "elapsedSeconds": 110.594,
+      "note": "已按 captureFingerprint 复核 10 组当前 GLB 视图并写入 review.json 与 delivery.md；外观、四层室内、楼梯、塔楼与禁十字要求已核对"
+    }
+  ],
+  "revisions": [],
+  "capture": {
+    "sourceFingerprint": "6abea5d5f6a7b8c2929342c3d05f523a78affbbcf558cc6775c28efbf47ec718",
+    "modelFingerprint": "be5efb1bfdcd575caa3ff9c9d2d16a39756fa547c55938f85d2bc0c507380a58",
+    "images": [
+      {
+        "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/exterior.png",
+        "fingerprint": "292ea2c4721e2ad2f6fb1886d645fa25f258373d47486b0af340d1b5c9f4e9ca"
+      },
+      {
+        "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/gate.png",
+        "fingerprint": "146d5cbd90cc12d9e3d7adbf240daf2be189c2041704b212e87982c3cfa13081"
+      },
+      {
+        "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/entrance.png",
+        "fingerprint": "5c926fb2769c2023140c85d4dd44cdfecc7de50455f1ab99c368eac8ca73ebb3"
+      },
+      {
+        "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/library.png",
+        "fingerprint": "a4a85a0c11c8d1318f685a93100e94f376c4ca699aea0a6b5f8410fd3aae57b1"
+      },
+      {
+        "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/royal.png",
+        "fingerprint": "9fc7127c7f959a9225bf06460e8a606c83d23413359dff7de5ab6a1b58a6d0e8"
+      },
+      {
+        "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/stairA.png",
+        "fingerprint": "6d5eeac6216efa3931bc221e923ec427a219838c6a4862e0a0a172681642f5b2"
+      },
+      {
+        "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/stairTop.png",
+        "fingerprint": "f271e5f5d4ca137235800da08241b098e7128fd46bb455b7f618a2382a5a418a"
+      },
+      {
+        "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/lookoutIn.png",
+        "fingerprint": "c93ad8378a002cce78460467395d340ce8d4dc9107fb2c6d9fafab3b56a73a2f"
+      },
+      {
+        "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/dining.png",
+        "fingerprint": "5d75f49064a17a97feb93cb106acd86bc9556721993fd177b61ca5cc6bc891a9"
+      },
+      {
+        "file": "wprefabs/royal-castle/docs/indoor/model-royal-castle/shots/stair.png",
+        "fingerprint": "751e3fd0f51ea7d52b01e2e494c98715c3058415d8465c2da49c4ee9dd28db75"
+      }
+    ]
+  },
+  "reviewStatus": "ready",
+  "reviewedCaptureFingerprint": "72bdc8c1f22506f05629b819547b58a5df5119d363528ea561bc041a688e49a2"
+}

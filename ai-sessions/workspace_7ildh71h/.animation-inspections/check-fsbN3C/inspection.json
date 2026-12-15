@@ -1,0 +1,3982 @@
+{
+  "modelPath": "wprefabs/royal-castle/assets/models/model-royal-castle/package/model.glb",
+  "sourceSha256": "b3d06d8bf028df8af1fa137adda53bbbe397fcdd7d36eb42131ab53e3a9e55a7",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "RoyalCastle"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "Exterior"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "Forecourt"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "BalconyRailFront"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "BalconyRailL"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "BalconyRailR"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "GateCrest"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "PorchBannerL"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "PorchBannerR"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "FloorSlab1"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "FrontWall1"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "Window_01"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "Window_02"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "Window_03"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "Window_04"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "Window_05"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "Window_06"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "Window_07"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "Window_08"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "RearWall1"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "Window_01"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "Window_02"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "Window_03"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "Window_04"
+    },
+    {
+      "nodeIndex": 24,
+      "name": "SideWallW1"
+    },
+    {
+      "nodeIndex": 25,
+      "name": "Window_01"
+    },
+    {
+      "nodeIndex": 26,
+      "name": "Window_02"
+    },
+    {
+      "nodeIndex": 27,
+      "name": "SideWallE1"
+    },
+    {
+      "nodeIndex": 28,
+      "name": "Window_01"
+    },
+    {
+      "nodeIndex": 29,
+      "name": "Window_02"
+    },
+    {
+      "nodeIndex": 30,
+      "name": "FloorSlab2"
+    },
+    {
+      "nodeIndex": 31,
+      "name": "FrontWall2"
+    },
+    {
+      "nodeIndex": 32,
+      "name": "Window_01"
+    },
+    {
+      "nodeIndex": 33,
+      "name": "Window_02"
+    },
+    {
+      "nodeIndex": 34,
+      "name": "Window_03"
+    },
+    {
+      "nodeIndex": 35,
+      "name": "Window_04"
+    },
+    {
+      "nodeIndex": 36,
+      "name": "Window_05"
+    },
+    {
+      "nodeIndex": 37,
+      "name": "Window_06"
+    },
+    {
+      "nodeIndex": 38,
+      "name": "Window_07"
+    },
+    {
+      "nodeIndex": 39,
+      "name": "Window_08"
+    },
+    {
+      "nodeIndex": 40,
+      "name": "Window_09"
+    },
+    {
+      "nodeIndex": 41,
+      "name": "RearWall2"
+    },
+    {
+      "nodeIndex": 42,
+      "name": "Window_01"
+    },
+    {
+      "nodeIndex": 43,
+      "name": "Window_02"
+    },
+    {
+      "nodeIndex": 44,
+      "name": "Window_03"
+    },
+    {
+      "nodeIndex": 45,
+      "name": "Window_04"
+    },
+    {
+      "nodeIndex": 46,
+      "name": "SideWallW2"
+    },
+    {
+      "nodeIndex": 47,
+      "name": "Window_01"
+    },
+    {
+      "nodeIndex": 48,
+      "name": "Window_02"
+    },
+    {
+      "nodeIndex": 49,
+      "name": "SideWallE2"
+    },
+    {
+      "nodeIndex": 50,
+      "name": "Window_01"
+    },
+    {
+      "nodeIndex": 51,
+      "name": "Window_02"
+    },
+    {
+      "nodeIndex": 52,
+      "name": "FloorSlab3"
+    },
+    {
+      "nodeIndex": 53,
+      "name": "FrontWall3"
+    },
+    {
+      "nodeIndex": 54,
+      "name": "Window_01"
+    },
+    {
+      "nodeIndex": 55,
+      "name": "Window_02"
+    },
+    {
+      "nodeIndex": 56,
+      "name": "Window_03"
+    },
+    {
+      "nodeIndex": 57,
+      "name": "Window_04"
+    },
+    {
+      "nodeIndex": 58,
+      "name": "Window_05"
+    },
+    {
+      "nodeIndex": 59,
+      "name": "Window_06"
+    },
+    {
+      "nodeIndex": 60,
+      "name": "Window_07"
+    },
+    {
+      "nodeIndex": 61,
+      "name": "Window_08"
+    },
+    {
+      "nodeIndex": 62,
+      "name": "Window_09"
+    },
+    {
+      "nodeIndex": 63,
+      "name": "RearWall3"
+    },
+    {
+      "nodeIndex": 64,
+      "name": "Window_01"
+    },
+    {
+      "nodeIndex": 65,
+      "name": "Window_02"
+    },
+    {
+      "nodeIndex": 66,
+      "name": "Window_03"
+    },
+    {
+      "nodeIndex": 67,
+      "name": "Window_04"
+    },
+    {
+      "nodeIndex": 68,
+      "name": "SideWallW3"
+    },
+    {
+      "nodeIndex": 69,
+      "name": "Window_01"
+    },
+    {
+      "nodeIndex": 70,
+      "name": "Window_02"
+    },
+    {
+      "nodeIndex": 71,
+      "name": "SideWallE3"
+    },
+    {
+      "nodeIndex": 72,
+      "name": "Window_01"
+    },
+    {
+      "nodeIndex": 73,
+      "name": "Window_02"
+    },
+    {
+      "nodeIndex": 74,
+      "name": "FloorSlab4"
+    },
+    {
+      "nodeIndex": 75,
+      "name": "FrontWall4"
+    },
+    {
+      "nodeIndex": 76,
+      "name": "Window_01"
+    },
+    {
+      "nodeIndex": 77,
+      "name": "Window_02"
+    },
+    {
+      "nodeIndex": 78,
+      "name": "Window_03"
+    },
+    {
+      "nodeIndex": 79,
+      "name": "Window_04"
+    },
+    {
+      "nodeIndex": 80,
+      "name": "Window_05"
+    },
+    {
+      "nodeIndex": 81,
+      "name": "Window_06"
+    },
+    {
+      "nodeIndex": 82,
+      "name": "Window_07"
+    },
+    {
+      "nodeIndex": 83,
+      "name": "Window_08"
+    },
+    {
+      "nodeIndex": 84,
+      "name": "RearWall4"
+    },
+    {
+      "nodeIndex": 85,
+      "name": "Window_01"
+    },
+    {
+      "nodeIndex": 86,
+      "name": "Window_02"
+    },
+    {
+      "nodeIndex": 87,
+      "name": "Window_03"
+    },
+    {
+      "nodeIndex": 88,
+      "name": "Window_04"
+    },
+    {
+      "nodeIndex": 89,
+      "name": "SideWallW4"
+    },
+    {
+      "nodeIndex": 90,
+      "name": "Window_01"
+    },
+    {
+      "nodeIndex": 91,
+      "name": "Window_02"
+    },
+    {
+      "nodeIndex": 92,
+      "name": "SideWallE4"
+    },
+    {
+      "nodeIndex": 93,
+      "name": "Window_01"
+    },
+    {
+      "nodeIndex": 94,
+      "name": "Window_02"
+    },
+    {
+      "nodeIndex": 95,
+      "name": "CentralRoof"
+    },
+    {
+      "nodeIndex": 96,
+      "name": "WestWingRoof"
+    },
+    {
+      "nodeIndex": 97,
+      "name": "EastWingRoof"
+    },
+    {
+      "nodeIndex": 98,
+      "name": "FrontTower_01"
+    },
+    {
+      "nodeIndex": 99,
+      "name": "TowerDoor_01"
+    },
+    {
+      "nodeIndex": 100,
+      "name": "TowerWindow_01"
+    },
+    {
+      "nodeIndex": 101,
+      "name": "TowerDoor_02"
+    },
+    {
+      "nodeIndex": 102,
+      "name": "TowerWindow_02"
+    },
+    {
+      "nodeIndex": 103,
+      "name": "TowerDoor_03"
+    },
+    {
+      "nodeIndex": 104,
+      "name": "TowerWindow_03"
+    },
+    {
+      "nodeIndex": 105,
+      "name": "TowerDoor_04"
+    },
+    {
+      "nodeIndex": 106,
+      "name": "TowerWindow_04"
+    },
+    {
+      "nodeIndex": 107,
+      "name": "TowerWindow_05"
+    },
+    {
+      "nodeIndex": 108,
+      "name": "TowerWindow_06"
+    },
+    {
+      "nodeIndex": 109,
+      "name": "TowerWindow_07"
+    },
+    {
+      "nodeIndex": 110,
+      "name": "TowerWindow_08"
+    },
+    {
+      "nodeIndex": 111,
+      "name": "TowerWindow_09"
+    },
+    {
+      "nodeIndex": 112,
+      "name": "TowerWindow_10"
+    },
+    {
+      "nodeIndex": 113,
+      "name": "GalleryRail_01"
+    },
+    {
+      "nodeIndex": 114,
+      "name": "GalleryRail_02"
+    },
+    {
+      "nodeIndex": 115,
+      "name": "GalleryRail_03"
+    },
+    {
+      "nodeIndex": 116,
+      "name": "GalleryRail_04"
+    },
+    {
+      "nodeIndex": 117,
+      "name": "GalleryRail_05"
+    },
+    {
+      "nodeIndex": 118,
+      "name": "GalleryRail_06"
+    },
+    {
+      "nodeIndex": 119,
+      "name": "GalleryRail_07"
+    },
+    {
+      "nodeIndex": 120,
+      "name": "GalleryRail_08"
+    },
+    {
+      "nodeIndex": 121,
+      "name": "SpiralStair"
+    },
+    {
+      "nodeIndex": 122,
+      "name": "FrontTower_02"
+    },
+    {
+      "nodeIndex": 123,
+      "name": "TowerDoor_01"
+    },
+    {
+      "nodeIndex": 124,
+      "name": "TowerWindow_01"
+    },
+    {
+      "nodeIndex": 125,
+      "name": "TowerDoor_02"
+    },
+    {
+      "nodeIndex": 126,
+      "name": "TowerWindow_02"
+    },
+    {
+      "nodeIndex": 127,
+      "name": "TowerDoor_03"
+    },
+    {
+      "nodeIndex": 128,
+      "name": "TowerWindow_03"
+    },
+    {
+      "nodeIndex": 129,
+      "name": "TowerDoor_04"
+    },
+    {
+      "nodeIndex": 130,
+      "name": "TowerWindow_04"
+    },
+    {
+      "nodeIndex": 131,
+      "name": "TowerWindow_05"
+    },
+    {
+      "nodeIndex": 132,
+      "name": "TowerWindow_06"
+    },
+    {
+      "nodeIndex": 133,
+      "name": "TowerWindow_07"
+    },
+    {
+      "nodeIndex": 134,
+      "name": "TowerWindow_08"
+    },
+    {
+      "nodeIndex": 135,
+      "name": "TowerWindow_09"
+    },
+    {
+      "nodeIndex": 136,
+      "name": "TowerWindow_10"
+    },
+    {
+      "nodeIndex": 137,
+      "name": "GalleryRail_01"
+    },
+    {
+      "nodeIndex": 138,
+      "name": "GalleryRail_02"
+    },
+    {
+      "nodeIndex": 139,
+      "name": "GalleryRail_03"
+    },
+    {
+      "nodeIndex": 140,
+      "name": "GalleryRail_04"
+    },
+    {
+      "nodeIndex": 141,
+      "name": "GalleryRail_05"
+    },
+    {
+      "nodeIndex": 142,
+      "name": "GalleryRail_06"
+    },
+    {
+      "nodeIndex": 143,
+      "name": "GalleryRail_07"
+    },
+    {
+      "nodeIndex": 144,
+      "name": "GalleryRail_08"
+    },
+    {
+      "nodeIndex": 145,
+      "name": "SpiralStair"
+    },
+    {
+      "nodeIndex": 146,
+      "name": "RearTower_01"
+    },
+    {
+      "nodeIndex": 147,
+      "name": "TowerDoor_01"
+    },
+    {
+      "nodeIndex": 148,
+      "name": "TowerWindow_01"
+    },
+    {
+      "nodeIndex": 149,
+      "name": "TowerDoor_02"
+    },
+    {
+      "nodeIndex": 150,
+      "name": "TowerWindow_02"
+    },
+    {
+      "nodeIndex": 151,
+      "name": "TowerDoor_03"
+    },
+    {
+      "nodeIndex": 152,
+      "name": "TowerWindow_03"
+    },
+    {
+      "nodeIndex": 153,
+      "name": "TowerDoor_04"
+    },
+    {
+      "nodeIndex": 154,
+      "name": "TowerWindow_04"
+    },
+    {
+      "nodeIndex": 155,
+      "name": "TowerWindow_05"
+    },
+    {
+      "nodeIndex": 156,
+      "name": "RearTower_02"
+    },
+    {
+      "nodeIndex": 157,
+      "name": "TowerDoor_01"
+    },
+    {
+      "nodeIndex": 158,
+      "name": "TowerWindow_01"
+    },
+    {
+      "nodeIndex": 159,
+      "name": "TowerDoor_02"
+    },
+    {
+      "nodeIndex": 160,
+      "name": "TowerWindow_02"
+    },
+    {
+      "nodeIndex": 161,
+      "name": "TowerDoor_03"
+    },
+    {
+      "nodeIndex": 162,
+      "name": "TowerWindow_03"
+    },
+    {
+      "nodeIndex": 163,
+      "name": "TowerDoor_04"
+    },
+    {
+      "nodeIndex": 164,
+      "name": "TowerWindow_04"
+    },
+    {
+      "nodeIndex": 165,
+      "name": "TowerWindow_05"
+    },
+    {
+      "nodeIndex": 166,
+      "name": "FacadeBannerLow_01"
+    },
+    {
+      "nodeIndex": 167,
+      "name": "FacadeBannerHigh_01"
+    },
+    {
+      "nodeIndex": 168,
+      "name": "FacadeCrest_01"
+    },
+    {
+      "nodeIndex": 169,
+      "name": "FacadeBannerLow_02"
+    },
+    {
+      "nodeIndex": 170,
+      "name": "FacadeBannerHigh_02"
+    },
+    {
+      "nodeIndex": 171,
+      "name": "FacadeCrest_02"
+    },
+    {
+      "nodeIndex": 172,
+      "name": "PorchCrest"
+    },
+    {
+      "nodeIndex": 173,
+      "name": "Entrance"
+    },
+    {
+      "nodeIndex": 174,
+      "name": "GateDoors"
+    },
+    {
+      "nodeIndex": 175,
+      "name": "LeftPivot"
+    },
+    {
+      "nodeIndex": 176,
+      "name": "RightPivot"
+    },
+    {
+      "nodeIndex": 177,
+      "name": "Threshold"
+    },
+    {
+      "nodeIndex": 178,
+      "name": "GateArch"
+    },
+    {
+      "nodeIndex": 179,
+      "name": "Keystone"
+    },
+    {
+      "nodeIndex": 180,
+      "name": "GateSconceL"
+    },
+    {
+      "nodeIndex": 181,
+      "name": "Bracket"
+    },
+    {
+      "nodeIndex": 182,
+      "name": "Arm"
+    },
+    {
+      "nodeIndex": 183,
+      "name": "Cup"
+    },
+    {
+      "nodeIndex": 184,
+      "name": "Candle"
+    },
+    {
+      "nodeIndex": 185,
+      "name": "Flame"
+    },
+    {
+      "nodeIndex": 186,
+      "name": "GateSconceR"
+    },
+    {
+      "nodeIndex": 187,
+      "name": "Bracket"
+    },
+    {
+      "nodeIndex": 188,
+      "name": "Arm"
+    },
+    {
+      "nodeIndex": 189,
+      "name": "Cup"
+    },
+    {
+      "nodeIndex": 190,
+      "name": "Candle"
+    },
+    {
+      "nodeIndex": 191,
+      "name": "Flame"
+    },
+    {
+      "nodeIndex": 192,
+      "name": "RoyalBalcony"
+    },
+    {
+      "nodeIndex": 193,
+      "name": "BalconyBannerL"
+    },
+    {
+      "nodeIndex": 194,
+      "name": "BalconyBannerR"
+    },
+    {
+      "nodeIndex": 195,
+      "name": "ObservationBalcony"
+    },
+    {
+      "nodeIndex": 196,
+      "name": "ObsRailFront"
+    },
+    {
+      "nodeIndex": 197,
+      "name": "ObsRailL"
+    },
+    {
+      "nodeIndex": 198,
+      "name": "ObsRailR"
+    },
+    {
+      "nodeIndex": 199,
+      "name": "Interior"
+    },
+    {
+      "nodeIndex": 200,
+      "name": "HallDivider"
+    },
+    {
+      "nodeIndex": 201,
+      "name": "DoorFrame"
+    },
+    {
+      "nodeIndex": 202,
+      "name": "HallWallW1"
+    },
+    {
+      "nodeIndex": 203,
+      "name": "DoorFrame_01"
+    },
+    {
+      "nodeIndex": 204,
+      "name": "DoorFrame_02"
+    },
+    {
+      "nodeIndex": 205,
+      "name": "DoorFrame_03"
+    },
+    {
+      "nodeIndex": 206,
+      "name": "CorridorWallW1"
+    },
+    {
+      "nodeIndex": 207,
+      "name": "DoorFrame_01"
+    },
+    {
+      "nodeIndex": 208,
+      "name": "DoorFrame_02"
+    },
+    {
+      "nodeIndex": 209,
+      "name": "DoorFrame_03"
+    },
+    {
+      "nodeIndex": 210,
+      "name": "WingPartition1_01"
+    },
+    {
+      "nodeIndex": 211,
+      "name": "WingPartition1_02"
+    },
+    {
+      "nodeIndex": 212,
+      "name": "HallWallE1"
+    },
+    {
+      "nodeIndex": 213,
+      "name": "DoorFrame_01"
+    },
+    {
+      "nodeIndex": 214,
+      "name": "DoorFrame_02"
+    },
+    {
+      "nodeIndex": 215,
+      "name": "DoorFrame_03"
+    },
+    {
+      "nodeIndex": 216,
+      "name": "CorridorWallE1"
+    },
+    {
+      "nodeIndex": 217,
+      "name": "DoorFrame_01"
+    },
+    {
+      "nodeIndex": 218,
+      "name": "DoorFrame_02"
+    },
+    {
+      "nodeIndex": 219,
+      "name": "DoorFrame_03"
+    },
+    {
+      "nodeIndex": 220,
+      "name": "WingPartition1_03"
+    },
+    {
+      "nodeIndex": 221,
+      "name": "WingPartition1_04"
+    },
+    {
+      "nodeIndex": 222,
+      "name": "RearRoomWall1"
+    },
+    {
+      "nodeIndex": 223,
+      "name": "HallWallW2"
+    },
+    {
+      "nodeIndex": 224,
+      "name": "DoorFrame_01"
+    },
+    {
+      "nodeIndex": 225,
+      "name": "DoorFrame_02"
+    },
+    {
+      "nodeIndex": 226,
+      "name": "DoorFrame_03"
+    },
+    {
+      "nodeIndex": 227,
+      "name": "CorridorWallW2"
+    },
+    {
+      "nodeIndex": 228,
+      "name": "DoorFrame_01"
+    },
+    {
+      "nodeIndex": 229,
+      "name": "DoorFrame_02"
+    },
+    {
+      "nodeIndex": 230,
+      "name": "DoorFrame_03"
+    },
+    {
+      "nodeIndex": 231,
+      "name": "WingPartition2_01"
+    },
+    {
+      "nodeIndex": 232,
+      "name": "WingPartition2_02"
+    },
+    {
+      "nodeIndex": 233,
+      "name": "HallWallE2"
+    },
+    {
+      "nodeIndex": 234,
+      "name": "DoorFrame_01"
+    },
+    {
+      "nodeIndex": 235,
+      "name": "DoorFrame_02"
+    },
+    {
+      "nodeIndex": 236,
+      "name": "DoorFrame_03"
+    },
+    {
+      "nodeIndex": 237,
+      "name": "CorridorWallE2"
+    },
+    {
+      "nodeIndex": 238,
+      "name": "DoorFrame_01"
+    },
+    {
+      "nodeIndex": 239,
+      "name": "DoorFrame_02"
+    },
+    {
+      "nodeIndex": 240,
+      "name": "DoorFrame_03"
+    },
+    {
+      "nodeIndex": 241,
+      "name": "WingPartition2_03"
+    },
+    {
+      "nodeIndex": 242,
+      "name": "WingPartition2_04"
+    },
+    {
+      "nodeIndex": 243,
+      "name": "RearRoomWall2"
+    },
+    {
+      "nodeIndex": 244,
+      "name": "HallWallW3"
+    },
+    {
+      "nodeIndex": 245,
+      "name": "DoorFrame_01"
+    },
+    {
+      "nodeIndex": 246,
+      "name": "DoorFrame_02"
+    },
+    {
+      "nodeIndex": 247,
+      "name": "DoorFrame_03"
+    },
+    {
+      "nodeIndex": 248,
+      "name": "CorridorWallW3"
+    },
+    {
+      "nodeIndex": 249,
+      "name": "DoorFrame_01"
+    },
+    {
+      "nodeIndex": 250,
+      "name": "DoorFrame_02"
+    },
+    {
+      "nodeIndex": 251,
+      "name": "DoorFrame_03"
+    },
+    {
+      "nodeIndex": 252,
+      "name": "WingPartition3_01"
+    },
+    {
+      "nodeIndex": 253,
+      "name": "WingPartition3_02"
+    },
+    {
+      "nodeIndex": 254,
+      "name": "HallWallE3"
+    },
+    {
+      "nodeIndex": 255,
+      "name": "DoorFrame_01"
+    },
+    {
+      "nodeIndex": 256,
+      "name": "DoorFrame_02"
+    },
+    {
+      "nodeIndex": 257,
+      "name": "DoorFrame_03"
+    },
+    {
+      "nodeIndex": 258,
+      "name": "CorridorWallE3"
+    },
+    {
+      "nodeIndex": 259,
+      "name": "DoorFrame_01"
+    },
+    {
+      "nodeIndex": 260,
+      "name": "DoorFrame_02"
+    },
+    {
+      "nodeIndex": 261,
+      "name": "DoorFrame_03"
+    },
+    {
+      "nodeIndex": 262,
+      "name": "WingPartition3_03"
+    },
+    {
+      "nodeIndex": 263,
+      "name": "WingPartition3_04"
+    },
+    {
+      "nodeIndex": 264,
+      "name": "RearRoomWall3"
+    },
+    {
+      "nodeIndex": 265,
+      "name": "HallWallW4"
+    },
+    {
+      "nodeIndex": 266,
+      "name": "DoorFrame_01"
+    },
+    {
+      "nodeIndex": 267,
+      "name": "DoorFrame_02"
+    },
+    {
+      "nodeIndex": 268,
+      "name": "DoorFrame_03"
+    },
+    {
+      "nodeIndex": 269,
+      "name": "CorridorWallW4"
+    },
+    {
+      "nodeIndex": 270,
+      "name": "DoorFrame_01"
+    },
+    {
+      "nodeIndex": 271,
+      "name": "DoorFrame_02"
+    },
+    {
+      "nodeIndex": 272,
+      "name": "DoorFrame_03"
+    },
+    {
+      "nodeIndex": 273,
+      "name": "WingPartition4_01"
+    },
+    {
+      "nodeIndex": 274,
+      "name": "WingPartition4_02"
+    },
+    {
+      "nodeIndex": 275,
+      "name": "HallWallE4"
+    },
+    {
+      "nodeIndex": 276,
+      "name": "DoorFrame_01"
+    },
+    {
+      "nodeIndex": 277,
+      "name": "DoorFrame_02"
+    },
+    {
+      "nodeIndex": 278,
+      "name": "DoorFrame_03"
+    },
+    {
+      "nodeIndex": 279,
+      "name": "CorridorWallE4"
+    },
+    {
+      "nodeIndex": 280,
+      "name": "DoorFrame_01"
+    },
+    {
+      "nodeIndex": 281,
+      "name": "DoorFrame_02"
+    },
+    {
+      "nodeIndex": 282,
+      "name": "DoorFrame_03"
+    },
+    {
+      "nodeIndex": 283,
+      "name": "WingPartition4_03"
+    },
+    {
+      "nodeIndex": 284,
+      "name": "WingPartition4_04"
+    },
+    {
+      "nodeIndex": 285,
+      "name": "RearRoomWall4"
+    },
+    {
+      "nodeIndex": 286,
+      "name": "GrandStair"
+    },
+    {
+      "nodeIndex": 287,
+      "name": "FlightA_1"
+    },
+    {
+      "nodeIndex": 288,
+      "name": "FlightB_1"
+    },
+    {
+      "nodeIndex": 289,
+      "name": "FlightRailA_1"
+    },
+    {
+      "nodeIndex": 290,
+      "name": "FlightRailB_1"
+    },
+    {
+      "nodeIndex": 291,
+      "name": "LandingRail_1"
+    },
+    {
+      "nodeIndex": 292,
+      "name": "FlightA_2"
+    },
+    {
+      "nodeIndex": 293,
+      "name": "FlightB_2"
+    },
+    {
+      "nodeIndex": 294,
+      "name": "FlightRailA_2"
+    },
+    {
+      "nodeIndex": 295,
+      "name": "FlightRailB_2"
+    },
+    {
+      "nodeIndex": 296,
+      "name": "LandingRail_2"
+    },
+    {
+      "nodeIndex": 297,
+      "name": "FlightA_3"
+    },
+    {
+      "nodeIndex": 298,
+      "name": "FlightB_3"
+    },
+    {
+      "nodeIndex": 299,
+      "name": "FlightRailA_3"
+    },
+    {
+      "nodeIndex": 300,
+      "name": "FlightRailB_3"
+    },
+    {
+      "nodeIndex": 301,
+      "name": "LandingRail_3"
+    },
+    {
+      "nodeIndex": 302,
+      "name": "VoidRail_1"
+    },
+    {
+      "nodeIndex": 303,
+      "name": "VoidRail_2"
+    },
+    {
+      "nodeIndex": 304,
+      "name": "VoidRail_3"
+    },
+    {
+      "nodeIndex": 305,
+      "name": "Furnishing"
+    },
+    {
+      "nodeIndex": 306,
+      "name": "GroundFloor"
+    },
+    {
+      "nodeIndex": 307,
+      "name": "EntranceBenchW"
+    },
+    {
+      "nodeIndex": 308,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 309,
+      "name": "EntranceBenchE"
+    },
+    {
+      "nodeIndex": 310,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 311,
+      "name": "EntrancePlantW"
+    },
+    {
+      "nodeIndex": 312,
+      "name": "EntrancePlantE"
+    },
+    {
+      "nodeIndex": 313,
+      "name": "EntranceTableW"
+    },
+    {
+      "nodeIndex": 314,
+      "name": "EntranceTableE"
+    },
+    {
+      "nodeIndex": 315,
+      "name": "EntranceCandleW"
+    },
+    {
+      "nodeIndex": 316,
+      "name": "EntranceChandelier"
+    },
+    {
+      "nodeIndex": 317,
+      "name": "EntranceSconce_01"
+    },
+    {
+      "nodeIndex": 318,
+      "name": "EntranceSconce_02"
+    },
+    {
+      "nodeIndex": 319,
+      "name": "EntranceSconce_03"
+    },
+    {
+      "nodeIndex": 320,
+      "name": "EntranceSconce_04"
+    },
+    {
+      "nodeIndex": 321,
+      "name": "EntranceSconce_05"
+    },
+    {
+      "nodeIndex": 322,
+      "name": "EntranceSconce_06"
+    },
+    {
+      "nodeIndex": 323,
+      "name": "EntranceBanner_01"
+    },
+    {
+      "nodeIndex": 324,
+      "name": "EntranceBanner_02"
+    },
+    {
+      "nodeIndex": 325,
+      "name": "ReceptionFireplace"
+    },
+    {
+      "nodeIndex": 326,
+      "name": "MantelPlaque"
+    },
+    {
+      "nodeIndex": 327,
+      "name": "ReceptionSofa"
+    },
+    {
+      "nodeIndex": 328,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 329,
+      "name": "ReceptionChairN"
+    },
+    {
+      "nodeIndex": 330,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 331,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 332,
+      "name": "ReceptionChairS"
+    },
+    {
+      "nodeIndex": 333,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 334,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 335,
+      "name": "ReceptionCoffee"
+    },
+    {
+      "nodeIndex": 336,
+      "name": "ReceptionChandelier"
+    },
+    {
+      "nodeIndex": 337,
+      "name": "ReceptionChairE1"
+    },
+    {
+      "nodeIndex": 338,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 339,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 340,
+      "name": "ReceptionChairE2"
+    },
+    {
+      "nodeIndex": 341,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 342,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 343,
+      "name": "ReceptionTableE"
+    },
+    {
+      "nodeIndex": 344,
+      "name": "ReceptionCandleE"
+    },
+    {
+      "nodeIndex": 345,
+      "name": "ReceptionBanner"
+    },
+    {
+      "nodeIndex": 346,
+      "name": "ReceptionPlant"
+    },
+    {
+      "nodeIndex": 347,
+      "name": "DiningTable"
+    },
+    {
+      "nodeIndex": 348,
+      "name": "DiningChair_01"
+    },
+    {
+      "nodeIndex": 349,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 350,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 351,
+      "name": "DiningChair_02"
+    },
+    {
+      "nodeIndex": 352,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 353,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 354,
+      "name": "DiningChair_03"
+    },
+    {
+      "nodeIndex": 355,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 356,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 357,
+      "name": "DiningChair_04"
+    },
+    {
+      "nodeIndex": 358,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 359,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 360,
+      "name": "DiningChair_05"
+    },
+    {
+      "nodeIndex": 361,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 362,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 363,
+      "name": "DiningChair_06"
+    },
+    {
+      "nodeIndex": 364,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 365,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 366,
+      "name": "DiningChair_07"
+    },
+    {
+      "nodeIndex": 367,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 368,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 369,
+      "name": "DiningChair_08"
+    },
+    {
+      "nodeIndex": 370,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 371,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 372,
+      "name": "DiningChair_09"
+    },
+    {
+      "nodeIndex": 373,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 374,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 375,
+      "name": "DiningChair_10"
+    },
+    {
+      "nodeIndex": 376,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 377,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 378,
+      "name": "DiningChairHeadW"
+    },
+    {
+      "nodeIndex": 379,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 380,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 381,
+      "name": "DiningChairHeadE"
+    },
+    {
+      "nodeIndex": 382,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 383,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 384,
+      "name": "DiningChandelier"
+    },
+    {
+      "nodeIndex": 385,
+      "name": "DiningCandelabra_01"
+    },
+    {
+      "nodeIndex": 386,
+      "name": "Candelabra"
+    },
+    {
+      "nodeIndex": 387,
+      "name": "DiningCandelabra_02"
+    },
+    {
+      "nodeIndex": 388,
+      "name": "Candelabra"
+    },
+    {
+      "nodeIndex": 389,
+      "name": "DiningCandelabra_03"
+    },
+    {
+      "nodeIndex": 390,
+      "name": "Candelabra"
+    },
+    {
+      "nodeIndex": 391,
+      "name": "DiningBanner_01"
+    },
+    {
+      "nodeIndex": 392,
+      "name": "DiningBanner_02"
+    },
+    {
+      "nodeIndex": 393,
+      "name": "DiningPlant"
+    },
+    {
+      "nodeIndex": 394,
+      "name": "DrawingFireplace"
+    },
+    {
+      "nodeIndex": 395,
+      "name": "MantelPlaque"
+    },
+    {
+      "nodeIndex": 396,
+      "name": "DrawingSofa"
+    },
+    {
+      "nodeIndex": 397,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 398,
+      "name": "DrawingChairN"
+    },
+    {
+      "nodeIndex": 399,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 400,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 401,
+      "name": "DrawingChairS"
+    },
+    {
+      "nodeIndex": 402,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 403,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 404,
+      "name": "DrawingCoffee"
+    },
+    {
+      "nodeIndex": 405,
+      "name": "DrawingPainting"
+    },
+    {
+      "nodeIndex": 406,
+      "name": "DrawingBookcase"
+    },
+    {
+      "nodeIndex": 407,
+      "name": "DrawingTable"
+    },
+    {
+      "nodeIndex": 408,
+      "name": "DrawingCandle"
+    },
+    {
+      "nodeIndex": 409,
+      "name": "DrawingChandelier"
+    },
+    {
+      "nodeIndex": 410,
+      "name": "DrawingPlant"
+    },
+    {
+      "nodeIndex": 411,
+      "name": "DrawingBanner"
+    },
+    {
+      "nodeIndex": 412,
+      "name": "StudyDesk"
+    },
+    {
+      "nodeIndex": 413,
+      "name": "StudyChair"
+    },
+    {
+      "nodeIndex": 414,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 415,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 416,
+      "name": "StudyBookcaseN"
+    },
+    {
+      "nodeIndex": 417,
+      "name": "StudyBookcaseS"
+    },
+    {
+      "nodeIndex": 418,
+      "name": "StudyGlobe"
+    },
+    {
+      "nodeIndex": 419,
+      "name": "StudyTable"
+    },
+    {
+      "nodeIndex": 420,
+      "name": "StudyCandle"
+    },
+    {
+      "nodeIndex": 421,
+      "name": "StudyPainting"
+    },
+    {
+      "nodeIndex": 422,
+      "name": "StudyChandelier"
+    },
+    {
+      "nodeIndex": 423,
+      "name": "StudySconce"
+    },
+    {
+      "nodeIndex": 424,
+      "name": "KitchenHearth"
+    },
+    {
+      "nodeIndex": 425,
+      "name": "MantelPlaque"
+    },
+    {
+      "nodeIndex": 426,
+      "name": "KitchenTable"
+    },
+    {
+      "nodeIndex": 427,
+      "name": "KitchenShelf"
+    },
+    {
+      "nodeIndex": 428,
+      "name": "KitchenBarrel_01"
+    },
+    {
+      "nodeIndex": 429,
+      "name": "KitchenBarrel_02"
+    },
+    {
+      "nodeIndex": 430,
+      "name": "KitchenCrate_01"
+    },
+    {
+      "nodeIndex": 431,
+      "name": "KitchenCrate_02"
+    },
+    {
+      "nodeIndex": 432,
+      "name": "KitchenSconce"
+    },
+    {
+      "nodeIndex": 433,
+      "name": "KitchenChandelier"
+    },
+    {
+      "nodeIndex": 434,
+      "name": "GuardTable"
+    },
+    {
+      "nodeIndex": 435,
+      "name": "GuardBenchN"
+    },
+    {
+      "nodeIndex": 436,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 437,
+      "name": "GuardBenchS"
+    },
+    {
+      "nodeIndex": 438,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 439,
+      "name": "GuardRack"
+    },
+    {
+      "nodeIndex": 440,
+      "name": "GuardChest"
+    },
+    {
+      "nodeIndex": 441,
+      "name": "GuardSconce"
+    },
+    {
+      "nodeIndex": 442,
+      "name": "GuardChandelier"
+    },
+    {
+      "nodeIndex": 443,
+      "name": "StoreCrate_01"
+    },
+    {
+      "nodeIndex": 444,
+      "name": "StoreCrate_02"
+    },
+    {
+      "nodeIndex": 445,
+      "name": "StoreCrate_03"
+    },
+    {
+      "nodeIndex": 446,
+      "name": "StoreBarrel_01"
+    },
+    {
+      "nodeIndex": 447,
+      "name": "StoreBarrel_02"
+    },
+    {
+      "nodeIndex": 448,
+      "name": "StorageShelf"
+    },
+    {
+      "nodeIndex": 449,
+      "name": "StoreChest"
+    },
+    {
+      "nodeIndex": 450,
+      "name": "StoreSconce"
+    },
+    {
+      "nodeIndex": 451,
+      "name": "ServiceTable"
+    },
+    {
+      "nodeIndex": 452,
+      "name": "ServiceChair_01"
+    },
+    {
+      "nodeIndex": 453,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 454,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 455,
+      "name": "ServiceChair_02"
+    },
+    {
+      "nodeIndex": 456,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 457,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 458,
+      "name": "ServiceShelf"
+    },
+    {
+      "nodeIndex": 459,
+      "name": "ServiceChandelier"
+    },
+    {
+      "nodeIndex": 460,
+      "name": "Floor2"
+    },
+    {
+      "nodeIndex": 461,
+      "name": "LibraryShelfW1"
+    },
+    {
+      "nodeIndex": 462,
+      "name": "LibraryShelfW2"
+    },
+    {
+      "nodeIndex": 463,
+      "name": "LibraryShelfE1"
+    },
+    {
+      "nodeIndex": 464,
+      "name": "LibraryShelfE2"
+    },
+    {
+      "nodeIndex": 465,
+      "name": "LibraryTableW"
+    },
+    {
+      "nodeIndex": 466,
+      "name": "LibraryTableE"
+    },
+    {
+      "nodeIndex": 467,
+      "name": "LibraryChairN_01"
+    },
+    {
+      "nodeIndex": 468,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 469,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 470,
+      "name": "LibraryChairN2_01"
+    },
+    {
+      "nodeIndex": 471,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 472,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 473,
+      "name": "LibraryChairS_01"
+    },
+    {
+      "nodeIndex": 474,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 475,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 476,
+      "name": "LibraryChairS2_01"
+    },
+    {
+      "nodeIndex": 477,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 478,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 479,
+      "name": "LibraryChairN_02"
+    },
+    {
+      "nodeIndex": 480,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 481,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 482,
+      "name": "LibraryChairN2_02"
+    },
+    {
+      "nodeIndex": 483,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 484,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 485,
+      "name": "LibraryChairS_02"
+    },
+    {
+      "nodeIndex": 486,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 487,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 488,
+      "name": "LibraryChairS2_02"
+    },
+    {
+      "nodeIndex": 489,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 490,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 491,
+      "name": "LibraryGlobe"
+    },
+    {
+      "nodeIndex": 492,
+      "name": "LibraryChandelier"
+    },
+    {
+      "nodeIndex": 493,
+      "name": "LibraryPainting"
+    },
+    {
+      "nodeIndex": 494,
+      "name": "LibrarySconce_01"
+    },
+    {
+      "nodeIndex": 495,
+      "name": "LibrarySconce_02"
+    },
+    {
+      "nodeIndex": 496,
+      "name": "LibraryPlant_01"
+    },
+    {
+      "nodeIndex": 497,
+      "name": "LibrarySconce_03"
+    },
+    {
+      "nodeIndex": 498,
+      "name": "LibrarySconce_04"
+    },
+    {
+      "nodeIndex": 499,
+      "name": "LibraryPlant_02"
+    },
+    {
+      "nodeIndex": 500,
+      "name": "LibraryBench"
+    },
+    {
+      "nodeIndex": 501,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 502,
+      "name": "MasterBed"
+    },
+    {
+      "nodeIndex": 503,
+      "name": "MasterNightstand_01"
+    },
+    {
+      "nodeIndex": 504,
+      "name": "MasterNightstand_02"
+    },
+    {
+      "nodeIndex": 505,
+      "name": "MasterWardrobe"
+    },
+    {
+      "nodeIndex": 506,
+      "name": "MasterVanity"
+    },
+    {
+      "nodeIndex": 507,
+      "name": "MasterChair"
+    },
+    {
+      "nodeIndex": 508,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 509,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 510,
+      "name": "MasterMirror"
+    },
+    {
+      "nodeIndex": 511,
+      "name": "MasterArmchair"
+    },
+    {
+      "nodeIndex": 512,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 513,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 514,
+      "name": "MasterChandelier"
+    },
+    {
+      "nodeIndex": 515,
+      "name": "MasterPlant"
+    },
+    {
+      "nodeIndex": 516,
+      "name": "MasterSconce"
+    },
+    {
+      "nodeIndex": 517,
+      "name": "MasterBanner"
+    },
+    {
+      "nodeIndex": 518,
+      "name": "SittingFireplace"
+    },
+    {
+      "nodeIndex": 519,
+      "name": "MantelPlaque"
+    },
+    {
+      "nodeIndex": 520,
+      "name": "SittingSofa"
+    },
+    {
+      "nodeIndex": 521,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 522,
+      "name": "SittingChairN"
+    },
+    {
+      "nodeIndex": 523,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 524,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 525,
+      "name": "SittingChairS"
+    },
+    {
+      "nodeIndex": 526,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 527,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 528,
+      "name": "SittingTable"
+    },
+    {
+      "nodeIndex": 529,
+      "name": "SittingBookcase"
+    },
+    {
+      "nodeIndex": 530,
+      "name": "SittingChandelier"
+    },
+    {
+      "nodeIndex": 531,
+      "name": "SittingPainting"
+    },
+    {
+      "nodeIndex": 532,
+      "name": "DressingWardrobeW"
+    },
+    {
+      "nodeIndex": 533,
+      "name": "DressingWardrobeN"
+    },
+    {
+      "nodeIndex": 534,
+      "name": "DressingBench"
+    },
+    {
+      "nodeIndex": 535,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 536,
+      "name": "DressingChest"
+    },
+    {
+      "nodeIndex": 537,
+      "name": "DressingMirror"
+    },
+    {
+      "nodeIndex": 538,
+      "name": "DressingChandelier"
+    },
+    {
+      "nodeIndex": 539,
+      "name": "CouncilTable"
+    },
+    {
+      "nodeIndex": 540,
+      "name": "CouncilChair_01"
+    },
+    {
+      "nodeIndex": 541,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 542,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 543,
+      "name": "CouncilChair_02"
+    },
+    {
+      "nodeIndex": 544,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 545,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 546,
+      "name": "CouncilChair_03"
+    },
+    {
+      "nodeIndex": 547,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 548,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 549,
+      "name": "CouncilChair_04"
+    },
+    {
+      "nodeIndex": 550,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 551,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 552,
+      "name": "CouncilChair_05"
+    },
+    {
+      "nodeIndex": 553,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 554,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 555,
+      "name": "CouncilChair_06"
+    },
+    {
+      "nodeIndex": 556,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 557,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 558,
+      "name": "CouncilChair_07"
+    },
+    {
+      "nodeIndex": 559,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 560,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 561,
+      "name": "CouncilChair_08"
+    },
+    {
+      "nodeIndex": 562,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 563,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 564,
+      "name": "CouncilChair_09"
+    },
+    {
+      "nodeIndex": 565,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 566,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 567,
+      "name": "CouncilChair_10"
+    },
+    {
+      "nodeIndex": 568,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 569,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 570,
+      "name": "CouncilChandelier"
+    },
+    {
+      "nodeIndex": 571,
+      "name": "CouncilBanner_01"
+    },
+    {
+      "nodeIndex": 572,
+      "name": "CouncilBanner_02"
+    },
+    {
+      "nodeIndex": 573,
+      "name": "CouncilPlant"
+    },
+    {
+      "nodeIndex": 574,
+      "name": "ParlorSofa"
+    },
+    {
+      "nodeIndex": 575,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 576,
+      "name": "ParlorChairN"
+    },
+    {
+      "nodeIndex": 577,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 578,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 579,
+      "name": "ParlorChairS"
+    },
+    {
+      "nodeIndex": 580,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 581,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 582,
+      "name": "ParlorTable"
+    },
+    {
+      "nodeIndex": 583,
+      "name": "ParlorFireplace"
+    },
+    {
+      "nodeIndex": 584,
+      "name": "MantelPlaque"
+    },
+    {
+      "nodeIndex": 585,
+      "name": "ParlorCard"
+    },
+    {
+      "nodeIndex": 586,
+      "name": "ParlorCardChair_01"
+    },
+    {
+      "nodeIndex": 587,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 588,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 589,
+      "name": "ParlorCardChair_02"
+    },
+    {
+      "nodeIndex": 590,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 591,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 592,
+      "name": "ParlorChandelier"
+    },
+    {
+      "nodeIndex": 593,
+      "name": "ParlorPainting"
+    },
+    {
+      "nodeIndex": 594,
+      "name": "AttendantBed"
+    },
+    {
+      "nodeIndex": 595,
+      "name": "AttendantWardrobe"
+    },
+    {
+      "nodeIndex": 596,
+      "name": "AttendantDesk"
+    },
+    {
+      "nodeIndex": 597,
+      "name": "AttendantChair"
+    },
+    {
+      "nodeIndex": 598,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 599,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 600,
+      "name": "AttendantChest"
+    },
+    {
+      "nodeIndex": 601,
+      "name": "AttendantChandelier"
+    },
+    {
+      "nodeIndex": 602,
+      "name": "RearHallTable2"
+    },
+    {
+      "nodeIndex": 603,
+      "name": "RearHallCandle2"
+    },
+    {
+      "nodeIndex": 604,
+      "name": "RearHallBanner2_01"
+    },
+    {
+      "nodeIndex": 605,
+      "name": "RearHallBanner2_02"
+    },
+    {
+      "nodeIndex": 606,
+      "name": "RoyalBalconyBench"
+    },
+    {
+      "nodeIndex": 607,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 608,
+      "name": "BalconyPlant_01"
+    },
+    {
+      "nodeIndex": 609,
+      "name": "BalconyPlant_02"
+    },
+    {
+      "nodeIndex": 610,
+      "name": "BalconyTable"
+    },
+    {
+      "nodeIndex": 611,
+      "name": "Floor3"
+    },
+    {
+      "nodeIndex": 612,
+      "name": "ThroneGroup"
+    },
+    {
+      "nodeIndex": 613,
+      "name": "RoyalThrone"
+    },
+    {
+      "nodeIndex": 614,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 615,
+      "name": "SeatTrim"
+    },
+    {
+      "nodeIndex": 616,
+      "name": "ConsortSeat_01"
+    },
+    {
+      "nodeIndex": 617,
+      "name": "ConsortThrone"
+    },
+    {
+      "nodeIndex": 618,
+      "name": "Base"
+    },
+    {
+      "nodeIndex": 619,
+      "name": "BaseTrim"
+    },
+    {
+      "nodeIndex": 620,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 621,
+      "name": "SeatTrim"
+    },
+    {
+      "nodeIndex": 622,
+      "name": "Back"
+    },
+    {
+      "nodeIndex": 623,
+      "name": "BackFrame"
+    },
+    {
+      "nodeIndex": 624,
+      "name": "BackCrest"
+    },
+    {
+      "nodeIndex": 625,
+      "name": "BackInset"
+    },
+    {
+      "nodeIndex": 626,
+      "name": "ArmPost_01"
+    },
+    {
+      "nodeIndex": 627,
+      "name": "ArmPad_01"
+    },
+    {
+      "nodeIndex": 628,
+      "name": "ArmFinial_01"
+    },
+    {
+      "nodeIndex": 629,
+      "name": "ArmPost_02"
+    },
+    {
+      "nodeIndex": 630,
+      "name": "ArmPad_02"
+    },
+    {
+      "nodeIndex": 631,
+      "name": "ArmFinial_02"
+    },
+    {
+      "nodeIndex": 632,
+      "name": "ConsortSeat_02"
+    },
+    {
+      "nodeIndex": 633,
+      "name": "ConsortThrone"
+    },
+    {
+      "nodeIndex": 634,
+      "name": "Base"
+    },
+    {
+      "nodeIndex": 635,
+      "name": "BaseTrim"
+    },
+    {
+      "nodeIndex": 636,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 637,
+      "name": "SeatTrim"
+    },
+    {
+      "nodeIndex": 638,
+      "name": "Back"
+    },
+    {
+      "nodeIndex": 639,
+      "name": "BackFrame"
+    },
+    {
+      "nodeIndex": 640,
+      "name": "BackCrest"
+    },
+    {
+      "nodeIndex": 641,
+      "name": "BackInset"
+    },
+    {
+      "nodeIndex": 642,
+      "name": "ArmPost_01"
+    },
+    {
+      "nodeIndex": 643,
+      "name": "ArmPad_01"
+    },
+    {
+      "nodeIndex": 644,
+      "name": "ArmFinial_01"
+    },
+    {
+      "nodeIndex": 645,
+      "name": "ArmPost_02"
+    },
+    {
+      "nodeIndex": 646,
+      "name": "ArmPad_02"
+    },
+    {
+      "nodeIndex": 647,
+      "name": "ArmFinial_02"
+    },
+    {
+      "nodeIndex": 648,
+      "name": "RoyalBanner_01"
+    },
+    {
+      "nodeIndex": 649,
+      "name": "RoyalBanner_02"
+    },
+    {
+      "nodeIndex": 650,
+      "name": "RoyalSideTable_01"
+    },
+    {
+      "nodeIndex": 651,
+      "name": "RoyalCandle_01"
+    },
+    {
+      "nodeIndex": 652,
+      "name": "RoyalSconce_01"
+    },
+    {
+      "nodeIndex": 653,
+      "name": "RoyalBanner_03"
+    },
+    {
+      "nodeIndex": 654,
+      "name": "RoyalBanner_04"
+    },
+    {
+      "nodeIndex": 655,
+      "name": "RoyalSideTable_02"
+    },
+    {
+      "nodeIndex": 656,
+      "name": "RoyalCandle_02"
+    },
+    {
+      "nodeIndex": 657,
+      "name": "RoyalSconce_02"
+    },
+    {
+      "nodeIndex": 658,
+      "name": "RoyalChandelierA"
+    },
+    {
+      "nodeIndex": 659,
+      "name": "RoyalChandelierB"
+    },
+    {
+      "nodeIndex": 660,
+      "name": "ObserveTelescope"
+    },
+    {
+      "nodeIndex": 661,
+      "name": "ObserveChairW"
+    },
+    {
+      "nodeIndex": 662,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 663,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 664,
+      "name": "ObserveChairE"
+    },
+    {
+      "nodeIndex": 665,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 666,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 667,
+      "name": "ObserveTable"
+    },
+    {
+      "nodeIndex": 668,
+      "name": "ObservePlant"
+    },
+    {
+      "nodeIndex": 669,
+      "name": "ObserveChandelier"
+    },
+    {
+      "nodeIndex": 670,
+      "name": "ObserveBanner"
+    },
+    {
+      "nodeIndex": 671,
+      "name": "MorningTable"
+    },
+    {
+      "nodeIndex": 672,
+      "name": "MorningChairN_01"
+    },
+    {
+      "nodeIndex": 673,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 674,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 675,
+      "name": "MorningChairN_02"
+    },
+    {
+      "nodeIndex": 676,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 677,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 678,
+      "name": "MorningChairS_01"
+    },
+    {
+      "nodeIndex": 679,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 680,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 681,
+      "name": "MorningChairS_02"
+    },
+    {
+      "nodeIndex": 682,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 683,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 684,
+      "name": "MorningSofa"
+    },
+    {
+      "nodeIndex": 685,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 686,
+      "name": "MorningSide"
+    },
+    {
+      "nodeIndex": 687,
+      "name": "MorningCandle"
+    },
+    {
+      "nodeIndex": 688,
+      "name": "MorningChandelier"
+    },
+    {
+      "nodeIndex": 689,
+      "name": "MorningPainting"
+    },
+    {
+      "nodeIndex": 690,
+      "name": "GalleryPainting_01"
+    },
+    {
+      "nodeIndex": 691,
+      "name": "GalleryPainting_02"
+    },
+    {
+      "nodeIndex": 692,
+      "name": "GalleryPainting_03"
+    },
+    {
+      "nodeIndex": 693,
+      "name": "GalleryPainting_04"
+    },
+    {
+      "nodeIndex": 694,
+      "name": "GalleryPainting_05"
+    },
+    {
+      "nodeIndex": 695,
+      "name": "GalleryPainting_06"
+    },
+    {
+      "nodeIndex": 696,
+      "name": "GalleryBench_01"
+    },
+    {
+      "nodeIndex": 697,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 698,
+      "name": "GalleryBench_02"
+    },
+    {
+      "nodeIndex": 699,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 700,
+      "name": "GalleryChandelier"
+    },
+    {
+      "nodeIndex": 701,
+      "name": "MusicClavichord"
+    },
+    {
+      "nodeIndex": 702,
+      "name": "MusicChair"
+    },
+    {
+      "nodeIndex": 703,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 704,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 705,
+      "name": "MusicArmchair_01"
+    },
+    {
+      "nodeIndex": 706,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 707,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 708,
+      "name": "MusicArmchair_02"
+    },
+    {
+      "nodeIndex": 709,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 710,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 711,
+      "name": "MusicTable"
+    },
+    {
+      "nodeIndex": 712,
+      "name": "MusicCandle"
+    },
+    {
+      "nodeIndex": 713,
+      "name": "MusicChandelier"
+    },
+    {
+      "nodeIndex": 714,
+      "name": "SecretHallTable"
+    },
+    {
+      "nodeIndex": 715,
+      "name": "SecretHallCandle"
+    },
+    {
+      "nodeIndex": 716,
+      "name": "SecretHallChest"
+    },
+    {
+      "nodeIndex": 717,
+      "name": "SecretHallShelf"
+    },
+    {
+      "nodeIndex": 718,
+      "name": "SecretHallSconce"
+    },
+    {
+      "nodeIndex": 719,
+      "name": "SecretChest"
+    },
+    {
+      "nodeIndex": 720,
+      "name": "SecretTable"
+    },
+    {
+      "nodeIndex": 721,
+      "name": "SecretChair"
+    },
+    {
+      "nodeIndex": 722,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 723,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 724,
+      "name": "SecretShelf"
+    },
+    {
+      "nodeIndex": 725,
+      "name": "SecretShelfHidden"
+    },
+    {
+      "nodeIndex": 726,
+      "name": "SecretCandle"
+    },
+    {
+      "nodeIndex": 727,
+      "name": "SecretTableCandle"
+    },
+    {
+      "nodeIndex": 728,
+      "name": "Candelabra"
+    },
+    {
+      "nodeIndex": 729,
+      "name": "SecretChandelier"
+    },
+    {
+      "nodeIndex": 730,
+      "name": "SecretCrate"
+    },
+    {
+      "nodeIndex": 731,
+      "name": "RearHallTable3"
+    },
+    {
+      "nodeIndex": 732,
+      "name": "RearHallCandle3"
+    },
+    {
+      "nodeIndex": 733,
+      "name": "RearHallBanner3_01"
+    },
+    {
+      "nodeIndex": 734,
+      "name": "RearHallBanner3_02"
+    },
+    {
+      "nodeIndex": 735,
+      "name": "ObsBalconyTable"
+    },
+    {
+      "nodeIndex": 736,
+      "name": "ObsBalconyChair_01"
+    },
+    {
+      "nodeIndex": 737,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 738,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 739,
+      "name": "ObsBalconyChair_02"
+    },
+    {
+      "nodeIndex": 740,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 741,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 742,
+      "name": "ObsBalconyPlant"
+    },
+    {
+      "nodeIndex": 743,
+      "name": "Floor4"
+    },
+    {
+      "nodeIndex": 744,
+      "name": "LookoutMap"
+    },
+    {
+      "nodeIndex": 745,
+      "name": "LookoutTelescope"
+    },
+    {
+      "nodeIndex": 746,
+      "name": "LookoutChair_01"
+    },
+    {
+      "nodeIndex": 747,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 748,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 749,
+      "name": "LookoutTable"
+    },
+    {
+      "nodeIndex": 750,
+      "name": "LookoutChair_02"
+    },
+    {
+      "nodeIndex": 751,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 752,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 753,
+      "name": "LookoutBanner_01"
+    },
+    {
+      "nodeIndex": 754,
+      "name": "LookoutBanner_02"
+    },
+    {
+      "nodeIndex": 755,
+      "name": "LookoutSconce_01"
+    },
+    {
+      "nodeIndex": 756,
+      "name": "LookoutBanner_03"
+    },
+    {
+      "nodeIndex": 757,
+      "name": "LookoutBanner_04"
+    },
+    {
+      "nodeIndex": 758,
+      "name": "LookoutSconce_02"
+    },
+    {
+      "nodeIndex": 759,
+      "name": "LookoutChandelier"
+    },
+    {
+      "nodeIndex": 760,
+      "name": "AtticTable"
+    },
+    {
+      "nodeIndex": 761,
+      "name": "AtticCrate_01"
+    },
+    {
+      "nodeIndex": 762,
+      "name": "AtticCrate_02"
+    },
+    {
+      "nodeIndex": 763,
+      "name": "AtticCrate_03"
+    },
+    {
+      "nodeIndex": 764,
+      "name": "AtticBarrel"
+    },
+    {
+      "nodeIndex": 765,
+      "name": "AtticChest"
+    },
+    {
+      "nodeIndex": 766,
+      "name": "AtticShelf"
+    },
+    {
+      "nodeIndex": 767,
+      "name": "AtticCandle"
+    },
+    {
+      "nodeIndex": 768,
+      "name": "Candelabra"
+    },
+    {
+      "nodeIndex": 769,
+      "name": "AtticChandelier"
+    },
+    {
+      "nodeIndex": 770,
+      "name": "AtticSconce"
+    },
+    {
+      "nodeIndex": 771,
+      "name": "WestAtticCrate_01"
+    },
+    {
+      "nodeIndex": 772,
+      "name": "WestAtticCrate_02"
+    },
+    {
+      "nodeIndex": 773,
+      "name": "WestAtticShelf"
+    },
+    {
+      "nodeIndex": 774,
+      "name": "WestAtticChair"
+    },
+    {
+      "nodeIndex": 775,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 776,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 777,
+      "name": "WestAtticChandelier"
+    },
+    {
+      "nodeIndex": 778,
+      "name": "WestMidBarrel_01"
+    },
+    {
+      "nodeIndex": 779,
+      "name": "WestMidBarrel_02"
+    },
+    {
+      "nodeIndex": 780,
+      "name": "WestMidCrate"
+    },
+    {
+      "nodeIndex": 781,
+      "name": "WestMidShelf"
+    },
+    {
+      "nodeIndex": 782,
+      "name": "WestRearBed"
+    },
+    {
+      "nodeIndex": 783,
+      "name": "WestRearChest"
+    },
+    {
+      "nodeIndex": 784,
+      "name": "WestRearCrate"
+    },
+    {
+      "nodeIndex": 785,
+      "name": "WestRearChandelier"
+    },
+    {
+      "nodeIndex": 786,
+      "name": "EastAtticDesk"
+    },
+    {
+      "nodeIndex": 787,
+      "name": "EastAtticChair"
+    },
+    {
+      "nodeIndex": 788,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 789,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 790,
+      "name": "EastAtticShelf"
+    },
+    {
+      "nodeIndex": 791,
+      "name": "EastAtticChandelier"
+    },
+    {
+      "nodeIndex": 792,
+      "name": "EastAtticCandle"
+    },
+    {
+      "nodeIndex": 793,
+      "name": "EastMidChest"
+    },
+    {
+      "nodeIndex": 794,
+      "name": "EastMidTable"
+    },
+    {
+      "nodeIndex": 795,
+      "name": "EastMidCrate"
+    },
+    {
+      "nodeIndex": 796,
+      "name": "EastMidCandle"
+    },
+    {
+      "nodeIndex": 797,
+      "name": "EastMidChandelier"
+    },
+    {
+      "nodeIndex": 798,
+      "name": "EastRearCrate"
+    },
+    {
+      "nodeIndex": 799,
+      "name": "EastRearBarrel"
+    },
+    {
+      "nodeIndex": 800,
+      "name": "EastRearChair"
+    },
+    {
+      "nodeIndex": 801,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 802,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 803,
+      "name": "TowerRoomG_0_0"
+    },
+    {
+      "nodeIndex": 804,
+      "name": "TowerTable"
+    },
+    {
+      "nodeIndex": 805,
+      "name": "TowerCandle"
+    },
+    {
+      "nodeIndex": 806,
+      "name": "TowerChair"
+    },
+    {
+      "nodeIndex": 807,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 808,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 809,
+      "name": "TowerSconce"
+    },
+    {
+      "nodeIndex": 810,
+      "name": "TowerBanner"
+    },
+    {
+      "nodeIndex": 811,
+      "name": "TowerRoom2_0_1"
+    },
+    {
+      "nodeIndex": 812,
+      "name": "TowerChest"
+    },
+    {
+      "nodeIndex": 813,
+      "name": "TowerChair"
+    },
+    {
+      "nodeIndex": 814,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 815,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 816,
+      "name": "TowerSconce"
+    },
+    {
+      "nodeIndex": 817,
+      "name": "TowerBanner"
+    },
+    {
+      "nodeIndex": 818,
+      "name": "TowerRoom3_0_2"
+    },
+    {
+      "nodeIndex": 819,
+      "name": "TowerTable"
+    },
+    {
+      "nodeIndex": 820,
+      "name": "TowerCandle"
+    },
+    {
+      "nodeIndex": 821,
+      "name": "TowerChair"
+    },
+    {
+      "nodeIndex": 822,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 823,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 824,
+      "name": "TowerSconce"
+    },
+    {
+      "nodeIndex": 825,
+      "name": "TowerBanner"
+    },
+    {
+      "nodeIndex": 826,
+      "name": "TowerRoomG_1_0"
+    },
+    {
+      "nodeIndex": 827,
+      "name": "TowerTable"
+    },
+    {
+      "nodeIndex": 828,
+      "name": "TowerCandle"
+    },
+    {
+      "nodeIndex": 829,
+      "name": "TowerChair"
+    },
+    {
+      "nodeIndex": 830,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 831,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 832,
+      "name": "TowerSconce"
+    },
+    {
+      "nodeIndex": 833,
+      "name": "TowerBanner"
+    },
+    {
+      "nodeIndex": 834,
+      "name": "TowerRoom2_1_1"
+    },
+    {
+      "nodeIndex": 835,
+      "name": "TowerChest"
+    },
+    {
+      "nodeIndex": 836,
+      "name": "TowerChair"
+    },
+    {
+      "nodeIndex": 837,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 838,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 839,
+      "name": "TowerSconce"
+    },
+    {
+      "nodeIndex": 840,
+      "name": "TowerBanner"
+    },
+    {
+      "nodeIndex": 841,
+      "name": "TowerRoom3_1_2"
+    },
+    {
+      "nodeIndex": 842,
+      "name": "TowerTable"
+    },
+    {
+      "nodeIndex": 843,
+      "name": "TowerCandle"
+    },
+    {
+      "nodeIndex": 844,
+      "name": "TowerChair"
+    },
+    {
+      "nodeIndex": 845,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 846,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 847,
+      "name": "TowerSconce"
+    },
+    {
+      "nodeIndex": 848,
+      "name": "TowerBanner"
+    },
+    {
+      "nodeIndex": 849,
+      "name": "TowerRoomG_2_0"
+    },
+    {
+      "nodeIndex": 850,
+      "name": "TowerTable"
+    },
+    {
+      "nodeIndex": 851,
+      "name": "TowerCandle"
+    },
+    {
+      "nodeIndex": 852,
+      "name": "TowerChair"
+    },
+    {
+      "nodeIndex": 853,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 854,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 855,
+      "name": "TowerSconce"
+    },
+    {
+      "nodeIndex": 856,
+      "name": "TowerRoom2_2_1"
+    },
+    {
+      "nodeIndex": 857,
+      "name": "TowerChest"
+    },
+    {
+      "nodeIndex": 858,
+      "name": "TowerChair"
+    },
+    {
+      "nodeIndex": 859,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 860,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 861,
+      "name": "TowerSconce"
+    },
+    {
+      "nodeIndex": 862,
+      "name": "TowerRoom3_2_2"
+    },
+    {
+      "nodeIndex": 863,
+      "name": "TowerTable"
+    },
+    {
+      "nodeIndex": 864,
+      "name": "TowerCandle"
+    },
+    {
+      "nodeIndex": 865,
+      "name": "TowerChair"
+    },
+    {
+      "nodeIndex": 866,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 867,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 868,
+      "name": "TowerSconce"
+    },
+    {
+      "nodeIndex": 869,
+      "name": "TowerRoom4_2_3"
+    },
+    {
+      "nodeIndex": 870,
+      "name": "TowerChest"
+    },
+    {
+      "nodeIndex": 871,
+      "name": "TowerChair"
+    },
+    {
+      "nodeIndex": 872,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 873,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 874,
+      "name": "TowerSconce"
+    },
+    {
+      "nodeIndex": 875,
+      "name": "TowerRoomG_3_0"
+    },
+    {
+      "nodeIndex": 876,
+      "name": "TowerTable"
+    },
+    {
+      "nodeIndex": 877,
+      "name": "TowerCandle"
+    },
+    {
+      "nodeIndex": 878,
+      "name": "TowerChair"
+    },
+    {
+      "nodeIndex": 879,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 880,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 881,
+      "name": "TowerSconce"
+    },
+    {
+      "nodeIndex": 882,
+      "name": "TowerRoom2_3_1"
+    },
+    {
+      "nodeIndex": 883,
+      "name": "TowerChest"
+    },
+    {
+      "nodeIndex": 884,
+      "name": "TowerChair"
+    },
+    {
+      "nodeIndex": 885,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 886,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 887,
+      "name": "TowerSconce"
+    },
+    {
+      "nodeIndex": 888,
+      "name": "TowerRoom3_3_2"
+    },
+    {
+      "nodeIndex": 889,
+      "name": "TowerTable"
+    },
+    {
+      "nodeIndex": 890,
+      "name": "TowerCandle"
+    },
+    {
+      "nodeIndex": 891,
+      "name": "TowerChair"
+    },
+    {
+      "nodeIndex": 892,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 893,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 894,
+      "name": "TowerSconce"
+    },
+    {
+      "nodeIndex": 895,
+      "name": "TowerRoom4_3_3"
+    },
+    {
+      "nodeIndex": 896,
+      "name": "TowerChest"
+    },
+    {
+      "nodeIndex": 897,
+      "name": "TowerChair"
+    },
+    {
+      "nodeIndex": 898,
+      "name": "SeatFrame"
+    },
+    {
+      "nodeIndex": 899,
+      "name": "Seat"
+    },
+    {
+      "nodeIndex": 900,
+      "name": "TowerSconce"
+    },
+    {
+      "nodeIndex": 901,
+      "name": "Circulation_01"
+    },
+    {
+      "nodeIndex": 902,
+      "name": "CorridorSconce_01"
+    },
+    {
+      "nodeIndex": 903,
+      "name": "CorridorSconce_02"
+    },
+    {
+      "nodeIndex": 904,
+      "name": "CorridorSconce_03"
+    },
+    {
+      "nodeIndex": 905,
+      "name": "CorridorSconce_04"
+    },
+    {
+      "nodeIndex": 906,
+      "name": "CorridorPainting_01"
+    },
+    {
+      "nodeIndex": 907,
+      "name": "CorridorPainting_02"
+    },
+    {
+      "nodeIndex": 908,
+      "name": "CorridorSconce_05"
+    },
+    {
+      "nodeIndex": 909,
+      "name": "CorridorSconce_06"
+    },
+    {
+      "nodeIndex": 910,
+      "name": "CorridorSconce_07"
+    },
+    {
+      "nodeIndex": 911,
+      "name": "CorridorSconce_08"
+    },
+    {
+      "nodeIndex": 912,
+      "name": "CorridorPainting_03"
+    },
+    {
+      "nodeIndex": 913,
+      "name": "CorridorPainting_04"
+    },
+    {
+      "nodeIndex": 914,
+      "name": "Circulation_02"
+    },
+    {
+      "nodeIndex": 915,
+      "name": "CorridorSconce_01"
+    },
+    {
+      "nodeIndex": 916,
+      "name": "CorridorSconce_02"
+    },
+    {
+      "nodeIndex": 917,
+      "name": "CorridorSconce_03"
+    },
+    {
+      "nodeIndex": 918,
+      "name": "CorridorSconce_04"
+    },
+    {
+      "nodeIndex": 919,
+      "name": "CorridorPainting_01"
+    },
+    {
+      "nodeIndex": 920,
+      "name": "CorridorPainting_02"
+    },
+    {
+      "nodeIndex": 921,
+      "name": "CorridorSconce_05"
+    },
+    {
+      "nodeIndex": 922,
+      "name": "CorridorSconce_06"
+    },
+    {
+      "nodeIndex": 923,
+      "name": "CorridorSconce_07"
+    },
+    {
+      "nodeIndex": 924,
+      "name": "CorridorSconce_08"
+    },
+    {
+      "nodeIndex": 925,
+      "name": "CorridorPainting_03"
+    },
+    {
+      "nodeIndex": 926,
+      "name": "CorridorPainting_04"
+    },
+    {
+      "nodeIndex": 927,
+      "name": "Circulation_03"
+    },
+    {
+      "nodeIndex": 928,
+      "name": "CorridorSconce_01"
+    },
+    {
+      "nodeIndex": 929,
+      "name": "CorridorSconce_02"
+    },
+    {
+      "nodeIndex": 930,
+      "name": "CorridorSconce_03"
+    },
+    {
+      "nodeIndex": 931,
+      "name": "CorridorSconce_04"
+    },
+    {
+      "nodeIndex": 932,
+      "name": "CorridorPainting_01"
+    },
+    {
+      "nodeIndex": 933,
+      "name": "CorridorPainting_02"
+    },
+    {
+      "nodeIndex": 934,
+      "name": "CorridorSconce_05"
+    },
+    {
+      "nodeIndex": 935,
+      "name": "CorridorSconce_06"
+    },
+    {
+      "nodeIndex": 936,
+      "name": "CorridorSconce_07"
+    },
+    {
+      "nodeIndex": 937,
+      "name": "CorridorSconce_08"
+    },
+    {
+      "nodeIndex": 938,
+      "name": "CorridorPainting_03"
+    },
+    {
+      "nodeIndex": 939,
+      "name": "CorridorPainting_04"
+    },
+    {
+      "nodeIndex": 940,
+      "name": "Circulation_04"
+    },
+    {
+      "nodeIndex": 941,
+      "name": "CorridorSconce_01"
+    },
+    {
+      "nodeIndex": 942,
+      "name": "CorridorSconce_02"
+    },
+    {
+      "nodeIndex": 943,
+      "name": "CorridorSconce_03"
+    },
+    {
+      "nodeIndex": 944,
+      "name": "CorridorSconce_04"
+    },
+    {
+      "nodeIndex": 945,
+      "name": "CorridorPainting_01"
+    },
+    {
+      "nodeIndex": 946,
+      "name": "CorridorPainting_02"
+    },
+    {
+      "nodeIndex": 947,
+      "name": "CorridorSconce_05"
+    },
+    {
+      "nodeIndex": 948,
+      "name": "CorridorSconce_06"
+    },
+    {
+      "nodeIndex": 949,
+      "name": "CorridorSconce_07"
+    },
+    {
+      "nodeIndex": 950,
+      "name": "CorridorSconce_08"
+    },
+    {
+      "nodeIndex": 951,
+      "name": "CorridorPainting_03"
+    },
+    {
+      "nodeIndex": 952,
+      "name": "CorridorPainting_04"
+    },
+    {
+      "nodeIndex": 953,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 954,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 955,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 956,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 957,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 958,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 959,
+      "name": "__optimized_merged_material_6"
+    },
+    {
+      "nodeIndex": 960,
+      "name": "__optimized_merged_material_7"
+    },
+    {
+      "nodeIndex": 961,
+      "name": "__optimized_merged_material_8"
+    },
+    {
+      "nodeIndex": 962,
+      "name": "__optimized_merged_material_9"
+    },
+    {
+      "nodeIndex": 963,
+      "name": "__optimized_merged_material_10"
+    },
+    {
+      "nodeIndex": 964,
+      "name": "__optimized_merged_material_12"
+    },
+    {
+      "nodeIndex": 965,
+      "name": "__optimized_merged_material_11"
+    },
+    {
+      "nodeIndex": 966,
+      "name": "__optimized_merged_material_15"
+    },
+    {
+      "nodeIndex": 967,
+      "name": "__optimized_merged_material_16"
+    },
+    {
+      "nodeIndex": 968,
+      "name": "__optimized_merged_material_13"
+    },
+    {
+      "nodeIndex": 969,
+      "name": "__optimized_merged_material_14"
+    },
+    {
+      "nodeIndex": 970,
+      "name": "__optimized_merged_material_17"
+    },
+    {
+      "nodeIndex": 971,
+      "name": "__optimized_merged_material_18"
+    },
+    {
+      "nodeIndex": 972,
+      "name": "__optimized_merged_material_19"
+    },
+    {
+      "nodeIndex": 973,
+      "name": "__optimized_merged_material_20"
+    },
+    {
+      "nodeIndex": 974,
+      "name": "__optimized_merged_material_21"
+    },
+    {
+      "nodeIndex": 975,
+      "name": "__optimized_merged_material_22"
+    },
+    {
+      "nodeIndex": 976,
+      "name": "__optimized_merged_material_23"
+    },
+    {
+      "nodeIndex": 977,
+      "name": "__optimized_merged_material_24"
+    },
+    {
+      "nodeIndex": 978,
+      "name": "__optimized_merged_material_25"
+    },
+    {
+      "nodeIndex": 979,
+      "name": "__optimized_merged_material_26"
+    },
+    {
+      "nodeIndex": 980,
+      "name": "__optimized_merged_material_27"
+    },
+    {
+      "nodeIndex": 981,
+      "name": "__optimized_merged_material_28"
+    },
+    {
+      "nodeIndex": 982,
+      "name": "__optimized_merged_material_29"
+    },
+    {
+      "nodeIndex": 983,
+      "name": "__optimized_merged_material_30"
+    },
+    {
+      "nodeIndex": 984,
+      "name": "__optimized_merged_material_31"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "b3d06d8bf028df8af1fa137adda53bbbe397fcdd7d36eb42131ab53e3a9e55a7",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "oblique",
+    "+Y",
+    "+Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "oblique",
+      "+Y",
+      "+Z"
+    ],
+    "focus": {
+      "center": [
+        0,
+        12,
+        0
+      ],
+      "radius": 26
+    }
+  },
+  "framing": "Fixed model-space focus; inspect the full model separately.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-fsbN3C/0-mesh.png"
+    }
+  ]
+}
