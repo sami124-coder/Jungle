@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 3,
+  "mode": "nodes",
+  "status": "completed",
+  "createdAt": "2026-11-21T13:16:56.023Z",
+  "source": {
+    "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/topology/model.glb",
+    "sha256": "39d984a6570ee6e1fac1e823b50280237929709d9db8801b9c8b61e6e5875867",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": null
+  },
+  "request": {
+    "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/topology/model.glb",
+    "nodes": true,
+    "view": "details"
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "not_run"
+    },
+    "warnings": [],
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts.",
+    "tree": {
+      "childCount": 1,
+      "name": "model",
+      "path": "",
+      "boundingBox": {
+        "center": [
+          -0.000189,
+          0.943294,
+          0.000077
+        ],
+        "coordinateSpace": "world",
+        "max": [
+          0.393768,
+          1.886587,
+          0.265813
+        ],
+        "min": [
+          -0.394146,
+          0,
+          -0.26566
+        ],
+        "size": [
+          0.787914,
+          1.886587,
+          0.531473
+        ]
+      },
+      "depth": 0,
+      "kind": "root",
+      "parentPath": null,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "rotationEuler": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "siblingIndex": 0
+    },
+    "treeTruncated": false,
+    "nodeNameDiagnostics": null
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-PXFf9S/report.json",
+    "frames": []
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "request": {
+      "nodePath": "",
+      "view": "details"
+    },
+    "schemaVersion": 2,
+    "source": {
+      "coordinateSpace": "world",
+      "kind": "model-glb",
+      "filePath": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/topology/model.glb"
+    },
+    "tree": {
+      "childCount": 1,
+      "name": "model",
+      "path": "",
+      "boundingBox": {
+        "center": [
+          -0.000189,
+          0.943294,
+          0.000077
+        ],
+        "coordinateSpace": "world",
+        "max": [
+          0.393768,
+          1.886587,
+          0.265813
+        ],
+        "min": [
+          -0.394146,
+          0,
+          -0.26566
+        ],
+        "size": [
+          0.787914,
+          1.886587,
+          0.531473
+        ]
+      },
+      "depth": 0,
+      "kind": "root",
+      "parentPath": null,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "quaternion": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "rotationEuler": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "siblingIndex": 0
+    },
+    "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/topology/model.glb",
+    "sourceSha256": "39d984a6570ee6e1fac1e823b50280237929709d9db8801b9c8b61e6e5875867",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "model"
+      }
+    ]
+  }
+}

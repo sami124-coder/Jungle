@@ -1,0 +1,44 @@
+{
+  "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/topology/model.glb",
+  "sourceSha256": "39d984a6570ee6e1fac1e823b50280237929709d9db8801b9c8b61e6e5875867",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "model"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "39d984a6570ee6e1fac1e823b50280237929709d9db8801b9c8b61e6e5875867",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "oblique"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "oblique"
+    ],
+    "focus": {
+      "center": [
+        0,
+        0.55,
+        0.02
+      ],
+      "radius": 0.55
+    }
+  },
+  "framing": "Fixed model-space focus; inspect the full model separately.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-fGPvGr/0-mesh.png"
+    }
+  ]
+}

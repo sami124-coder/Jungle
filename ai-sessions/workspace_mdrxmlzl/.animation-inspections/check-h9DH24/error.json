@@ -1,0 +1,10 @@
+{
+  "status": "error",
+  "createdAt": "2026-11-22T03:58:54.673Z",
+  "error": {
+    "code": "INSPECTION_FAILED",
+    "message": "Usage: inspect-model.mjs --model-path <workspace-relative.glb>\n  [--nodes | --skeleton | --probe-joint '<json>' | --inspect-pose '<json>' | --sample-animation '<json>' | --scan-animation '<json>']\n  [--check-skin] [--render] [--render-options '<json>'] [--animation-source <workspace-relative.js>]",
+    "name": "Error",
+    "stack": "Error: Usage: inspect-model.mjs --model-path <workspace-relative.glb>\n  [--nodes | --skeleton | --probe-joint '<json>' | --inspect-pose '<json>' | --sample-animation '<json>' | --scan-animation '<json>']\n  [--check-skin] [--render] [--render-options '<json>'] [--animation-source <workspace-relative.js>]\n    at #parseArgs (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:592:17)\n    at ModelInspectionCli.run (file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:479:33)\n    at file:///C:/Users/Administrator/AppData/Local/Programs/%E9%80%A0%E4%B8%96%E7%95%8C%E7%BC%96%E8%BE%91%E5%99%A8/resources/addon/agent-runtime/skills/resource-generation/model/scripts/inspect-model.mjs:638:34\n    at ModuleJob.run (node:internal/modules/esm/module_job:439:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:643:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:116:5)"
+  }
+}

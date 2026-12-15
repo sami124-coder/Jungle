@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "bbfe739bfb114d830d809327aa561272a6835844ebef05e7f58e5d67f0bf781a",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "model.glb",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/wuvymh2apjfgel17.glb",
+    "contentHash": "63805833e7fe240120c2025843a4e56f99b07053560afdcf20c871372e7ab5df",
+    "displayName": "奇幻冒险家角色"
+  }
+}

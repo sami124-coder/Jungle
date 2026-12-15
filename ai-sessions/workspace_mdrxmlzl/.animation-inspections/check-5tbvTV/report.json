@@ -1,0 +1,2397 @@
+{
+  "schemaVersion": 3,
+  "mode": "inspect-pose",
+  "status": "completed",
+  "createdAt": "2026-11-21T13:47:24.607Z",
+  "source": {
+    "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/blender/rigged.glb",
+    "sha256": "d45188ff6ba148f9a5eff99d29b98aff2bf7148789423d42ccc1cf79309d7f16",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "3499f36f9cc0eaf93419ca0fe0fd5c9396a1d8b159c0fcdc5cf5a9cc4e5758a8"
+  },
+  "request": {
+    "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/blender/rigged.glb",
+    "inspectPose": "{\"joints\":[{\"joint\":\"UpperLeg.R\",\"rotation\":[-0.6,0,0]},{\"joint\":\"LowerLeg.R\",\"rotation\":[0.9,0,0]},{\"joint\":\"UpperLeg.L\",\"rotation\":[0.45,0,0]},{\"joint\":\"LowerLeg.L\",\"rotation\":[0.25,0,0]},{\"joint\":\"UpperArm.R\",\"rotation\":[0.5,0,0]},{\"joint\":\"LowerArm.R\",\"rotation\":[0.4,0,0]},{\"joint\":\"UpperArm.L\",\"rotation\":[-0.5,0,0]},{\"joint\":\"LowerArm.L\",\"rotation\":[0.4,0,0]}],\"observe\":[\"Foot.R\",\"Foot.L\",\"Hand.R\",\"Hand.L\"]}",
+    "render": true,
+    "checkSkin": true
+  },
+  "summary": {
+    "findings": "review_required",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "completed",
+      "seams": "completed",
+      "selfIntersections": "not_run",
+      "visual": "images_ready"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "bound",
+      "skinCount": 1,
+      "jointCount": 32,
+      "activeSkinCount": 1,
+      "issues": []
+    },
+    "animationCount": 0,
+    "animations": [],
+    "animationsTruncated": false,
+    "skin": {
+      "candidatePairs": 6207,
+      "weightMismatchPairs": 1199,
+      "sourceSeparatedPairs": 0,
+      "peakSeparatedPairs": {
+        "value": 539,
+        "time": null
+      },
+      "maximumSeparation": {
+        "distance": 0.6754024103462288,
+        "time": null,
+        "tolerance": 0.000021124589902954616,
+        "mesh": {
+          "nodeIndex": 32,
+          "name": "model"
+        }
+      },
+      "meshCount": 1,
+      "meshesTruncated": false,
+      "meshes": [
+        {
+          "nodeIndex": 32,
+          "name": "model",
+          "candidatePairCount": 6207,
+          "weightMismatchPairCount": 1199,
+          "separationTolerance": 0.000021124589902954616
+        }
+      ]
+    },
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts.",
+    "nodes": [
+      {
+        "nodeIndex": 27,
+        "name": "Foot.R",
+        "restPosition": [
+          0.16500002730202418,
+          0.1499999676879692,
+          -4.1771522898970126e-7
+        ],
+        "position": [
+          0.15052104577216757,
+          0.2575073734854276,
+          0.12813211606084446
+        ],
+        "displacement": [
+          -0.014478981529856605,
+          0.10750740579745843,
+          0.12813253377607345
+        ],
+        "restAxes": {
+          "x": [
+            0.9505820397744936,
+            0.2965133837500119,
+            0.09205215323544105
+          ],
+          "y": [
+            0.09206220177423433,
+            -0.5523439950731341,
+            0.8285171465402089
+          ],
+          "z": [
+            0.2965136159426338,
+            -0.7790962210803191,
+            -0.5523483989829161
+          ]
+        },
+        "axes": {
+          "x": [
+            0.9453817711277874,
+            0.28740519109012125,
+            0.153790646509269
+          ],
+          "y": [
+            0.1311587810780757,
+            -0.7673135589722313,
+            0.6277159201131364
+          ],
+          "z": [
+            0.29841625865325566,
+            -0.573259934444237,
+            -0.7630994588730765
+          ]
+        }
+      },
+      {
+        "nodeIndex": 23,
+        "name": "Foot.L",
+        "restPosition": [
+          -0.18500013999796314,
+          0.14999980231719384,
+          -1.5532974536117128e-7
+        ],
+        "position": [
+          -0.21662239116033916,
+          0.28750051675485727,
+          -0.4198362317255595
+        ],
+        "displacement": [
+          -0.03162225116237602,
+          0.13750071443766343,
+          -0.41983607639581416
+        ],
+        "restAxes": {
+          "x": [
+            0.9889885312042214,
+            -0.14157630882651065,
+            -0.04310259766623738
+          ],
+          "y": [
+            -0.04310425802767795,
+            -0.5541846630601188,
+            0.8312769587621359
+          ],
+          "z": [
+            -0.14157566370544555,
+            -0.8202653032334125,
+            -0.5541851349122966
+          ]
+        },
+        "axes": {
+          "x": [
+            0.9823098174245399,
+            -0.17186236589512047,
+            -0.07436901088692185
+          ],
+          "y": [
+            -0.1445947195372418,
+            -0.9484670378248307,
+            0.2819621344112325
+          ],
+          "z": [
+            -0.11899494009270112,
+            -0.2662204922433413,
+            -0.9565389975019563
+          ]
+        }
+      },
+      {
+        "nodeIndex": 16,
+        "name": "Hand.R",
+        "restPosition": [
+          0.26799993630557817,
+          0.8050000849975127,
+          0.08500000964282406
+        ],
+        "position": [
+          0.28369988084302333,
+          0.9026605856972862,
+          -0.29509909126681433
+        ],
+        "displacement": [
+          0.015699944537445165,
+          0.0976605006997735,
+          -0.3800991009096384
+        ],
+        "restAxes": {
+          "x": [
+            0.9969345904456317,
+            -0.05875335717350218,
+            -0.05166686940239051
+          ],
+          "y": [
+            -0.051666730028915586,
+            -0.9902760062243839,
+            0.129166483672828
+          ],
+          "z": [
+            -0.058753382841508064,
+            -0.1261011381498718,
+            -0.9902759933281157
+          ]
+        },
+        "axes": {
+          "x": [
+            0.9914735120501607,
+            0.05334355869841312,
+            -0.1188896111874755
+          ],
+          "y": [
+            -0.04350123898480975,
+            -0.7245359181415625,
+            -0.6878628827968184
+          ],
+          "z": [
+            -0.12283287672850078,
+            0.6871696849168558,
+            -0.7160376446290166
+          ]
+        }
+      },
+      {
+        "nodeIndex": 7,
+        "name": "Hand.L",
+        "restPosition": [
+          -0.3000000603759412,
+          0.8050001662249928,
+          0.07999995520387929
+        ],
+        "position": [
+          -0.2498484695305036,
+          0.846508345591366,
+          0.23742478029971253
+        ],
+        "displacement": [
+          0.05015159084543758,
+          0.04150817936637319,
+          0.15742482509583325
+        ],
+        "restAxes": {
+          "x": [
+            0.9988552154979762,
+            0.03577420892801162,
+            0.03175632925995413
+          ],
+          "y": [
+            0.03175616025570428,
+            -0.9923760784454602,
+            0.11908511752114069
+          ],
+          "z": [
+            0.03577435608151747,
+            -0.1179404110652999,
+            -0.9923760652518282
+          ]
+        },
+        "axes": {
+          "x": [
+            0.9942233033990003,
+            0.09067577625220019,
+            -0.057427576820205176
+          ],
+          "y": [
+            0.10039081304826261,
+            -0.9749067998142453,
+            0.19869176211271483
+          ],
+          "z": [
+            -0.03797008716659387,
+            -0.20330919440798498,
+            -0.9783780680032325
+          ]
+        }
+      }
+    ]
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-5tbvTV/report.json",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-5tbvTV/0-mesh.png",
+        "skeleton": ".animation-inspections/check-5tbvTV/0-skeleton.png"
+      }
+    ]
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/blender/rigged.glb",
+    "sourceSha256": "d45188ff6ba148f9a5eff99d29b98aff2bf7148789423d42ccc1cf79309d7f16",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "Head"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "Neck"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "Finger1.L"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "Finger2.L"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "Finger3.L"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "Finger4.L"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "Finger5.L"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "Hand.L"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "LowerArm.L"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "UpperArm.L"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "Shoulder.L"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "Finger1.R"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "Finger2.R"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "Finger3.R"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "Finger4.R"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "Finger5.R"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "Hand.R"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "LowerArm.R"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "UpperArm.R"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "Shoulder.R"
+      },
+      {
+        "nodeIndex": 20,
+        "name": "Chest"
+      },
+      {
+        "nodeIndex": 21,
+        "name": "Spine"
+      },
+      {
+        "nodeIndex": 22,
+        "name": "Toe.L"
+      },
+      {
+        "nodeIndex": 23,
+        "name": "Foot.L"
+      },
+      {
+        "nodeIndex": 24,
+        "name": "LowerLeg.L"
+      },
+      {
+        "nodeIndex": 25,
+        "name": "UpperLeg.L"
+      },
+      {
+        "nodeIndex": 26,
+        "name": "Toe.R"
+      },
+      {
+        "nodeIndex": 27,
+        "name": "Foot.R"
+      },
+      {
+        "nodeIndex": 28,
+        "name": "LowerLeg.R"
+      },
+      {
+        "nodeIndex": 29,
+        "name": "UpperLeg.R"
+      },
+      {
+        "nodeIndex": 30,
+        "name": "Hips"
+      },
+      {
+        "nodeIndex": 31,
+        "name": "Root"
+      },
+      {
+        "nodeIndex": 32,
+        "name": "model"
+      },
+      {
+        "nodeIndex": 33,
+        "name": "AdventurerRig"
+      }
+    ],
+    "pose": {
+      "joints": [
+        {
+          "joint": "UpperLeg.R",
+          "rotation": [
+            -0.6,
+            0,
+            0
+          ]
+        },
+        {
+          "joint": "LowerLeg.R",
+          "rotation": [
+            0.9,
+            0,
+            0
+          ]
+        },
+        {
+          "joint": "UpperLeg.L",
+          "rotation": [
+            0.45,
+            0,
+            0
+          ]
+        },
+        {
+          "joint": "LowerLeg.L",
+          "rotation": [
+            0.25,
+            0,
+            0
+          ]
+        },
+        {
+          "joint": "UpperArm.R",
+          "rotation": [
+            0.5,
+            0,
+            0
+          ]
+        },
+        {
+          "joint": "LowerArm.R",
+          "rotation": [
+            0.4,
+            0,
+            0
+          ]
+        },
+        {
+          "joint": "UpperArm.L",
+          "rotation": [
+            -0.5,
+            0,
+            0
+          ]
+        },
+        {
+          "joint": "LowerArm.L",
+          "rotation": [
+            0.4,
+            0,
+            0
+          ]
+        }
+      ],
+      "observe": [
+        "Foot.R",
+        "Foot.L",
+        "Hand.R",
+        "Hand.L"
+      ]
+    },
+    "nodes": [
+      {
+        "nodeIndex": 27,
+        "name": "Foot.R",
+        "restPosition": [
+          0.16500002730202418,
+          0.1499999676879692,
+          -4.1771522898970126e-7
+        ],
+        "position": [
+          0.15052104577216757,
+          0.2575073734854276,
+          0.12813211606084446
+        ],
+        "displacement": [
+          -0.014478981529856605,
+          0.10750740579745843,
+          0.12813253377607345
+        ],
+        "restAxes": {
+          "x": [
+            0.9505820397744936,
+            0.2965133837500119,
+            0.09205215323544105
+          ],
+          "y": [
+            0.09206220177423433,
+            -0.5523439950731341,
+            0.8285171465402089
+          ],
+          "z": [
+            0.2965136159426338,
+            -0.7790962210803191,
+            -0.5523483989829161
+          ]
+        },
+        "axes": {
+          "x": [
+            0.9453817711277874,
+            0.28740519109012125,
+            0.153790646509269
+          ],
+          "y": [
+            0.1311587810780757,
+            -0.7673135589722313,
+            0.6277159201131364
+          ],
+          "z": [
+            0.29841625865325566,
+            -0.573259934444237,
+            -0.7630994588730765
+          ]
+        }
+      },
+      {
+        "nodeIndex": 23,
+        "name": "Foot.L",
+        "restPosition": [
+          -0.18500013999796314,
+          0.14999980231719384,
+          -1.5532974536117128e-7
+        ],
+        "position": [
+          -0.21662239116033916,
+          0.28750051675485727,
+          -0.4198362317255595
+        ],
+        "displacement": [
+          -0.03162225116237602,
+          0.13750071443766343,
+          -0.41983607639581416
+        ],
+        "restAxes": {
+          "x": [
+            0.9889885312042214,
+            -0.14157630882651065,
+            -0.04310259766623738
+          ],
+          "y": [
+            -0.04310425802767795,
+            -0.5541846630601188,
+            0.8312769587621359
+          ],
+          "z": [
+            -0.14157566370544555,
+            -0.8202653032334125,
+            -0.5541851349122966
+          ]
+        },
+        "axes": {
+          "x": [
+            0.9823098174245399,
+            -0.17186236589512047,
+            -0.07436901088692185
+          ],
+          "y": [
+            -0.1445947195372418,
+            -0.9484670378248307,
+            0.2819621344112325
+          ],
+          "z": [
+            -0.11899494009270112,
+            -0.2662204922433413,
+            -0.9565389975019563
+          ]
+        }
+      },
+      {
+        "nodeIndex": 16,
+        "name": "Hand.R",
+        "restPosition": [
+          0.26799993630557817,
+          0.8050000849975127,
+          0.08500000964282406
+        ],
+        "position": [
+          0.28369988084302333,
+          0.9026605856972862,
+          -0.29509909126681433
+        ],
+        "displacement": [
+          0.015699944537445165,
+          0.0976605006997735,
+          -0.3800991009096384
+        ],
+        "restAxes": {
+          "x": [
+            0.9969345904456317,
+            -0.05875335717350218,
+            -0.05166686940239051
+          ],
+          "y": [
+            -0.051666730028915586,
+            -0.9902760062243839,
+            0.129166483672828
+          ],
+          "z": [
+            -0.058753382841508064,
+            -0.1261011381498718,
+            -0.9902759933281157
+          ]
+        },
+        "axes": {
+          "x": [
+            0.9914735120501607,
+            0.05334355869841312,
+            -0.1188896111874755
+          ],
+          "y": [
+            -0.04350123898480975,
+            -0.7245359181415625,
+            -0.6878628827968184
+          ],
+          "z": [
+            -0.12283287672850078,
+            0.6871696849168558,
+            -0.7160376446290166
+          ]
+        }
+      },
+      {
+        "nodeIndex": 7,
+        "name": "Hand.L",
+        "restPosition": [
+          -0.3000000603759412,
+          0.8050001662249928,
+          0.07999995520387929
+        ],
+        "position": [
+          -0.2498484695305036,
+          0.846508345591366,
+          0.23742478029971253
+        ],
+        "displacement": [
+          0.05015159084543758,
+          0.04150817936637319,
+          0.15742482509583325
+        ],
+        "restAxes": {
+          "x": [
+            0.9988552154979762,
+            0.03577420892801162,
+            0.03175632925995413
+          ],
+          "y": [
+            0.03175616025570428,
+            -0.9923760784454602,
+            0.11908511752114069
+          ],
+          "z": [
+            0.03577435608151747,
+            -0.1179404110652999,
+            -0.9923760652518282
+          ]
+        },
+        "axes": {
+          "x": [
+            0.9942233033990003,
+            0.09067577625220019,
+            -0.057427576820205176
+          ],
+          "y": [
+            0.10039081304826261,
+            -0.9749067998142453,
+            0.19869176211271483
+          ],
+          "z": [
+            -0.03797008716659387,
+            -0.20330919440798498,
+            -0.9783780680032325
+          ]
+        }
+      }
+    ],
+    "skinContinuity": {
+      "weightTolerance": 0.0001,
+      "poseEvaluated": true,
+      "meshes": [
+        {
+          "meshNodeIndex": 32,
+          "meshIndex": 0,
+          "skinIndex": 0,
+          "vertexCount": 12401,
+          "positionTolerance": 0.000002112458924219899,
+          "separationTolerance": 0.000021124589902954616,
+          "candidatePairCount": 6207,
+          "weightMismatchPairCount": 1199,
+          "sourceSeparatedPairCount": 0,
+          "maxWeightL1Difference": 2,
+          "maxSourceSeparation": 9.011433218957535e-7,
+          "posedSeparatedPairCount": 539,
+          "maxPosedSeparation": 0.6754024103462288
+        }
+      ],
+      "samples": [
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:1,-1,0:11,26",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 10328,
+              "position": [
+                0.20674799382686615,
+                0.685126006603241,
+                0.17390096187591553
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 22,
+                  "weight": 0.20299093576513927
+                },
+                {
+                  "nodeIndex": 23,
+                  "weight": 0.09615717154858389
+                },
+                {
+                  "nodeIndex": 26,
+                  "weight": 0.42406541425038435
+                },
+                {
+                  "nodeIndex": 27,
+                  "weight": 0.27678647843589244
+                }
+              ],
+              "sourcePosition": [
+                0.20674852086110182,
+                0.6851261070844421,
+                0.17390123042138939
+              ],
+              "posedPosition": [
+                0.1821753975553816,
+                0.6695146819554969,
+                0.33812129835953625
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 10327,
+              "position": [
+                0.20674799382686615,
+                0.685126006603241,
+                0.17390096187591553
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 11,
+                  "weight": 0.25724706053733826
+                },
+                {
+                  "nodeIndex": 12,
+                  "weight": 0.2535497844219208
+                },
+                {
+                  "nodeIndex": 13,
+                  "weight": 0.248434379696846
+                },
+                {
+                  "nodeIndex": 14,
+                  "weight": 0.24076877534389496
+                }
+              ],
+              "sourcePosition": [
+                0.20674790433621074,
+                0.68512614929174,
+                0.17390094892860902
+              ],
+              "posedPosition": [
+                0.22829894834210984,
+                0.7552770518498894,
+                -0.33022430825011084
+              ]
+            }
+          ],
+          "weightL1Difference": 2,
+          "sourceSeparation": 6.790600729808002e-7,
+          "posedSeparation": 0.6754024103462288
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:0,-1,-1:20,26",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 1374,
+              "position": [
+                0.0991080030798912,
+                0.9932870268821716,
+                -0.26391708850860596
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 20,
+                  "weight": 1
+                }
+              ],
+              "sourcePosition": [
+                0.0991080030798912,
+                0.9932870268821716,
+                -0.26391708850860596
+              ],
+              "posedPosition": [
+                0.0991080030798912,
+                0.9932870268821716,
+                -0.26391708850860596
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 1375,
+              "position": [
+                0.0991080030798912,
+                0.9932870268821716,
+                -0.26391708850860596
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 22,
+                  "weight": 0.2619310060431213
+                },
+                {
+                  "nodeIndex": 23,
+                  "weight": 0.2068858326507484
+                },
+                {
+                  "nodeIndex": 26,
+                  "weight": 0.2994913205428618
+                },
+                {
+                  "nodeIndex": 27,
+                  "weight": 0.2316918407632685
+                }
+              ],
+              "sourcePosition": [
+                0.0991072502875364,
+                0.9932870393305803,
+                -0.2639172447566143
+              ],
+              "posedPosition": [
+                0.08777958288605847,
+                1.109499798240916,
+                0.033685688844225084
+              ]
+            }
+          ],
+          "weightL1Difference": 1.9999999999999998,
+          "sourceSeparation": 7.689374047607796e-7,
+          "posedSeparation": 0.31968915280172794
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:0,-1,-1:26,30",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 536,
+              "position": [
+                0.0940999984741211,
+                0.9793650507926941,
+                -0.2490110695362091
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 22,
+                  "weight": 0.27170198750939983
+                },
+                {
+                  "nodeIndex": 23,
+                  "weight": 0.2123149303746979
+                },
+                {
+                  "nodeIndex": 26,
+                  "weight": 0.29094320102120635
+                },
+                {
+                  "nodeIndex": 27,
+                  "weight": 0.22503988109469591
+                }
+              ],
+              "sourcePosition": [
+                0.0940993139301801,
+                0.9793650658830736,
+                -0.2490112394903138
+              ],
+              "posedPosition": [
+                0.08328129420825428,
+                1.089833362115345,
+                0.03714506691676175
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 533,
+              "position": [
+                0.0940999984741211,
+                0.9793650507926941,
+                -0.2490110695362091
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 19,
+                  "weight": 0.1249668300151825
+                },
+                {
+                  "nodeIndex": 20,
+                  "weight": 0.22467437386512756
+                },
+                {
+                  "nodeIndex": 21,
+                  "weight": 0.2896781265735626
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.3606806695461273
+                }
+              ],
+              "sourcePosition": [
+                0.09409999801766032,
+                0.9793650573422132,
+                -0.24901107286783936
+              ],
+              "posedPosition": [
+                0.09409999801766032,
+                0.9793650573422132,
+                -0.24901107286783936
+              ]
+            }
+          ],
+          "weightL1Difference": 2,
+          "sourceSeparation": 7.041389606328327e-7,
+          "posedSeparation": 0.306929351884093
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:0,-1,-1:20,22",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 1577,
+              "position": [
+                -0.25980499386787415,
+                1.010679006576538,
+                -0.25419408082962036
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 20,
+                  "weight": 1
+                }
+              ],
+              "sourcePosition": [
+                -0.25980499386787415,
+                1.010679006576538,
+                -0.25419408082962036
+              ],
+              "posedPosition": [
+                -0.25980499386787415,
+                1.010679006576538,
+                -0.25419408082962036
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 1578,
+              "position": [
+                -0.25980499386787415,
+                1.010679006576538,
+                -0.25419408082962036
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 22,
+                  "weight": 0.32796475291252136
+                },
+                {
+                  "nodeIndex": 23,
+                  "weight": 0.2533665895462036
+                },
+                {
+                  "nodeIndex": 26,
+                  "weight": 0.2306545078754425
+                },
+                {
+                  "nodeIndex": 27,
+                  "weight": 0.18801414966583252
+                }
+              ],
+              "sourcePosition": [
+                -0.2598053427802639,
+                1.0106790374431291,
+                -0.25419486302042027
+              ],
+              "posedPosition": [
+                -0.26241076925233003,
+                1.1266693863893686,
+                0.021618181094071567
+              ]
+            }
+          ],
+          "weightL1Difference": 2,
+          "sourceSeparation": 8.570385345081101e-7,
+          "posedSeparation": 0.29922059103935705
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:1,-1,-1:20,26",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 1422,
+              "position": [
+                0.2707130014896393,
+                1.013031005859375,
+                -0.24969106912612915
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 20,
+                  "weight": 1
+                }
+              ],
+              "sourcePosition": [
+                0.2707130014896393,
+                1.013031005859375,
+                -0.24969106912612915
+              ],
+              "posedPosition": [
+                0.2707130014896393,
+                1.013031005859375,
+                -0.24969106912612915
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 1424,
+              "position": [
+                0.2707130014896393,
+                1.013031005859375,
+                -0.24969106912612915
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 22,
+                  "weight": 0.19989915192878605
+                },
+                {
+                  "nodeIndex": 26,
+                  "weight": 0.2892944895256691
+                },
+                {
+                  "nodeIndex": 27,
+                  "weight": 0.22328051751252134
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.28752584103302353
+                }
+              ],
+              "sourcePosition": [
+                0.270712178442482,
+                1.0130310056309089,
+                -0.24969070217570835
+              ],
+              "posedPosition": [
+                0.25308413732797364,
+                1.0985572347143666,
+                -0.007336403686910992
+              ]
+            }
+          ],
+          "weightL1Difference": 2,
+          "sourceSeparation": 9.011433218957535e-7,
+          "posedSeparation": 0.2576068642989589
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:1,-1,0:26,30",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 8623,
+              "position": [
+                0.13903099298477173,
+                0.9788150191307068,
+                0.15153191983699799
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 19,
+                  "weight": 0.18467073531921296
+                },
+                {
+                  "nodeIndex": 20,
+                  "weight": 0.20624472461672277
+                },
+                {
+                  "nodeIndex": 21,
+                  "weight": 0.2704442578289355
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.33864028223512876
+                }
+              ],
+              "sourcePosition": [
+                0.13903100086193435,
+                0.978815026764025,
+                0.15153191688181736
+              ],
+              "posedPosition": [
+                0.13903100086193437,
+                0.9788150267640249,
+                0.15153191688181736
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 8624,
+              "position": [
+                0.13903099298477173,
+                0.9788150191307068,
+                0.15153191983699799
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 22,
+                  "weight": 0.24677732954587533
+                },
+                {
+                  "nodeIndex": 23,
+                  "weight": 0.1933262078959675
+                },
+                {
+                  "nodeIndex": 26,
+                  "weight": 0.32016295671705836
+                },
+                {
+                  "nodeIndex": 27,
+                  "weight": 0.23973350584109882
+                }
+              ],
+              "sourcePosition": [
+                0.1390313188054412,
+                0.9788151324071462,
+                0.15153209538942802
+              ],
+              "posedPosition": [
+                0.11510147803050526,
+                0.91386305438713,
+                0.3958701647136759
+              ]
+            }
+          ],
+          "weightL1Difference": 1.9999999999999998,
+          "sourceSeparation": 3.796228519000729e-7,
+          "posedSeparation": 0.2539538543360418
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:1,-1,-1:30,30",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 492,
+              "position": [
+                0.2652609944343567,
+                0.9995290040969849,
+                -0.24250707030296326
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 19,
+                  "weight": 0.19128753309789798
+                },
+                {
+                  "nodeIndex": 20,
+                  "weight": 0.2088752382341595
+                },
+                {
+                  "nodeIndex": 21,
+                  "weight": 0.2679576078088874
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.33187962085905515
+                }
+              ],
+              "sourcePosition": [
+                0.26526099174922885,
+                0.999529017173586,
+                -0.2425070741314679
+              ],
+              "posedPosition": [
+                0.26526099174922885,
+                0.999529017173586,
+                -0.2425070741314679
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 493,
+              "position": [
+                0.2652609944343567,
+                0.9995290040969849,
+                -0.24250707030296326
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 22,
+                  "weight": 0.19930889306392946
+                },
+                {
+                  "nodeIndex": 26,
+                  "weight": 0.28844235206968644
+                },
+                {
+                  "nodeIndex": 27,
+                  "weight": 0.22262143262092568
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.28962732224545845
+                }
+              ],
+              "sourcePosition": [
+                0.26526019687392244,
+                0.9995290051178973,
+                -0.24250672387097047
+              ],
+              "posedPosition": [
+                0.24773300669933063,
+                1.0837594321436586,
+                -0.00509822775356486
+              ]
+            }
+          ],
+          "weightL1Difference": 1.4207453555090832,
+          "sourceSeparation": 8.687085290444871e-7,
+          "posedSeparation": 0.2525172338760799
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:1,-1,-1:20,30",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 450,
+              "position": [
+                0.2501809895038605,
+                0.9962690472602844,
+                -0.24686408042907715
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 20,
+                  "weight": 1
+                }
+              ],
+              "sourcePosition": [
+                0.2501809895038605,
+                0.9962690472602844,
+                -0.24686408042907715
+              ],
+              "posedPosition": [
+                0.2501809895038605,
+                0.9962690472602844,
+                -0.24686408042907715
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 452,
+              "position": [
+                0.2501809895038605,
+                0.9962690472602844,
+                -0.24686408042907715
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 22,
+                  "weight": 0.19924238027271063
+                },
+                {
+                  "nodeIndex": 26,
+                  "weight": 0.28828098940430597
+                },
+                {
+                  "nodeIndex": 27,
+                  "weight": 0.22249327268461477
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.28998335763836863
+                }
+              ],
+              "sourcePosition": [
+                0.25018018733674985,
+                0.9962690494156902,
+                -0.24686377940985754
+              ],
+              "posedPosition": [
+                0.23271731580832244,
+                1.0819033382331888,
+                -0.01016146104907966
+              ]
+            }
+          ],
+          "weightL1Difference": 1.9999999999999998,
+          "sourceSeparation": 8.567901083199201e-7,
+          "posedSeparation": 0.25232190097319784
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:0,-1,0:26,30",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 4493,
+              "position": [
+                0.02775299921631813,
+                0.9876970052719116,
+                0.19681993126869202
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 19,
+                  "weight": 0.1391216516494751
+                },
+                {
+                  "nodeIndex": 20,
+                  "weight": 0.21862927079200745
+                },
+                {
+                  "nodeIndex": 21,
+                  "weight": 0.28597915172576904
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.3562699258327484
+                }
+              ],
+              "sourcePosition": [
+                0.0277530067236261,
+                0.9876970092688155,
+                0.19681992858276695
+              ],
+              "posedPosition": [
+                0.0277530067236261,
+                0.9876970092688155,
+                0.19681992858276695
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 4494,
+              "position": [
+                0.02775299921631813,
+                0.9876970052719116,
+                0.19681993126869202
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 22,
+                  "weight": 0.2772216796875
+                },
+                {
+                  "nodeIndex": 23,
+                  "weight": 0.2128625363111496
+                },
+                {
+                  "nodeIndex": 26,
+                  "weight": 0.2893865704536438
+                },
+                {
+                  "nodeIndex": 27,
+                  "weight": 0.2205292135477066
+                }
+              ],
+              "sourcePosition": [
+                0.02775344636516317,
+                0.9876971314837663,
+                0.19681984361587507
+              ],
+              "posedPosition": [
+                0.0035000722061994997,
+                0.8935722230317478,
+                0.42391793520875076
+              ]
+            }
+          ],
+          "weightL1Difference": 2,
+          "sourceSeparation": 4.6415573680945405e-7,
+          "posedSeparation": 0.24702466441708948
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:0,-1,0:22,30",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 4368,
+              "position": [
+                -0.06884200125932693,
+                0.9989340305328369,
+                0.1956479251384735
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 22,
+                  "weight": 0.2975647107129587
+                },
+                {
+                  "nodeIndex": 23,
+                  "weight": 0.22647606989031926
+                },
+                {
+                  "nodeIndex": 26,
+                  "weight": 0.2681666274641957
+                },
+                {
+                  "nodeIndex": 27,
+                  "weight": 0.20779259193252636
+                }
+              ],
+              "sourcePosition": [
+                -0.06884155223278454,
+                0.9989341553438474,
+                0.19564764109312732
+              ],
+              "posedPosition": [
+                -0.09232278980577839,
+                0.8997916880113457,
+                0.4169710585003715
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 4367,
+              "position": [
+                -0.06884200125932693,
+                0.9989340305328369,
+                0.1956479251384735
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 10,
+                  "weight": 0.17986796528297713
+                },
+                {
+                  "nodeIndex": 20,
+                  "weight": 0.2087259559523172
+                },
+                {
+                  "nodeIndex": 21,
+                  "weight": 0.2725322205941048
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.33887385817060084
+                }
+              ],
+              "sourcePosition": [
+                -0.06884201037945366,
+                0.9989340363908124,
+                0.19564792193733574
+              ],
+              "posedPosition": [
+                -0.06884201037945364,
+                0.9989340363908124,
+                0.19564792193733574
+              ]
+            }
+          ],
+          "weightL1Difference": 1.9999999999999998,
+          "sourceSeparation": 5.50383197763412e-7,
+          "posedSeparation": 0.2436482772825686
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:0,-1,-1:20,30",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 1428,
+              "position": [
+                -0.06516700237989426,
+                0.9912469983100891,
+                -0.2636200785636902
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 10,
+                  "weight": 0.0857860054272561
+                },
+                {
+                  "nodeIndex": 20,
+                  "weight": 0.6097894770699112
+                },
+                {
+                  "nodeIndex": 21,
+                  "weight": 0.13571993703276058
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.16870458047007217
+                }
+              ],
+              "sourcePosition": [
+                -0.065167001987338,
+                0.9912470025998006,
+                -0.2636200809781463
+              ],
+              "posedPosition": [
+                -0.065167001987338,
+                0.9912470025998006,
+                -0.2636200809781463
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 1430,
+              "position": [
+                -0.06516700237989426,
+                0.9912469983100891,
+                -0.2636200785636902
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 22,
+                  "weight": 0.23676814491701342
+                },
+                {
+                  "nodeIndex": 26,
+                  "weight": 0.26245257649500037
+                },
+                {
+                  "nodeIndex": 27,
+                  "weight": 0.203379842689333
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.2973994358986532
+                }
+              ],
+              "sourcePosition": [
+                -0.06516763050276184,
+                0.9912470468985048,
+                -0.2636205979615766
+              ],
+              "posedPosition": [
+                -0.07917690557038602,
+                1.0797573572876131,
+                -0.0373606685536109
+              ]
+            }
+          ],
+          "weightL1Difference": 1.6625908390598556,
+          "sourceSeparation": 8.150250796047446e-7,
+          "posedSeparation": 0.24335916254800166
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:0,-1,-1:30,30",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 1303,
+              "position": [
+                -0.054016001522541046,
+                0.9805790185928345,
+                -0.2531200647354126
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 10,
+                  "weight": 0.15562020242214203
+                },
+                {
+                  "nodeIndex": 20,
+                  "weight": 0.21698661148548126
+                },
+                {
+                  "nodeIndex": 21,
+                  "weight": 0.2795379161834717
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.34785526990890503
+                }
+              ],
+              "sourcePosition": [
+                -0.05401600122119672,
+                0.9805790261692353,
+                -0.25312006913908836
+              ],
+              "posedPosition": [
+                -0.05401600122119672,
+                0.9805790261692353,
+                -0.25312006913908836
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 1304,
+              "position": [
+                -0.054016001522541046,
+                0.9805790185928345,
+                -0.2531200647354126
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 22,
+                  "weight": 0.2357824742794037
+                },
+                {
+                  "nodeIndex": 26,
+                  "weight": 0.2629148066043854
+                },
+                {
+                  "nodeIndex": 27,
+                  "weight": 0.20365282893180847
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.29764989018440247
+                }
+              ],
+              "sourcePosition": [
+                -0.05401660943788897,
+                0.9805790668083403,
+                -0.253120559057841
+              ],
+              "posedPosition": [
+                -0.06816395033107525,
+                1.0668255855048985,
+                -0.030599483346591544
+              ]
+            }
+          ],
+          "weightL1Difference": 1.404700219631195,
+          "sourceSeparation": 7.820482502703138e-7,
+          "posedSeparation": 0.23906912088910962
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:1,-1,-1:11,30",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 8888,
+              "position": [
+                0.2711620032787323,
+                0.9803889989852905,
+                -0.0014950740151107311
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 11,
+                  "weight": 0.25300111989675284
+                },
+                {
+                  "nodeIndex": 12,
+                  "weight": 0.25164973360822
+                },
+                {
+                  "nodeIndex": 13,
+                  "weight": 0.24958890304581965
+                },
+                {
+                  "nodeIndex": 14,
+                  "weight": 0.2457602434492075
+                }
+              ],
+              "sourcePosition": [
+                0.27116190662239514,
+                0.9803891410481556,
+                -0.0014951066577837137
+              ],
+              "posedPosition": [
+                0.2813062012336584,
+                1.0801037496782175,
+                -0.21287425987251346
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 8889,
+              "position": [
+                0.2711620032787323,
+                0.9803889989852905,
+                -0.0014950740151107311
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 19,
+                  "weight": 0.19317568838596344
+                },
+                {
+                  "nodeIndex": 20,
+                  "weight": 0.20741070806980133
+                },
+                {
+                  "nodeIndex": 21,
+                  "weight": 0.2676866054534912
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.331726998090744
+                }
+              ],
+              "sourcePosition": [
+                0.2711620064289738,
+                0.9803890105643555,
+                -0.0014950767851892122
+              ],
+              "posedPosition": [
+                0.2711620064289738,
+                0.9803890105643555,
+                -0.0014950767851892122
+              ]
+            }
+          ],
+          "weightL1Difference": 2,
+          "sourceSeparation": 1.669722945155853e-7,
+          "posedSeparation": 0.23393822459667749
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:1,-1,0:11,30",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 8884,
+              "position": [
+                0.17546500265598297,
+                0.9900580048561096,
+                0.08050692826509476
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 19,
+                  "weight": 0.18717671651874904
+                },
+                {
+                  "nodeIndex": 20,
+                  "weight": 0.20724099565683313
+                },
+                {
+                  "nodeIndex": 21,
+                  "weight": 0.2696108479855828
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.335971439838835
+                }
+              ],
+              "sourcePosition": [
+                0.17546500848565527,
+                0.9900580137307012,
+                0.08050692522734976
+              ],
+              "posedPosition": [
+                0.17546500848565527,
+                0.9900580137307012,
+                0.08050692522734976
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 8883,
+              "position": [
+                0.17546500265598297,
+                0.9900580048561096,
+                0.08050692826509476
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 11,
+                  "weight": 0.25625020265579224
+                },
+                {
+                  "nodeIndex": 12,
+                  "weight": 0.252691388130188
+                },
+                {
+                  "nodeIndex": 13,
+                  "weight": 0.24845647811889648
+                },
+                {
+                  "nodeIndex": 14,
+                  "weight": 0.2426019310951233
+                }
+              ],
+              "sourcePosition": [
+                0.17546492274436748,
+                0.9900581451646706,
+                0.08050690600275455
+              ],
+              "posedPosition": [
+                0.1911265332594622,
+                1.017663532410232,
+                -0.15006839099219926
+              ]
+            }
+          ],
+          "weightL1Difference": 2,
+          "sourceSeparation": 1.5810136558143144e-7,
+          "posedSeparation": 0.23274948865583256
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:0,-2,0:22,30",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 4681,
+              "position": [
+                -0.24076500535011292,
+                0.4506779909133911,
+                0.06791796535253525
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 10,
+                  "weight": 0.16065726934884086
+                },
+                {
+                  "nodeIndex": 20,
+                  "weight": 0.18307718361799144
+                },
+                {
+                  "nodeIndex": 21,
+                  "weight": 0.2703309614907062
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.3859345855424615
+                }
+              ],
+              "sourcePosition": [
+                -0.24076501534936887,
+                0.4506780009170722,
+                0.06791796344614043
+              ],
+              "posedPosition": [
+                -0.24076501534936884,
+                0.4506780009170722,
+                0.06791796344614043
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 4682,
+              "position": [
+                -0.24076500535011292,
+                0.4506779909133911,
+                0.06791796535253525
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 22,
+                  "weight": 0.512625515460968
+                },
+                {
+                  "nodeIndex": 23,
+                  "weight": 0.23151443898677826
+                },
+                {
+                  "nodeIndex": 24,
+                  "weight": 0.08142933249473572
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.174430713057518
+                }
+              ],
+              "sourcePosition": [
+                -0.2407651245689992,
+                0.45067789580693174,
+                0.06791800241834853
+              ],
+              "posedPosition": [
+                -0.26243913553701115,
+                0.47537340727834804,
+                -0.135409451733769
+              ]
+            }
+          ],
+          "weightL1Difference": 1.651138573884964,
+          "sourceSeparation": 1.5651166821523544e-7,
+          "posedSeparation": 0.20596521149213565
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:1,-1,0:30,30",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 483,
+              "position": [
+                0.14153599739074707,
+                0.9726970195770264,
+                0.06022292375564575
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 19,
+                  "weight": 0.18466147230084323
+                },
+                {
+                  "nodeIndex": 20,
+                  "weight": 0.20662119368847628
+                },
+                {
+                  "nodeIndex": 21,
+                  "weight": 0.2701918104233798
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.33852552358730065
+                }
+              ],
+              "sourcePosition": [
+                0.14153600326086652,
+                0.9726970279204132,
+                0.06022292044702913
+              ],
+              "posedPosition": [
+                0.14153600326086654,
+                0.9726970279204131,
+                0.06022292044702912
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 484,
+              "position": [
+                0.14153599739074707,
+                0.9726970195770264,
+                0.06022292375564575
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 22,
+                  "weight": 0.21280971486582928
+                },
+                {
+                  "nodeIndex": 26,
+                  "weight": 0.28357413833698836
+                },
+                {
+                  "nodeIndex": 27,
+                  "weight": 0.20892583145090687
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.2946903153462755
+                }
+              ],
+              "sourcePosition": [
+                0.14153608623890784,
+                0.9726971104067001,
+                0.06022305547071351
+              ],
+              "posedPosition": [
+                0.12377954442231315,
+                0.9728579096446107,
+                0.2641461151049828
+              ]
+            }
+          ],
+          "weightL1Difference": 1.410619369307449,
+          "sourceSeparation": 1.786637574168628e-7,
+          "posedSeparation": 0.20469486323041935
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:0,-1,0:30,30",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 7600,
+              "position": [
+                0.06529299914836884,
+                1.0134800672531128,
+                0.19395692646503448
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 19,
+                  "weight": 0.1848528114684345
+                },
+                {
+                  "nodeIndex": 20,
+                  "weight": 0.21012066617787878
+                },
+                {
+                  "nodeIndex": 21,
+                  "weight": 0.2712278704528193
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.3337986519008674
+                }
+              ],
+              "sourcePosition": [
+                0.06529300833942425,
+                1.0134800731819635,
+                0.1939569231323568
+              ],
+              "posedPosition": [
+                0.06529300833942424,
+                1.0134800731819635,
+                0.1939569231323568
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 7599,
+              "position": [
+                0.06529299914836884,
+                1.0134800672531128,
+                0.19395692646503448
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 22,
+                  "weight": 0.2358438898371491
+                },
+                {
+                  "nodeIndex": 26,
+                  "weight": 0.2646712581911308
+                },
+                {
+                  "nodeIndex": 27,
+                  "weight": 0.20306079974589347
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.29642405222582663
+                }
+              ],
+              "sourcePosition": [
+                0.06529344082361856,
+                1.0134802005025165,
+                0.19395694499837515
+              ],
+              "posedPosition": [
+                0.04709181198045337,
+                0.9686699123257869,
+                0.3928152324311511
+              ]
+            }
+          ],
+          "weightL1Difference": 1.4071518955483469,
+          "sourceSeparation": 4.5136595385051116e-7,
+          "posedSeparation": 0.20465546961180678
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:1,0,0:11,30",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 9256,
+              "position": [
+                0.16075000166893005,
+                1.0318440198898315,
+                0.07898392528295517
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 19,
+                  "weight": 0.18871578855389043
+                },
+                {
+                  "nodeIndex": 20,
+                  "weight": 0.20880763543855602
+                },
+                {
+                  "nodeIndex": 21,
+                  "weight": 0.2695114950762912
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.33296508093126237
+                }
+              ],
+              "sourcePosition": [
+                0.16075000713896928,
+                1.0318440284626713,
+                0.07898392207587612
+              ],
+              "posedPosition": [
+                0.16075000713896928,
+                1.0318440284626713,
+                0.07898392207587612
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 9255,
+              "position": [
+                0.16075000166893005,
+                1.0318440198898315,
+                0.07898392528295517
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 11,
+                  "weight": 0.2566579580307007
+                },
+                {
+                  "nodeIndex": 12,
+                  "weight": 0.2527759075164795
+                },
+                {
+                  "nodeIndex": 13,
+                  "weight": 0.24828417599201202
+                },
+                {
+                  "nodeIndex": 14,
+                  "weight": 0.2422819584608078
+                }
+              ],
+              "sourcePosition": [
+                0.1607499251767384,
+                1.0318441596885004,
+                0.07898390301511168
+              ],
+              "posedPosition": [
+                0.1763569500447022,
+                1.0443365838608174,
+                -0.11789185235674834
+              ]
+            }
+          ],
+          "weightL1Difference": 2,
+          "sourceSeparation": 1.558888650755282e-7,
+          "posedSeparation": 0.19788812790484475
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:1,0,-1:11,30",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 10042,
+              "position": [
+                0.30149000883102417,
+                1.029147982597351,
+                -0.0047340779565274715
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 19,
+                  "weight": 0.19541898369789124
+                },
+                {
+                  "nodeIndex": 20,
+                  "weight": 0.20866581797599792
+                },
+                {
+                  "nodeIndex": 21,
+                  "weight": 0.2672266662120819
+                },
+                {
+                  "nodeIndex": 30,
+                  "weight": 0.32868853211402893
+                }
+              ],
+              "sourcePosition": [
+                0.30149001095811256,
+                1.0291479947640547,
+                -0.004734080582707944
+              ],
+              "posedPosition": [
+                0.30149001095811256,
+                1.0291479947640547,
+                -0.004734080582707944
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 10041,
+              "position": [
+                0.30149000883102417,
+                1.029147982597351,
+                -0.0047340779565274715
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 11,
+                  "weight": 0.2517820038166941
+                },
+                {
+                  "nodeIndex": 12,
+                  "weight": 0.2512322999720618
+                },
+                {
+                  "nodeIndex": 13,
+                  "weight": 0.25000253692273106
+                },
+                {
+                  "nodeIndex": 14,
+                  "weight": 0.24698315928851305
+                }
+              ],
+              "sourcePosition": [
+                0.30148991426287647,
+                1.0291481252132335,
+                -0.004734114177429106
+              ],
+              "posedPosition": [
+                0.3113759855641409,
+                1.1147498041571728,
+                -0.1781874199020143
+              ]
+            }
+          ],
+          "weightL1Difference": 1.9999999999999998,
+          "sourceSeparation": 1.6581785857137224e-7,
+          "posedSeparation": 0.193678762868584
+        },
+        {
+          "meshNodeIndex": 32,
+          "regionId": "32:0,-1,-1:2,22",
+          "vertices": [
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 2967,
+              "position": [
+                -0.23004400730133057,
+                0.6213610172271729,
+                -0.005130046978592873
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 22,
+                  "weight": 0.4319766727687666
+                },
+                {
+                  "nodeIndex": 23,
+                  "weight": 0.26622372667324745
+                },
+                {
+                  "nodeIndex": 26,
+                  "weight": 0.18255384130363284
+                },
+                {
+                  "nodeIndex": 27,
+                  "weight": 0.11924575925435305
+                }
+              ],
+              "sourcePosition": [
+                -0.23004396671957805,
+                0.6213610166493468,
+                -0.00513064758752916
+              ],
+              "posedPosition": [
+                -0.24670712072363873,
+                0.6689714534117508,
+                -0.005594987256782938
+              ]
+            },
+            {
+              "primitiveIndex": 0,
+              "vertexIndex": 2966,
+              "position": [
+                -0.23004400730133057,
+                0.6213610172271729,
+                -0.005130046978592873
+              ],
+              "weights": [
+                {
+                  "nodeIndex": 2,
+                  "weight": 0.2571562000671446
+                },
+                {
+                  "nodeIndex": 3,
+                  "weight": 0.2532377016629843
+                },
+                {
+                  "nodeIndex": 4,
+                  "weight": 0.24823827312246502
+                },
+                {
+                  "nodeIndex": 5,
+                  "weight": 0.241367825147406
+                }
+              ],
+              "sourcePosition": [
+                -0.23004397873214427,
+                0.621361172215854,
+                -0.005130118015341364
+              ],
+              "posedPosition": [
+                -0.17622026757480175,
+                0.6599671927230011,
+                0.16228791246015414
+              ]
+            }
+          ],
+          "weightL1Difference": 2,
+          "sourceSeparation": 5.52079651836779e-7,
+          "posedSeparation": 0.1823023345839099
+        }
+      ],
+      "samplesTruncated": true,
+      "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+    },
+    "rigging": {
+      "status": "bound",
+      "skinCount": 1,
+      "jointCount": 32,
+      "activeSkinCount": 1,
+      "issues": []
+    },
+    "sampledSha256": "3499f36f9cc0eaf93419ca0fe0fd5c9396a1d8b159c0fcdc5cf5a9cc4e5758a8",
+    "animations": [],
+    "warnings": [],
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ],
+    "renderOptions": {
+      "views": [
+        "+Z",
+        "+X",
+        "-Z"
+      ]
+    },
+    "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-5tbvTV/0-mesh.png",
+        "skeleton": ".animation-inspections/check-5tbvTV/0-skeleton.png"
+      }
+    ]
+  }
+}

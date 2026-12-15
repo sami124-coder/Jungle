@@ -1,0 +1,1497 @@
+{
+  "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/blender/rigged4.glb",
+  "sourceSha256": "8fdfa6f6d8c332e79e0a17d941e6a4c7ca7523cc396bacb9fef466cd7e9d291a",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "Gear.L"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "Gear.R"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "Sword"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "Backpack"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "Head"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "Neck"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "Finger1.L"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "Finger2.L"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "Finger3.L"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "Finger4.L"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "Finger5.L"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "Hand.L"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "LowerArm.L"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "UpperArm.L"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "Shoulder.L"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "Finger1.R"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "Finger2.R"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "Finger3.R"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "Finger4.R"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "Finger5.R"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "Hand.R"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "LowerArm.R"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "UpperArm.R"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "Shoulder.R"
+    },
+    {
+      "nodeIndex": 24,
+      "name": "Chest"
+    },
+    {
+      "nodeIndex": 25,
+      "name": "Spine"
+    },
+    {
+      "nodeIndex": 26,
+      "name": "Toe.L"
+    },
+    {
+      "nodeIndex": 27,
+      "name": "Foot.L"
+    },
+    {
+      "nodeIndex": 28,
+      "name": "LowerLeg.L"
+    },
+    {
+      "nodeIndex": 29,
+      "name": "UpperLeg.L"
+    },
+    {
+      "nodeIndex": 30,
+      "name": "Toe.R"
+    },
+    {
+      "nodeIndex": 31,
+      "name": "Foot.R"
+    },
+    {
+      "nodeIndex": 32,
+      "name": "LowerLeg.R"
+    },
+    {
+      "nodeIndex": 33,
+      "name": "UpperLeg.R"
+    },
+    {
+      "nodeIndex": 34,
+      "name": "Hips"
+    },
+    {
+      "nodeIndex": 35,
+      "name": "Root"
+    },
+    {
+      "nodeIndex": 36,
+      "name": "model"
+    },
+    {
+      "nodeIndex": 37,
+      "name": "AdventurerRig"
+    }
+  ],
+  "rigging": {
+    "status": "bound",
+    "skinCount": 1,
+    "jointCount": 36,
+    "activeSkinCount": 1,
+    "issues": []
+  },
+  "animationSource": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/topology/animation.js",
+  "animationSourceSha256": "9819a53e3a91592c0e7e4ff9d36f99e262e9482d9b14e48fa18a9c0e7df50bea",
+  "sampledSha256": "719e218a7367e94b74b8bc94adb6da617f71c309ecf8ef45f6c61566b242e26c",
+  "animations": [
+    {
+      "animationIndex": 0,
+      "animationName": "Idle",
+      "duration": 4,
+      "channels": [
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 25,
+          "nodeName": "Spine",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 24,
+          "nodeName": "Chest",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "Gear.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "Gear.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "Sword",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "Neck",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "Head",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 14,
+          "nodeName": "Shoulder.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 13,
+          "nodeName": "UpperArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 12,
+          "nodeName": "LowerArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "Hand.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 23,
+          "nodeName": "Shoulder.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 22,
+          "nodeName": "UpperArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "LowerArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "Hand.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 29,
+          "nodeName": "UpperLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "LowerLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 27,
+          "nodeName": "Foot.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 26,
+          "nodeName": "Toe.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 33,
+          "nodeName": "UpperLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 32,
+          "nodeName": "LowerLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 31,
+          "nodeName": "Foot.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 30,
+          "nodeName": "Toe.R",
+          "path": "rotation"
+        }
+      ],
+      "name": "Idle"
+    },
+    {
+      "animationIndex": 1,
+      "animationName": "Walk",
+      "duration": 1,
+      "channels": [
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 25,
+          "nodeName": "Spine",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 24,
+          "nodeName": "Chest",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "Gear.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "Gear.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "Sword",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "Neck",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "Head",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 14,
+          "nodeName": "Shoulder.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 13,
+          "nodeName": "UpperArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 12,
+          "nodeName": "LowerArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "Hand.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 23,
+          "nodeName": "Shoulder.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 22,
+          "nodeName": "UpperArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "LowerArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "Hand.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 29,
+          "nodeName": "UpperLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "LowerLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 27,
+          "nodeName": "Foot.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 26,
+          "nodeName": "Toe.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 33,
+          "nodeName": "UpperLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 32,
+          "nodeName": "LowerLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 31,
+          "nodeName": "Foot.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 30,
+          "nodeName": "Toe.R",
+          "path": "rotation"
+        }
+      ],
+      "name": "Walk"
+    },
+    {
+      "animationIndex": 2,
+      "animationName": "Run",
+      "duration": 0.6200000047683716,
+      "channels": [
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 25,
+          "nodeName": "Spine",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 24,
+          "nodeName": "Chest",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "Gear.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "Gear.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "Sword",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "Neck",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "Head",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 14,
+          "nodeName": "Shoulder.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 13,
+          "nodeName": "UpperArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 12,
+          "nodeName": "LowerArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "Hand.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 23,
+          "nodeName": "Shoulder.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 22,
+          "nodeName": "UpperArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "LowerArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "Hand.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 29,
+          "nodeName": "UpperLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "LowerLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 27,
+          "nodeName": "Foot.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 26,
+          "nodeName": "Toe.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 33,
+          "nodeName": "UpperLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 32,
+          "nodeName": "LowerLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 31,
+          "nodeName": "Foot.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 30,
+          "nodeName": "Toe.R",
+          "path": "rotation"
+        }
+      ],
+      "name": "Run"
+    },
+    {
+      "animationIndex": 3,
+      "animationName": "Sprint",
+      "duration": 0.5,
+      "channels": [
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 25,
+          "nodeName": "Spine",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 24,
+          "nodeName": "Chest",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "Gear.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "Gear.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "Sword",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "Neck",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "Head",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 14,
+          "nodeName": "Shoulder.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 13,
+          "nodeName": "UpperArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 12,
+          "nodeName": "LowerArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "Hand.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 23,
+          "nodeName": "Shoulder.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 22,
+          "nodeName": "UpperArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "LowerArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "Hand.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 29,
+          "nodeName": "UpperLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "LowerLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 27,
+          "nodeName": "Foot.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 26,
+          "nodeName": "Toe.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 33,
+          "nodeName": "UpperLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 32,
+          "nodeName": "LowerLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 31,
+          "nodeName": "Foot.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 30,
+          "nodeName": "Toe.R",
+          "path": "rotation"
+        }
+      ],
+      "name": "Sprint"
+    },
+    {
+      "animationIndex": 4,
+      "animationName": "Jump",
+      "duration": 0.550000011920929,
+      "channels": [
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 25,
+          "nodeName": "Spine",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 24,
+          "nodeName": "Chest",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "Gear.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "Gear.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "Sword",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "Neck",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "Head",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 14,
+          "nodeName": "Shoulder.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 13,
+          "nodeName": "UpperArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 12,
+          "nodeName": "LowerArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "Hand.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 23,
+          "nodeName": "Shoulder.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 22,
+          "nodeName": "UpperArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "LowerArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "Hand.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 29,
+          "nodeName": "UpperLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "LowerLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 27,
+          "nodeName": "Foot.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 26,
+          "nodeName": "Toe.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 33,
+          "nodeName": "UpperLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 32,
+          "nodeName": "LowerLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 31,
+          "nodeName": "Foot.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 30,
+          "nodeName": "Toe.R",
+          "path": "rotation"
+        }
+      ],
+      "name": "Jump"
+    },
+    {
+      "animationIndex": 5,
+      "animationName": "Fall",
+      "duration": 0.800000011920929,
+      "channels": [
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 25,
+          "nodeName": "Spine",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 24,
+          "nodeName": "Chest",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "Gear.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "Gear.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "Sword",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "Neck",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "Head",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 14,
+          "nodeName": "Shoulder.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 13,
+          "nodeName": "UpperArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 12,
+          "nodeName": "LowerArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "Hand.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 23,
+          "nodeName": "Shoulder.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 22,
+          "nodeName": "UpperArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "LowerArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "Hand.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 29,
+          "nodeName": "UpperLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "LowerLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 27,
+          "nodeName": "Foot.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 26,
+          "nodeName": "Toe.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 33,
+          "nodeName": "UpperLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 32,
+          "nodeName": "LowerLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 31,
+          "nodeName": "Foot.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 30,
+          "nodeName": "Toe.R",
+          "path": "rotation"
+        }
+      ],
+      "name": "Fall"
+    },
+    {
+      "animationIndex": 6,
+      "animationName": "Land",
+      "duration": 0.5,
+      "channels": [
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 25,
+          "nodeName": "Spine",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 24,
+          "nodeName": "Chest",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "Gear.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "Gear.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "Sword",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "Neck",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "Head",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 14,
+          "nodeName": "Shoulder.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 13,
+          "nodeName": "UpperArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 12,
+          "nodeName": "LowerArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "Hand.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 23,
+          "nodeName": "Shoulder.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 22,
+          "nodeName": "UpperArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "LowerArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "Hand.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 29,
+          "nodeName": "UpperLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "LowerLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 27,
+          "nodeName": "Foot.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 26,
+          "nodeName": "Toe.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 33,
+          "nodeName": "UpperLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 32,
+          "nodeName": "LowerLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 31,
+          "nodeName": "Foot.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 30,
+          "nodeName": "Toe.R",
+          "path": "rotation"
+        }
+      ],
+      "name": "Land"
+    },
+    {
+      "animationIndex": 7,
+      "animationName": "TurnL",
+      "duration": 0.44999998807907104,
+      "channels": [
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 25,
+          "nodeName": "Spine",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 24,
+          "nodeName": "Chest",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "Gear.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "Gear.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "Sword",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "Neck",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "Head",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 14,
+          "nodeName": "Shoulder.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 13,
+          "nodeName": "UpperArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 12,
+          "nodeName": "LowerArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "Hand.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 23,
+          "nodeName": "Shoulder.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 22,
+          "nodeName": "UpperArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "LowerArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "Hand.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 29,
+          "nodeName": "UpperLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "LowerLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 27,
+          "nodeName": "Foot.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 26,
+          "nodeName": "Toe.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 33,
+          "nodeName": "UpperLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 32,
+          "nodeName": "LowerLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 31,
+          "nodeName": "Foot.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 30,
+          "nodeName": "Toe.R",
+          "path": "rotation"
+        }
+      ],
+      "name": "TurnL"
+    },
+    {
+      "animationIndex": 8,
+      "animationName": "TurnR",
+      "duration": 0.44999998807907104,
+      "channels": [
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 34,
+          "nodeName": "Hips",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 25,
+          "nodeName": "Spine",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 24,
+          "nodeName": "Chest",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 3,
+          "nodeName": "Backpack",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "Gear.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "Gear.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "Sword",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 5,
+          "nodeName": "Neck",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "Head",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 14,
+          "nodeName": "Shoulder.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 13,
+          "nodeName": "UpperArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 12,
+          "nodeName": "LowerArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 11,
+          "nodeName": "Hand.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 23,
+          "nodeName": "Shoulder.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 22,
+          "nodeName": "UpperArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "LowerArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "Hand.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 29,
+          "nodeName": "UpperLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "LowerLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 27,
+          "nodeName": "Foot.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 26,
+          "nodeName": "Toe.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 33,
+          "nodeName": "UpperLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 32,
+          "nodeName": "LowerLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 31,
+          "nodeName": "Foot.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 30,
+          "nodeName": "Toe.R",
+          "path": "rotation"
+        }
+      ],
+      "name": "TurnR"
+    }
+  ],
+  "warnings": [],
+  "duration": 0.6200000047683716,
+  "animation": {
+    "name": "Run",
+    "times": [
+      0.09,
+      0.16,
+      0.42
+    ]
+  },
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "time": 0.09,
+      "mesh": ".animation-inspections/check-0d8fx4/0-mesh.png",
+      "skeleton": ".animation-inspections/check-0d8fx4/0-skeleton.png"
+    },
+    {
+      "time": 0.16,
+      "mesh": ".animation-inspections/check-0d8fx4/1-mesh.png",
+      "skeleton": ".animation-inspections/check-0d8fx4/1-skeleton.png"
+    },
+    {
+      "time": 0.42,
+      "mesh": ".animation-inspections/check-0d8fx4/2-mesh.png",
+      "skeleton": ".animation-inspections/check-0d8fx4/2-skeleton.png"
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/blender/rigged2.glb",
+  "sourceSha256": "cc232e40f5bcc8596a167c5516530b6d48a3c9eb7d5cc4991a8c692f931bee4d",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "Backpack"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "Head"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "Neck"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "Finger1.L"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "Finger2.L"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "Finger3.L"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "Finger4.L"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "Finger5.L"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "Hand.L"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "LowerArm.L"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "UpperArm.L"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "Shoulder.L"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "Finger1.R"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "Finger2.R"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "Finger3.R"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "Finger4.R"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "Finger5.R"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "Hand.R"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "LowerArm.R"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "UpperArm.R"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "Shoulder.R"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "Chest"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "Spine"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "Toe.L"
+    },
+    {
+      "nodeIndex": 24,
+      "name": "Foot.L"
+    },
+    {
+      "nodeIndex": 25,
+      "name": "LowerLeg.L"
+    },
+    {
+      "nodeIndex": 26,
+      "name": "UpperLeg.L"
+    },
+    {
+      "nodeIndex": 27,
+      "name": "Toe.R"
+    },
+    {
+      "nodeIndex": 28,
+      "name": "Foot.R"
+    },
+    {
+      "nodeIndex": 29,
+      "name": "LowerLeg.R"
+    },
+    {
+      "nodeIndex": 30,
+      "name": "UpperLeg.R"
+    },
+    {
+      "nodeIndex": 31,
+      "name": "Hips"
+    },
+    {
+      "nodeIndex": 32,
+      "name": "Root"
+    },
+    {
+      "nodeIndex": 33,
+      "name": "model"
+    },
+    {
+      "nodeIndex": 34,
+      "name": "AdventurerRig"
+    }
+  ],
+  "rigging": {
+    "status": "bound",
+    "skinCount": 1,
+    "jointCount": 33,
+    "activeSkinCount": 1,
+    "issues": []
+  },
+  "sampledSha256": "803b8a27f95eb747e2e9224eaa31072936851e14ed7c6262dc1152f238be6236",
+  "animations": [],
+  "warnings": [],
+  "pose": {
+    "joints": [
+      {
+        "joint": "Backpack",
+        "rotation": [
+          0.2,
+          0.12,
+          0
+        ]
+      }
+    ],
+    "observe": [
+      "Backpack"
+    ]
+  },
+  "nodes": [
+    {
+      "nodeIndex": 0,
+      "name": "Backpack",
+      "restPosition": [
+        0,
+        1.2999999523162842,
+        -0.12999999523162842
+      ],
+      "position": [
+        0,
+        1.2999999523162842,
+        -0.12999999523162842
+      ],
+      "displacement": [
+        0,
+        0,
+        0
+      ],
+      "restAxes": {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "y": [
+          0,
+          3.422854295029559e-8,
+          -0.9999999999999996
+        ],
+        "z": [
+          0,
+          0.9999999999999996,
+          3.422854295029559e-8
+        ]
+      },
+      "axes": {
+        "x": [
+          0.9928086363443958,
+          -0.11732592933645666,
+          -0.023783143301881127
+        ],
+        "y": [
+          0,
+          0.1986693636726202,
+          -0.98006657117663
+        ],
+        "z": [
+          0.11971220648071114,
+          0.9730185556234291,
+          0.19724066018956518
+        ]
+      }
+    }
+  ],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-EzMO27/0-mesh.png",
+      "skeleton": ".animation-inspections/check-EzMO27/0-skeleton.png"
+    }
+  ]
+}

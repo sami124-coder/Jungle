@@ -1,0 +1,359 @@
+{
+  "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/blender/rigged.glb",
+  "sourceSha256": "f24a0bf7622b5a1caf00efb7a8dab80db70073de38e80b1785b49b1c4cc838b3",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "Head"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "Neck"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "Finger1.L"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "Finger2.L"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "Finger3.L"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "Finger4.L"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "Finger5.L"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "Hand.L"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "LowerArm.L"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "UpperArm.L"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "Shoulder.L"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "Finger1.R"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "Finger2.R"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "Finger3.R"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "Finger4.R"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "Finger5.R"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "Hand.R"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "LowerArm.R"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "UpperArm.R"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "Shoulder.R"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "Chest"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "Spine"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "Toe.L"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "Foot.L"
+    },
+    {
+      "nodeIndex": 24,
+      "name": "LowerLeg.L"
+    },
+    {
+      "nodeIndex": 25,
+      "name": "UpperLeg.L"
+    },
+    {
+      "nodeIndex": 26,
+      "name": "Toe.R"
+    },
+    {
+      "nodeIndex": 27,
+      "name": "Foot.R"
+    },
+    {
+      "nodeIndex": 28,
+      "name": "LowerLeg.R"
+    },
+    {
+      "nodeIndex": 29,
+      "name": "UpperLeg.R"
+    },
+    {
+      "nodeIndex": 30,
+      "name": "Hips"
+    },
+    {
+      "nodeIndex": 31,
+      "name": "Root"
+    },
+    {
+      "nodeIndex": 32,
+      "name": "model"
+    },
+    {
+      "nodeIndex": 33,
+      "name": "AdventurerRig"
+    }
+  ],
+  "rigging": {
+    "status": "bound",
+    "skinCount": 1,
+    "jointCount": 32,
+    "activeSkinCount": 1,
+    "issues": []
+  },
+  "sampledSha256": "d78e67a9a6f43bb1e6fc0a1f660f66c37121a9cf21c6278abc65137380b839ba",
+  "animations": [],
+  "warnings": [],
+  "pose": {
+    "joints": [
+      {
+        "joint": "UpperLeg.R",
+        "rotation": [
+          -0.8,
+          0,
+          0
+        ]
+      },
+      {
+        "joint": "LowerLeg.R",
+        "rotation": [
+          1.1,
+          0,
+          0
+        ]
+      },
+      {
+        "joint": "UpperLeg.L",
+        "rotation": [
+          0.65,
+          0,
+          0
+        ]
+      },
+      {
+        "joint": "LowerLeg.L",
+        "rotation": [
+          0.35,
+          0,
+          0
+        ]
+      },
+      {
+        "joint": "UpperArm.R",
+        "rotation": [
+          0.6,
+          0,
+          0
+        ]
+      },
+      {
+        "joint": "LowerArm.R",
+        "rotation": [
+          0.6,
+          0,
+          0
+        ]
+      },
+      {
+        "joint": "UpperArm.L",
+        "rotation": [
+          -0.6,
+          0,
+          0
+        ]
+      },
+      {
+        "joint": "LowerArm.L",
+        "rotation": [
+          0.6,
+          0,
+          0
+        ]
+      },
+      {
+        "joint": "Chest",
+        "rotation": [
+          0.12,
+          0,
+          0
+        ]
+      }
+    ],
+    "observe": [
+      "Foot.R",
+      "Hand.R"
+    ]
+  },
+  "nodes": [
+    {
+      "nodeIndex": 27,
+      "name": "Foot.R",
+      "restPosition": [
+        0.16500002730202418,
+        0.1499999676879692,
+        -4.1771522898970126e-7
+      ],
+      "position": [
+        0.14207528173745843,
+        0.3149087735181958,
+        0.19047451685243424
+      ],
+      "displacement": [
+        -0.02292474556456575,
+        0.1649088058302266,
+        0.19047493456766323
+      ],
+      "restAxes": {
+        "x": [
+          0.9505820397744936,
+          0.2965133837500119,
+          0.09205215323544105
+        ],
+        "y": [
+          0.09206220177423433,
+          -0.5523439950731341,
+          0.8285171465402089
+        ],
+        "z": [
+          0.2965136159426338,
+          -0.7790962210803191,
+          -0.5523483989829161
+        ]
+      },
+      "axes": {
+        "x": [
+          0.9452945529217677,
+          0.2886022695271534,
+          0.1520754360184832
+        ],
+        "y": [
+          0.13319731198376758,
+          -0.767008788714787,
+          0.6276591384777045
+        ],
+        "z": [
+          0.2977889248927874,
+          -0.5730676729673627,
+          -0.7634888331933675
+        ]
+      }
+    },
+    {
+      "nodeIndex": 16,
+      "name": "Hand.R",
+      "restPosition": [
+        0.26799993630557817,
+        0.8050000849975127,
+        0.08500000964282406
+      ],
+      "position": [
+        0.2779542852904624,
+        1.0300615720006103,
+        -0.40867231499987455
+      ],
+      "displacement": [
+        0.009954348984884231,
+        0.22506148700309758,
+        -0.4936723246426986
+      ],
+      "restAxes": {
+        "x": [
+          0.9969345904456317,
+          -0.05875335717350218,
+          -0.05166686940239051
+        ],
+        "y": [
+          -0.051666730028915586,
+          -0.9902760062243839,
+          0.129166483672828
+        ],
+        "z": [
+          -0.058753382841508064,
+          -0.1261011381498718,
+          -0.9902759933281157
+        ]
+      },
+      "axes": {
+        "x": [
+          0.9890062359260541,
+          0.09599936001865793,
+          -0.11247572260441926
+        ],
+        "y": [
+          -0.06751444763207652,
+          -0.3835695572602324,
+          -0.9210408210845624
+        ],
+        "z": [
+          -0.13156164505836604,
+          0.918508894071106,
+          -0.3728712177975261
+        ]
+      }
+    }
+  ],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-Acb6yY/0-mesh.png",
+      "skeleton": ".animation-inspections/check-Acb6yY/0-skeleton.png"
+    }
+  ]
+}

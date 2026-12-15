@@ -1,0 +1,1095 @@
+{
+  "schemaVersion": 3,
+  "mode": "sample-animation",
+  "status": "completed",
+  "createdAt": "2026-11-21T15:07:42.148Z",
+  "source": {
+    "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/topology/model.glb",
+    "sha256": "26324bf1aa7a8c827b45edc81053fd964cc16a6431daf195680216e233e56bf2",
+    "animationSource": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/topology/animation.js",
+    "animationSourceSha256": "478dcfb14d3590df79a7e1afcf596880ce1b6684e7b7611a9d64990b344d0bfa",
+    "sampledSha256": "22113ce6c0a85e377c6b47eafe6bdf07c3e869adff28354336dc5d3ead8f9024"
+  },
+  "request": {
+    "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/topology/model.glb",
+    "sampleAnimation": "{\"name\":\"Jump\",\"times\":[0.08,0.2,0.35,0.5]}",
+    "animationSource": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/topology/animation.js"
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "images_ready"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "bound",
+      "skinCount": 1,
+      "jointCount": 32,
+      "activeSkinCount": 1,
+      "issues": []
+    },
+    "animationCount": 6,
+    "animations": [
+      {
+        "name": "Idle",
+        "duration": 4,
+        "channelCount": 22
+      },
+      {
+        "name": "Walk",
+        "duration": 0.8999999761581421,
+        "channelCount": 22
+      },
+      {
+        "name": "Run",
+        "duration": 0.6000000238418579,
+        "channelCount": 22
+      },
+      {
+        "name": "Jump",
+        "duration": 0.550000011920929,
+        "channelCount": 22
+      },
+      {
+        "name": "Fall",
+        "duration": 0.800000011920929,
+        "channelCount": 22
+      },
+      {
+        "name": "Land",
+        "duration": 0.5,
+        "channelCount": 22
+      }
+    ],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts.",
+    "animation": {
+      "name": "Jump",
+      "times": [
+        0.08,
+        0.2,
+        0.35,
+        0.5
+      ],
+      "duration": 0.550000011920929,
+      "frameCount": 4
+    }
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-TJWmfo/report.json",
+    "frames": [
+      {
+        "time": 0.08,
+        "mesh": ".animation-inspections/check-TJWmfo/0-mesh.png",
+        "skeleton": ".animation-inspections/check-TJWmfo/0-skeleton.png"
+      },
+      {
+        "time": 0.2,
+        "mesh": ".animation-inspections/check-TJWmfo/1-mesh.png",
+        "skeleton": ".animation-inspections/check-TJWmfo/1-skeleton.png"
+      },
+      {
+        "time": 0.35,
+        "mesh": ".animation-inspections/check-TJWmfo/2-mesh.png",
+        "skeleton": ".animation-inspections/check-TJWmfo/2-skeleton.png"
+      },
+      {
+        "time": 0.5,
+        "mesh": ".animation-inspections/check-TJWmfo/3-mesh.png",
+        "skeleton": ".animation-inspections/check-TJWmfo/3-skeleton.png"
+      }
+    ]
+  },
+  "history": {
+    "actions": [
+      {
+        "name": "Idle",
+        "scan": {
+          "state": "stale",
+          "findings": "review_required",
+          "report": ".animation-inspections/check-aLsBB4/report.json",
+          "frameCount": 45,
+          "imagesAvailable": true
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "Walk",
+        "scan": {
+          "state": "current",
+          "findings": "review_required",
+          "report": ".animation-inspections/check-aunRCb/report.json",
+          "frameCount": 66,
+          "imagesAvailable": true
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "Run",
+        "scan": {
+          "state": "stale",
+          "findings": "review_required",
+          "report": ".animation-inspections/check-h4xmMH/report.json",
+          "frameCount": 61,
+          "imagesAvailable": true
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "Jump",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "current",
+          "findings": "not_evaluated",
+          "report": ".animation-inspections/check-TJWmfo/report.json",
+          "frameCount": 4,
+          "imagesAvailable": true
+        }
+      },
+      {
+        "name": "Fall",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      },
+      {
+        "name": "Land",
+        "scan": {
+          "state": "not_run"
+        },
+        "samples": {
+          "state": "not_run"
+        }
+      }
+    ],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/topology/model.glb",
+    "sourceSha256": "26324bf1aa7a8c827b45edc81053fd964cc16a6431daf195680216e233e56bf2",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "Head"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "Neck"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "Finger1.L"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "Finger2.L"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "Finger3.L"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "Finger4.L"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "Finger5.L"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "Hand.L"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "LowerArm.L"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "UpperArm.L"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "Shoulder.L"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "Finger1.R"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "Finger2.R"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "Finger3.R"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "Finger4.R"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "Finger5.R"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "Hand.R"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "LowerArm.R"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "UpperArm.R"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "Shoulder.R"
+      },
+      {
+        "nodeIndex": 20,
+        "name": "Chest"
+      },
+      {
+        "nodeIndex": 21,
+        "name": "Spine"
+      },
+      {
+        "nodeIndex": 22,
+        "name": "Toe.L"
+      },
+      {
+        "nodeIndex": 23,
+        "name": "Foot.L"
+      },
+      {
+        "nodeIndex": 24,
+        "name": "LowerLeg.L"
+      },
+      {
+        "nodeIndex": 25,
+        "name": "UpperLeg.L"
+      },
+      {
+        "nodeIndex": 26,
+        "name": "Toe.R"
+      },
+      {
+        "nodeIndex": 27,
+        "name": "Foot.R"
+      },
+      {
+        "nodeIndex": 28,
+        "name": "LowerLeg.R"
+      },
+      {
+        "nodeIndex": 29,
+        "name": "UpperLeg.R"
+      },
+      {
+        "nodeIndex": 30,
+        "name": "Hips"
+      },
+      {
+        "nodeIndex": 31,
+        "name": "Root"
+      },
+      {
+        "nodeIndex": 32,
+        "name": "model"
+      },
+      {
+        "nodeIndex": 33,
+        "name": "AdventurerRig"
+      }
+    ],
+    "rigging": {
+      "status": "bound",
+      "skinCount": 1,
+      "jointCount": 32,
+      "activeSkinCount": 1,
+      "issues": []
+    },
+    "animationSource": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/topology/animation.js",
+    "animationSourceSha256": "478dcfb14d3590df79a7e1afcf596880ce1b6684e7b7611a9d64990b344d0bfa",
+    "sampledSha256": "22113ce6c0a85e377c6b47eafe6bdf07c3e869adff28354336dc5d3ead8f9024",
+    "animations": [
+      {
+        "animationIndex": 0,
+        "animationName": "Idle",
+        "duration": 4,
+        "channels": [
+          {
+            "nodeIndex": 30,
+            "nodeName": "Hips",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 30,
+            "nodeName": "Hips",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "Spine",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "Chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "Neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "Head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "Shoulder.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "UpperArm.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "LowerArm.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "Hand.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "Shoulder.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "UpperArm.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "LowerArm.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "Hand.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 25,
+            "nodeName": "UpperLeg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "LowerLeg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "Foot.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "Toe.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 29,
+            "nodeName": "UpperLeg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 28,
+            "nodeName": "LowerLeg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 27,
+            "nodeName": "Foot.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 26,
+            "nodeName": "Toe.R",
+            "path": "rotation"
+          }
+        ],
+        "name": "Idle"
+      },
+      {
+        "animationIndex": 1,
+        "animationName": "Walk",
+        "duration": 0.8999999761581421,
+        "channels": [
+          {
+            "nodeIndex": 30,
+            "nodeName": "Hips",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 30,
+            "nodeName": "Hips",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "Spine",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "Chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "Neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "Head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "Shoulder.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "UpperArm.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "LowerArm.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "Hand.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "Shoulder.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "UpperArm.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "LowerArm.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "Hand.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 25,
+            "nodeName": "UpperLeg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "LowerLeg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "Foot.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "Toe.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 29,
+            "nodeName": "UpperLeg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 28,
+            "nodeName": "LowerLeg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 27,
+            "nodeName": "Foot.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 26,
+            "nodeName": "Toe.R",
+            "path": "rotation"
+          }
+        ],
+        "name": "Walk"
+      },
+      {
+        "animationIndex": 2,
+        "animationName": "Run",
+        "duration": 0.6000000238418579,
+        "channels": [
+          {
+            "nodeIndex": 30,
+            "nodeName": "Hips",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 30,
+            "nodeName": "Hips",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "Spine",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "Chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "Neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "Head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "Shoulder.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "UpperArm.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "LowerArm.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "Hand.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "Shoulder.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "UpperArm.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "LowerArm.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "Hand.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 25,
+            "nodeName": "UpperLeg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "LowerLeg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "Foot.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "Toe.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 29,
+            "nodeName": "UpperLeg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 28,
+            "nodeName": "LowerLeg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 27,
+            "nodeName": "Foot.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 26,
+            "nodeName": "Toe.R",
+            "path": "rotation"
+          }
+        ],
+        "name": "Run"
+      },
+      {
+        "animationIndex": 3,
+        "animationName": "Jump",
+        "duration": 0.550000011920929,
+        "channels": [
+          {
+            "nodeIndex": 30,
+            "nodeName": "Hips",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 30,
+            "nodeName": "Hips",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "Spine",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "Chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "Neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "Head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "Shoulder.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "UpperArm.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "LowerArm.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "Hand.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "Shoulder.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "UpperArm.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "LowerArm.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "Hand.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 25,
+            "nodeName": "UpperLeg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "LowerLeg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "Foot.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "Toe.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 29,
+            "nodeName": "UpperLeg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 28,
+            "nodeName": "LowerLeg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 27,
+            "nodeName": "Foot.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 26,
+            "nodeName": "Toe.R",
+            "path": "rotation"
+          }
+        ],
+        "name": "Jump"
+      },
+      {
+        "animationIndex": 4,
+        "animationName": "Fall",
+        "duration": 0.800000011920929,
+        "channels": [
+          {
+            "nodeIndex": 30,
+            "nodeName": "Hips",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 30,
+            "nodeName": "Hips",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "Spine",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "Chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "Neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "Head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "Shoulder.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "UpperArm.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "LowerArm.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "Hand.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "Shoulder.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "UpperArm.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "LowerArm.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "Hand.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 25,
+            "nodeName": "UpperLeg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "LowerLeg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "Foot.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "Toe.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 29,
+            "nodeName": "UpperLeg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 28,
+            "nodeName": "LowerLeg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 27,
+            "nodeName": "Foot.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 26,
+            "nodeName": "Toe.R",
+            "path": "rotation"
+          }
+        ],
+        "name": "Fall"
+      },
+      {
+        "animationIndex": 5,
+        "animationName": "Land",
+        "duration": 0.5,
+        "channels": [
+          {
+            "nodeIndex": 30,
+            "nodeName": "Hips",
+            "path": "translation"
+          },
+          {
+            "nodeIndex": 30,
+            "nodeName": "Hips",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 21,
+            "nodeName": "Spine",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 20,
+            "nodeName": "Chest",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 1,
+            "nodeName": "Neck",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 0,
+            "nodeName": "Head",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 10,
+            "nodeName": "Shoulder.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 9,
+            "nodeName": "UpperArm.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 8,
+            "nodeName": "LowerArm.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 7,
+            "nodeName": "Hand.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 19,
+            "nodeName": "Shoulder.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 18,
+            "nodeName": "UpperArm.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 17,
+            "nodeName": "LowerArm.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 16,
+            "nodeName": "Hand.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 25,
+            "nodeName": "UpperLeg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 24,
+            "nodeName": "LowerLeg.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 23,
+            "nodeName": "Foot.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 22,
+            "nodeName": "Toe.L",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 29,
+            "nodeName": "UpperLeg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 28,
+            "nodeName": "LowerLeg.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 27,
+            "nodeName": "Foot.R",
+            "path": "rotation"
+          },
+          {
+            "nodeIndex": 26,
+            "nodeName": "Toe.R",
+            "path": "rotation"
+          }
+        ],
+        "name": "Land"
+      }
+    ],
+    "warnings": [],
+    "duration": 0.550000011920929,
+    "animation": {
+      "name": "Jump",
+      "times": [
+        0.08,
+        0.2,
+        0.35,
+        0.5
+      ]
+    },
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ],
+    "renderOptions": {
+      "views": [
+        "+Z",
+        "+X",
+        "-Z"
+      ]
+    },
+    "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+    "frames": [
+      {
+        "time": 0.08,
+        "mesh": ".animation-inspections/check-TJWmfo/0-mesh.png",
+        "skeleton": ".animation-inspections/check-TJWmfo/0-skeleton.png"
+      },
+      {
+        "time": 0.2,
+        "mesh": ".animation-inspections/check-TJWmfo/1-mesh.png",
+        "skeleton": ".animation-inspections/check-TJWmfo/1-skeleton.png"
+      },
+      {
+        "time": 0.35,
+        "mesh": ".animation-inspections/check-TJWmfo/2-mesh.png",
+        "skeleton": ".animation-inspections/check-TJWmfo/2-skeleton.png"
+      },
+      {
+        "time": 0.5,
+        "mesh": ".animation-inspections/check-TJWmfo/3-mesh.png",
+        "skeleton": ".animation-inspections/check-TJWmfo/3-skeleton.png"
+      }
+    ]
+  }
+}

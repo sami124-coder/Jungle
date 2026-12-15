@@ -1,0 +1,3346 @@
+{
+  "modelPath": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/topology/model.glb",
+  "sourceSha256": "eb95235201909c2107750720ac4e5d01747c6ea8670e56808b2db8da8f7b0264",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "Head"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "Neck"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "Finger1.L"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "Finger2.L"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "Finger3.L"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "Finger4.L"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "Finger5.L"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "Hand.L"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "LowerArm.L"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "UpperArm.L"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "Shoulder.L"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "Finger1.R"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "Finger2.R"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "Finger3.R"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "Finger4.R"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "Finger5.R"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "Hand.R"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "LowerArm.R"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "UpperArm.R"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "Shoulder.R"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "Chest"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "Spine"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "Toe.L"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "Foot.L"
+    },
+    {
+      "nodeIndex": 24,
+      "name": "LowerLeg.L"
+    },
+    {
+      "nodeIndex": 25,
+      "name": "UpperLeg.L"
+    },
+    {
+      "nodeIndex": 26,
+      "name": "Toe.R"
+    },
+    {
+      "nodeIndex": 27,
+      "name": "Foot.R"
+    },
+    {
+      "nodeIndex": 28,
+      "name": "LowerLeg.R"
+    },
+    {
+      "nodeIndex": 29,
+      "name": "UpperLeg.R"
+    },
+    {
+      "nodeIndex": 30,
+      "name": "Hips"
+    },
+    {
+      "nodeIndex": 31,
+      "name": "Root"
+    },
+    {
+      "nodeIndex": 32,
+      "name": "model"
+    },
+    {
+      "nodeIndex": 33,
+      "name": "AdventurerRig"
+    }
+  ],
+  "rigging": {
+    "status": "bound",
+    "skinCount": 1,
+    "jointCount": 32,
+    "activeSkinCount": 1,
+    "issues": []
+  },
+  "animationSource": "wprefabs/fantasy-adventurer/assets/models/model-fantasy-adventurer/topology/animation.js",
+  "animationSourceSha256": "62c3c72a8f34e7268bd075730f5216843a39bc22b8ca071b9b035e8893001b06",
+  "sampledSha256": "8879c1ab95603c4c088a6fa001bc84b53fcdaf34fcab527e4ce3eb1a9c5f1650",
+  "animations": [
+    {
+      "animationIndex": 0,
+      "animationName": "Idle",
+      "duration": 4,
+      "channels": [
+        {
+          "nodeIndex": 30,
+          "nodeName": "Hips",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 30,
+          "nodeName": "Hips",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "Spine",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "Chest",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "Neck",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "Head",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "Shoulder.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "UpperArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 8,
+          "nodeName": "LowerArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "Hand.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 19,
+          "nodeName": "Shoulder.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 18,
+          "nodeName": "UpperArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 17,
+          "nodeName": "LowerArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 16,
+          "nodeName": "Hand.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 25,
+          "nodeName": "UpperLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 24,
+          "nodeName": "LowerLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 23,
+          "nodeName": "Foot.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 22,
+          "nodeName": "Toe.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 29,
+          "nodeName": "UpperLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "LowerLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 27,
+          "nodeName": "Foot.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 26,
+          "nodeName": "Toe.R",
+          "path": "rotation"
+        }
+      ],
+      "name": "Idle"
+    },
+    {
+      "animationIndex": 1,
+      "animationName": "Walk",
+      "duration": 0.8999999761581421,
+      "channels": [
+        {
+          "nodeIndex": 30,
+          "nodeName": "Hips",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 30,
+          "nodeName": "Hips",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "Spine",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "Chest",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "Neck",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "Head",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "Shoulder.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "UpperArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 8,
+          "nodeName": "LowerArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "Hand.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 19,
+          "nodeName": "Shoulder.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 18,
+          "nodeName": "UpperArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 17,
+          "nodeName": "LowerArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 16,
+          "nodeName": "Hand.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 25,
+          "nodeName": "UpperLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 24,
+          "nodeName": "LowerLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 23,
+          "nodeName": "Foot.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 22,
+          "nodeName": "Toe.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 29,
+          "nodeName": "UpperLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "LowerLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 27,
+          "nodeName": "Foot.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 26,
+          "nodeName": "Toe.R",
+          "path": "rotation"
+        }
+      ],
+      "name": "Walk"
+    },
+    {
+      "animationIndex": 2,
+      "animationName": "Run",
+      "duration": 0.6000000238418579,
+      "channels": [
+        {
+          "nodeIndex": 30,
+          "nodeName": "Hips",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 30,
+          "nodeName": "Hips",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "Spine",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "Chest",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "Neck",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "Head",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "Shoulder.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "UpperArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 8,
+          "nodeName": "LowerArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "Hand.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 19,
+          "nodeName": "Shoulder.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 18,
+          "nodeName": "UpperArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 17,
+          "nodeName": "LowerArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 16,
+          "nodeName": "Hand.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 25,
+          "nodeName": "UpperLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 24,
+          "nodeName": "LowerLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 23,
+          "nodeName": "Foot.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 22,
+          "nodeName": "Toe.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 29,
+          "nodeName": "UpperLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "LowerLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 27,
+          "nodeName": "Foot.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 26,
+          "nodeName": "Toe.R",
+          "path": "rotation"
+        }
+      ],
+      "name": "Run"
+    },
+    {
+      "animationIndex": 3,
+      "animationName": "Jump",
+      "duration": 0.550000011920929,
+      "channels": [
+        {
+          "nodeIndex": 30,
+          "nodeName": "Hips",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 30,
+          "nodeName": "Hips",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "Spine",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "Chest",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "Neck",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "Head",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "Shoulder.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "UpperArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 8,
+          "nodeName": "LowerArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "Hand.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 19,
+          "nodeName": "Shoulder.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 18,
+          "nodeName": "UpperArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 17,
+          "nodeName": "LowerArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 16,
+          "nodeName": "Hand.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 25,
+          "nodeName": "UpperLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 24,
+          "nodeName": "LowerLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 23,
+          "nodeName": "Foot.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 22,
+          "nodeName": "Toe.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 29,
+          "nodeName": "UpperLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "LowerLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 27,
+          "nodeName": "Foot.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 26,
+          "nodeName": "Toe.R",
+          "path": "rotation"
+        }
+      ],
+      "name": "Jump"
+    },
+    {
+      "animationIndex": 4,
+      "animationName": "Fall",
+      "duration": 0.800000011920929,
+      "channels": [
+        {
+          "nodeIndex": 30,
+          "nodeName": "Hips",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 30,
+          "nodeName": "Hips",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "Spine",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "Chest",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "Neck",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "Head",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "Shoulder.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "UpperArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 8,
+          "nodeName": "LowerArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "Hand.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 19,
+          "nodeName": "Shoulder.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 18,
+          "nodeName": "UpperArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 17,
+          "nodeName": "LowerArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 16,
+          "nodeName": "Hand.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 25,
+          "nodeName": "UpperLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 24,
+          "nodeName": "LowerLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 23,
+          "nodeName": "Foot.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 22,
+          "nodeName": "Toe.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 29,
+          "nodeName": "UpperLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "LowerLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 27,
+          "nodeName": "Foot.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 26,
+          "nodeName": "Toe.R",
+          "path": "rotation"
+        }
+      ],
+      "name": "Fall"
+    },
+    {
+      "animationIndex": 5,
+      "animationName": "Land",
+      "duration": 0.5,
+      "channels": [
+        {
+          "nodeIndex": 30,
+          "nodeName": "Hips",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 30,
+          "nodeName": "Hips",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 21,
+          "nodeName": "Spine",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 20,
+          "nodeName": "Chest",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 1,
+          "nodeName": "Neck",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 0,
+          "nodeName": "Head",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 10,
+          "nodeName": "Shoulder.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 9,
+          "nodeName": "UpperArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 8,
+          "nodeName": "LowerArm.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 7,
+          "nodeName": "Hand.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 19,
+          "nodeName": "Shoulder.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 18,
+          "nodeName": "UpperArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 17,
+          "nodeName": "LowerArm.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 16,
+          "nodeName": "Hand.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 25,
+          "nodeName": "UpperLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 24,
+          "nodeName": "LowerLeg.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 23,
+          "nodeName": "Foot.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 22,
+          "nodeName": "Toe.L",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 29,
+          "nodeName": "UpperLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "LowerLeg.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 27,
+          "nodeName": "Foot.R",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 26,
+          "nodeName": "Toe.R",
+          "path": "rotation"
+        }
+      ],
+      "name": "Land"
+    }
+  ],
+  "warnings": [],
+  "scan": {
+    "name": "Idle",
+    "duration": 4,
+    "sourceIntersections": {
+      "pairCount": 0,
+      "maxSegmentLength": 0
+    },
+    "frames": [
+      {
+        "time": 0,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 2,
+          "newPairCount": 2,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.007943551687990602
+        }
+      },
+      {
+        "time": 0.1,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 2,
+          "newPairCount": 2,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.005925546045960426
+        }
+      },
+      {
+        "time": 0.2,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 2,
+          "newPairCount": 2,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.003908595266140467
+        }
+      },
+      {
+        "time": 0.3,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 2,
+          "newPairCount": 2,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.0019407268821038952
+        }
+      },
+      {
+        "time": 0.4,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 2,
+          "newPairCount": 2,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.0014914600665380654
+        }
+      },
+      {
+        "time": 0.5,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 1,
+          "newPairCount": 1,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.0003089464036152268
+        }
+      },
+      {
+        "time": 0.6,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 0,
+          "newPairCount": 0,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0
+        }
+      },
+      {
+        "time": 0.7,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 0,
+          "newPairCount": 0,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0
+        }
+      },
+      {
+        "time": 0.8,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 0,
+          "newPairCount": 0,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0
+        }
+      },
+      {
+        "time": 0.9,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 0,
+          "newPairCount": 0,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0
+        }
+      },
+      {
+        "time": 0.9666666388511658,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 0,
+          "newPairCount": 0,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0
+        }
+      },
+      {
+        "time": 1,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 0,
+          "newPairCount": 0,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0
+        }
+      },
+      {
+        "time": 1.0333333015441895,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 0,
+          "newPairCount": 0,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0
+        }
+      },
+      {
+        "time": 1.1,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 0,
+          "newPairCount": 0,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0
+        }
+      },
+      {
+        "time": 1.2,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 0,
+          "newPairCount": 0,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0
+        }
+      },
+      {
+        "time": 1.3,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 0,
+          "newPairCount": 0,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0
+        }
+      },
+      {
+        "time": 1.4,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 0,
+          "newPairCount": 0,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0
+        }
+      },
+      {
+        "time": 1.5,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 0,
+          "newPairCount": 0,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0
+        }
+      },
+      {
+        "time": 1.6,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 1,
+          "newPairCount": 1,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.00008240719735789699
+        }
+      },
+      {
+        "time": 1.7,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 1,
+          "newPairCount": 1,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.0011963323950427852
+        }
+      },
+      {
+        "time": 1.8,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 2,
+          "newPairCount": 2,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.001857420273702092
+        }
+      },
+      {
+        "time": 1.9,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 2,
+          "newPairCount": 2,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.0025437428140508713
+        }
+      },
+      {
+        "time": 2,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 2,
+          "newPairCount": 2,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.004330399529608055
+        }
+      },
+      {
+        "time": 2.1,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 2,
+          "newPairCount": 2,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.006103173140319775
+        }
+      },
+      {
+        "time": 2.2,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 2,
+          "newPairCount": 2,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.00781893619090362
+        }
+      },
+      {
+        "time": 2.3,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 2,
+          "newPairCount": 2,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.00943925891724856
+        }
+      },
+      {
+        "time": 2.4,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 2,
+          "newPairCount": 2,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.010930642990106383
+        }
+      },
+      {
+        "time": 2.5,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 4,
+          "newPairCount": 4,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.012239978067281736
+        }
+      },
+      {
+        "time": 2.6,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 4,
+          "newPairCount": 4,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.012308337828380752
+        }
+      },
+      {
+        "time": 2.7,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 4,
+          "newPairCount": 4,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.012375368776430662
+        }
+      },
+      {
+        "time": 2.8,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 4,
+          "newPairCount": 4,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.012439888232817218
+        }
+      },
+      {
+        "time": 2.9,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 4,
+          "newPairCount": 4,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.012500999241076905
+        }
+      },
+      {
+        "time": 2.9666666984558105,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 4,
+          "newPairCount": 4,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.012539524404907316
+        }
+      },
+      {
+        "time": 3,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 4,
+          "newPairCount": 4,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.012558092243987897
+        }
+      },
+      {
+        "time": 3.0333333015441895,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 4,
+          "newPairCount": 4,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.012576165707925455
+        }
+      },
+      {
+        "time": 3.1,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 4,
+          "newPairCount": 4,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.012610893751728258
+        }
+      },
+      {
+        "time": 3.2,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 4,
+          "newPairCount": 4,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.012659473993445714
+        }
+      },
+      {
+        "time": 3.3,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 4,
+          "newPairCount": 4,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.012704221365640795
+        }
+      },
+      {
+        "time": 3.4,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 4,
+          "newPairCount": 4,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.012745773548362213
+        }
+      },
+      {
+        "time": 3.5,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 4,
+          "newPairCount": 4,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.012785000216823751
+        }
+      },
+      {
+        "time": 3.6,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 4,
+          "newPairCount": 4,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.01282289046187967
+        }
+      },
+      {
+        "time": 3.7,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 2,
+          "newPairCount": 2,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.011983887455877007
+        }
+      },
+      {
+        "time": 3.8,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 2,
+          "newPairCount": 2,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.01072529189062474
+        }
+      },
+      {
+        "time": 3.9,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 2,
+          "newPairCount": 2,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.00936673762014949
+        }
+      },
+      {
+        "time": 4,
+        "skin": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "intersections": {
+          "pairCount": 2,
+          "newPairCount": 2,
+          "worsenedPairCount": 0,
+          "maxSegmentLength": 0.007943551687991206
+        }
+      }
+    ],
+    "regions": [
+      {
+        "meshNodeIndex": 32,
+        "triangleCount": 5,
+        "triangles": [
+          {
+            "primitiveIndex": 0,
+            "triangleIndex": 13238
+          },
+          {
+            "primitiveIndex": 0,
+            "triangleIndex": 13639
+          },
+          {
+            "primitiveIndex": 0,
+            "triangleIndex": 13643
+          },
+          {
+            "primitiveIndex": 0,
+            "triangleIndex": 13648
+          },
+          {
+            "primitiveIndex": 0,
+            "triangleIndex": 13657
+          }
+        ],
+        "trianglesTruncated": false,
+        "jointNodeIndices": [
+          17,
+          29,
+          18,
+          30,
+          21,
+          20
+        ],
+        "jointIndicesTruncated": false,
+        "sourcePairCount": 0,
+        "newPairCount": 4,
+        "firstTime": 0,
+        "lastTime": 4,
+        "peakTime": 3.6,
+        "peakPairCount": 4,
+        "maxSegmentLength": 0.01282289046187967,
+        "intervals": [
+          {
+            "startTime": 0,
+            "endTime": 0.5
+          },
+          {
+            "startTime": 1.6,
+            "endTime": 4
+          }
+        ]
+      }
+    ],
+    "regionsTruncated": false,
+    "seamRegions": [],
+    "seamRegionsTruncated": false,
+    "diagnostics": [
+      {
+        "time": 0,
+        "reasons": [
+          "clip start",
+          "first sampled anomaly"
+        ],
+        "seamRegionIds": [],
+        "seamRegionIdsTruncated": false,
+        "skinContinuity": {
+          "weightTolerance": 0.0001,
+          "poseEvaluated": true,
+          "meshes": [
+            {
+              "meshNodeIndex": 32,
+              "meshIndex": 0,
+              "skinIndex": 0,
+              "vertexCount": 12401,
+              "positionTolerance": 0.000002112458924219899,
+              "separationTolerance": 0.000021124590384124045,
+              "candidatePairCount": 6207,
+              "weightMismatchPairCount": 0,
+              "sourceSeparatedPairCount": 0,
+              "maxWeightL1Difference": 0,
+              "maxSourceSeparation": 0,
+              "posedSeparatedPairCount": 0,
+              "maxPosedSeparation": 0
+            }
+          ],
+          "samples": [],
+          "samplesTruncated": false,
+          "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+        },
+        "highlights": [
+          [
+            0.28306979329640636,
+            1.043197686348487,
+            -0.09361592314114602,
+            0.27321304982885897,
+            1.0817069452787937,
+            -0.06516221840196057
+          ],
+          [
+            0.27321304982885897,
+            1.0817069452787937,
+            -0.06516221840196057,
+            0.28257098738303593,
+            1.0262850644946173,
+            -0.09647397849108841
+          ],
+          [
+            0.28257098738303593,
+            1.0262850644946173,
+            -0.09647397849108841,
+            0.28306979329640636,
+            1.043197686348487,
+            -0.09361592314114602
+          ],
+          [
+            0.2971677234696227,
+            1.0411443166507446,
+            -0.08269974105143002,
+            0.2773825701288849,
+            1.0655263638921733,
+            -0.0784260560346612
+          ],
+          [
+            0.2773825701288849,
+            1.0655263638921733,
+            -0.0784260560346612,
+            0.27787193290095613,
+            1.0547710857157062,
+            -0.0848544387792574
+          ],
+          [
+            0.27787193290095613,
+            1.0547710857157062,
+            -0.0848544387792574,
+            0.2971677234696227,
+            1.0411443166507446,
+            -0.08269974105143002
+          ],
+          [
+            0.2968285788653955,
+            1.0316668598253362,
+            -0.08851887061967835,
+            0.2971677234696227,
+            1.0411443166507446,
+            -0.08269974105143002
+          ],
+          [
+            0.2971677234696227,
+            1.0411443166507446,
+            -0.08269974105143002,
+            0.27787193290095613,
+            1.0547710857157062,
+            -0.0848544387792574
+          ],
+          [
+            0.27787193290095613,
+            1.0547710857157062,
+            -0.0848544387792574,
+            0.2968285788653955,
+            1.0316668598253362,
+            -0.08851887061967835
+          ]
+        ],
+        "highlightsTruncated": false
+      },
+      {
+        "time": 2,
+        "reasons": [
+          "timeline midpoint"
+        ],
+        "seamRegionIds": [],
+        "seamRegionIdsTruncated": false,
+        "skinContinuity": {
+          "weightTolerance": 0.0001,
+          "poseEvaluated": true,
+          "meshes": [
+            {
+              "meshNodeIndex": 32,
+              "meshIndex": 0,
+              "skinIndex": 0,
+              "vertexCount": 12401,
+              "positionTolerance": 0.000002112458924219899,
+              "separationTolerance": 0.000021124590384124045,
+              "candidatePairCount": 6207,
+              "weightMismatchPairCount": 0,
+              "sourceSeparatedPairCount": 0,
+              "maxWeightL1Difference": 0,
+              "maxSourceSeparation": 0,
+              "posedSeparatedPairCount": 0,
+              "maxPosedSeparation": 0
+            }
+          ],
+          "samples": [],
+          "samplesTruncated": false,
+          "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+        },
+        "highlights": [
+          [
+            0.28277487460190565,
+            1.043197686348487,
+            -0.09440824192273155,
+            0.27209574819553356,
+            1.0817069452787937,
+            -0.06959846207831441
+          ],
+          [
+            0.27209574819553356,
+            1.0817069452787937,
+            -0.06959846207831441,
+            0.2823361440489836,
+            1.0262850644946173,
+            -0.09713872347855373
+          ],
+          [
+            0.2823361440489836,
+            1.0262850644946173,
+            -0.09713872347855373,
+            0.28277487460190565,
+            1.043197686348487,
+            -0.09440824192273155
+          ],
+          [
+            0.2966343517919298,
+            1.0411443166507446,
+            -0.08440753545578536,
+            0.2762037121083051,
+            1.0655263638921733,
+            -0.08236523284602108
+          ],
+          [
+            0.2762037121083051,
+            1.0655263638921733,
+            -0.08236523284602108,
+            0.2768275170316238,
+            1.0547710857157062,
+            -0.08805254420946385
+          ],
+          [
+            0.2768275170316238,
+            1.0547710857157062,
+            -0.08805254420946385,
+            0.2966343517919298,
+            1.0411443166507446,
+            -0.08440753545578536
+          ],
+          [
+            0.29654690507859416,
+            1.0316668598253362,
+            -0.08934528498692361,
+            0.2966343517919298,
+            1.0411443166507446,
+            -0.08440753545578536
+          ],
+          [
+            0.2966343517919298,
+            1.0411443166507446,
+            -0.08440753545578536,
+            0.2768275170316238,
+            1.0547710857157062,
+            -0.08805254420946385
+          ],
+          [
+            0.2768275170316238,
+            1.0547710857157062,
+            -0.08805254420946385,
+            0.29654690507859416,
+            1.0316668598253362,
+            -0.08934528498692361
+          ]
+        ],
+        "highlightsTruncated": false
+      },
+      {
+        "time": 2.4,
+        "reasons": [
+          "neighbor of anomaly peak"
+        ],
+        "seamRegionIds": [],
+        "seamRegionIdsTruncated": false,
+        "skinContinuity": {
+          "weightTolerance": 0.0001,
+          "poseEvaluated": true,
+          "meshes": [
+            {
+              "meshNodeIndex": 32,
+              "meshIndex": 0,
+              "skinIndex": 0,
+              "vertexCount": 12401,
+              "positionTolerance": 0.000002112458924219899,
+              "separationTolerance": 0.000021124590384124045,
+              "candidatePairCount": 6207,
+              "weightMismatchPairCount": 0,
+              "sourceSeparatedPairCount": 0,
+              "maxWeightL1Difference": 0,
+              "maxSourceSeparation": 0,
+              "posedSeparatedPairCount": 0,
+              "maxPosedSeparation": 0
+            }
+          ],
+          "samples": [],
+          "samplesTruncated": false,
+          "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+        },
+        "highlights": [
+          [
+            0.28254914606649256,
+            1.0398178621510183,
+            -0.09412955652392542,
+            0.27091388006240547,
+            1.0773064631476752,
+            -0.06760370833878951
+          ],
+          [
+            0.27091388006240547,
+            1.0773064631476752,
+            -0.06760370833878951,
+            0.2823971419113779,
+            1.023314970525666,
+            -0.09706554938159989
+          ],
+          [
+            0.2823971419113779,
+            1.023314970525666,
+            -0.09706554938159989,
+            0.28254914606649256,
+            1.0398178621510183,
+            -0.09412955652392542
+          ],
+          [
+            0.2961472294624463,
+            1.0373543455670104,
+            -0.08355053211167669,
+            0.2750466209312736,
+            1.061080391006487,
+            -0.08031815805787448
+          ],
+          [
+            0.2750466209312736,
+            1.061080391006487,
+            -0.08031815805787448,
+            0.2758586309065309,
+            1.0504308737551025,
+            -0.08641805855181572
+          ],
+          [
+            0.2758586309065309,
+            1.0504308737551025,
+            -0.08641805855181572,
+            0.2961472294624463,
+            1.0373543455670104,
+            -0.08355053211167669
+          ],
+          [
+            0.29632389808827553,
+            1.0283077730557248,
+            -0.08899776097646096,
+            0.2961472294624463,
+            1.0373543455670104,
+            -0.08355053211167669
+          ],
+          [
+            0.2961472294624463,
+            1.0373543455670104,
+            -0.08355053211167669,
+            0.2758586309065309,
+            1.0504308737551025,
+            -0.08641805855181572
+          ],
+          [
+            0.2758586309065309,
+            1.0504308737551025,
+            -0.08641805855181572,
+            0.29632389808827553,
+            1.0283077730557248,
+            -0.08899776097646096
+          ]
+        ],
+        "highlightsTruncated": false
+      },
+      {
+        "time": 2.5,
+        "reasons": [
+          "maximum intersection pairs",
+          "maximum new or worsened intersection pairs"
+        ],
+        "seamRegionIds": [],
+        "seamRegionIdsTruncated": false,
+        "skinContinuity": {
+          "weightTolerance": 0.0001,
+          "poseEvaluated": true,
+          "meshes": [
+            {
+              "meshNodeIndex": 32,
+              "meshIndex": 0,
+              "skinIndex": 0,
+              "vertexCount": 12401,
+              "positionTolerance": 0.000002112458924219899,
+              "separationTolerance": 0.000021124590384124045,
+              "candidatePairCount": 6207,
+              "weightMismatchPairCount": 0,
+              "sourceSeparatedPairCount": 0,
+              "maxWeightL1Difference": 0,
+              "maxSourceSeparation": 0,
+              "posedSeparatedPairCount": 0,
+              "maxPosedSeparation": 0
+            }
+          ],
+          "samples": [],
+          "samplesTruncated": false,
+          "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+        },
+        "highlights": [
+          [
+            0.2825092379760214,
+            1.039133755217969,
+            -0.09405625724233137,
+            0.27069723074542523,
+            1.0764221046234896,
+            -0.06711416050839196
+          ],
+          [
+            0.27069723074542523,
+            1.0764221046234896,
+            -0.06711416050839196,
+            0.2824136573600633,
+            1.0227124250476363,
+            -0.09703862115118012
+          ],
+          [
+            0.2824136573600633,
+            1.0227124250476363,
+            -0.09703862115118012,
+            0.2825092379760214,
+            1.039133755217969,
+            -0.09405625724233137
+          ],
+          [
+            0.29605931740695773,
+            1.0365894511310283,
+            -0.08334183825060092,
+            0.274835863334667,
+            1.0601867339866793,
+            -0.07982650817889554
+          ],
+          [
+            0.274835863334667,
+            1.0601867339866793,
+            -0.07982650817889554,
+            0.27568321972249066,
+            1.049557414032292,
+            -0.08602377106938254
+          ],
+          [
+            0.27568321972249066,
+            1.049557414032292,
+            -0.08602377106938254,
+            0.29605931740695773,
+            1.0365894511310283,
+            -0.08334183825060092
+          ],
+          [
+            0.29628438212674896,
+            1.027628080390612,
+            -0.08890998197737186,
+            0.29605931740695773,
+            1.0365894511310283,
+            -0.08334183825060092
+          ],
+          [
+            0.29605931740695773,
+            1.0365894511310283,
+            -0.08334183825060092,
+            0.27568321972249066,
+            1.049557414032292,
+            -0.08602377106938254
+          ],
+          [
+            0.27568321972249066,
+            1.049557414032292,
+            -0.08602377106938254,
+            0.29628438212674896,
+            1.027628080390612,
+            -0.08890998197737186
+          ],
+          [
+            0.29605931740695773,
+            1.0365894511310283,
+            -0.08334183825060092,
+            0.29385175345180664,
+            1.0702968490942681,
+            -0.07011595885144357
+          ],
+          [
+            0.29385175345180664,
+            1.0702968490942681,
+            -0.07011595885144357,
+            0.274835863334667,
+            1.0601867339866793,
+            -0.07982650817889554
+          ],
+          [
+            0.274835863334667,
+            1.0601867339866793,
+            -0.07982650817889554,
+            0.29605931740695773,
+            1.0365894511310283,
+            -0.08334183825060092
+          ],
+          [
+            0.27568321972249066,
+            1.049557414032292,
+            -0.08602377106938254,
+            0.27069723074542523,
+            1.0764221046234896,
+            -0.06711416050839196
+          ],
+          [
+            0.27069723074542523,
+            1.0764221046234896,
+            -0.06711416050839196,
+            0.2825092379760214,
+            1.039133755217969,
+            -0.09405625724233137
+          ],
+          [
+            0.2825092379760214,
+            1.039133755217969,
+            -0.09405625724233137,
+            0.27568321972249066,
+            1.049557414032292,
+            -0.08602377106938254
+          ]
+        ],
+        "highlightsTruncated": false
+      },
+      {
+        "time": 2.6,
+        "reasons": [
+          "neighbor of anomaly peak"
+        ],
+        "seamRegionIds": [],
+        "seamRegionIdsTruncated": false,
+        "skinContinuity": {
+          "weightTolerance": 0.0001,
+          "poseEvaluated": true,
+          "meshes": [
+            {
+              "meshNodeIndex": 32,
+              "meshIndex": 0,
+              "skinIndex": 0,
+              "vertexCount": 12401,
+              "positionTolerance": 0.000002112458924219899,
+              "separationTolerance": 0.000021124590384124045,
+              "candidatePairCount": 6207,
+              "weightMismatchPairCount": 0,
+              "sourceSeparatedPairCount": 0,
+              "maxWeightL1Difference": 0,
+              "maxSourceSeparation": 0,
+              "posedSeparatedPairCount": 0,
+              "maxPosedSeparation": 0
+            }
+          ],
+          "samples": [],
+          "samplesTruncated": false,
+          "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+        },
+        "highlights": [
+          [
+            0.2824781926056741,
+            1.0385500988239673,
+            -0.09398527892203458,
+            0.2705240271951895,
+            1.075669804318612,
+            -0.06665144318303354
+          ],
+          [
+            0.2705240271951895,
+            1.075669804318612,
+            -0.06665144318303354,
+            0.2824300717907875,
+            1.0221979685182805,
+            -0.09700904377183281
+          ],
+          [
+            0.2824300717907875,
+            1.0221979685182805,
+            -0.09700904377183281,
+            0.2824781926056741,
+            1.0385500988239673,
+            -0.09398527892203458
+          ],
+          [
+            0.29598980395790897,
+            1.0359375943549973,
+            -0.08314587958302959,
+            0.2746681966114449,
+            1.05942640533599,
+            -0.0793667771125757
+          ],
+          [
+            0.2746681966114449,
+            1.05942640533599,
+            -0.0793667771125757,
+            0.2755442837480351,
+            1.0488138877383861,
+            -0.08565451901751128
+          ],
+          [
+            0.2755442837480351,
+            1.0488138877383861,
+            -0.08565451901751128,
+            0.29598980395790897,
+            1.0359375943549973,
+            -0.08314587958302959
+          ],
+          [
+            0.2962535584040465,
+            1.027048253055622,
+            -0.0888263289750883,
+            0.29598980395790897,
+            1.0359375943549973,
+            -0.08314587958302959
+          ],
+          [
+            0.29598980395790897,
+            1.0359375943549973,
+            -0.08314587958302959,
+            0.2755442837480351,
+            1.0488138877383861,
+            -0.08565451901751128
+          ],
+          [
+            0.2755442837480351,
+            1.0488138877383861,
+            -0.08565451901751128,
+            0.2962535584040465,
+            1.027048253055622,
+            -0.0888263289750883
+          ],
+          [
+            0.29598980395790897,
+            1.0359375943549973,
+            -0.08314587958302959,
+            0.2936918354675998,
+            1.069559742941866,
+            -0.06969825397251742
+          ],
+          [
+            0.2936918354675998,
+            1.069559742941866,
+            -0.06969825397251742,
+            0.2746681966114449,
+            1.05942640533599,
+            -0.0793667771125757
+          ],
+          [
+            0.2746681966114449,
+            1.05942640533599,
+            -0.0793667771125757,
+            0.29598980395790897,
+            1.0359375943549973,
+            -0.08314587958302959
+          ],
+          [
+            0.2755442837480351,
+            1.0488138877383861,
+            -0.08565451901751128,
+            0.2705240271951895,
+            1.075669804318612,
+            -0.06665144318303354
+          ],
+          [
+            0.2705240271951895,
+            1.075669804318612,
+            -0.06665144318303354,
+            0.2824781926056741,
+            1.0385500988239673,
+            -0.09398527892203458
+          ],
+          [
+            0.2824781926056741,
+            1.0385500988239673,
+            -0.09398527892203458,
+            0.2755442837480351,
+            1.0488138877383861,
+            -0.08565451901751128
+          ]
+        ],
+        "highlightsTruncated": false
+      },
+      {
+        "time": 3.6,
+        "reasons": [
+          "intersection region peak at mesh node 32"
+        ],
+        "seamRegionIds": [],
+        "seamRegionIdsTruncated": false,
+        "skinContinuity": {
+          "weightTolerance": 0.0001,
+          "poseEvaluated": true,
+          "meshes": [
+            {
+              "meshNodeIndex": 32,
+              "meshIndex": 0,
+              "skinIndex": 0,
+              "vertexCount": 12401,
+              "positionTolerance": 0.000002112458924219899,
+              "separationTolerance": 0.000021124590384124045,
+              "candidatePairCount": 6207,
+              "weightMismatchPairCount": 0,
+              "sourceSeparatedPairCount": 0,
+              "maxWeightL1Difference": 0,
+              "maxSourceSeparation": 0,
+              "posedSeparatedPairCount": 0,
+              "maxPosedSeparation": 0
+            }
+          ],
+          "samples": [],
+          "samplesTruncated": false,
+          "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+        },
+        "highlights": [
+          [
+            0.2827372290192386,
+            1.0398231999978567,
+            -0.09362505928937427,
+            0.27163154618050456,
+            1.0773364090851019,
+            -0.06477342053587133
+          ],
+          [
+            0.27163154618050456,
+            1.0773364090851019,
+            -0.06477342053587133,
+            0.2825490315879734,
+            1.0233194818441145,
+            -0.09663917002787994
+          ],
+          [
+            0.2825490315879734,
+            1.0233194818441145,
+            -0.09663917002787994,
+            0.2827372290192386,
+            1.0398231999978567,
+            -0.09362505928937427
+          ],
+          [
+            0.296487484822224,
+            1.0373658620195145,
+            -0.08246207478955653,
+            0.275801807075252,
+            1.0611069622987979,
+            -0.07780681893685795
+          ],
+          [
+            0.275801807075252,
+            1.0611069622987979,
+            -0.07780681893685795,
+            0.27652648124881346,
+            1.050452436357023,
+            -0.08438010702987889
+          ],
+          [
+            0.27652648124881346,
+            1.050452436357023,
+            -0.08438010702987889,
+            0.296487484822224,
+            1.0373658620195145,
+            -0.08246207478955653
+          ],
+          [
+            0.29650332617585434,
+            1.0283133433866252,
+            -0.08847129091673932,
+            0.296487484822224,
+            1.0373658620195145,
+            -0.08246207478955653
+          ],
+          [
+            0.296487484822224,
+            1.0373658620195145,
+            -0.08246207478955653,
+            0.27652648124881346,
+            1.050452436357023,
+            -0.08438010702987889
+          ],
+          [
+            0.27652648124881346,
+            1.050452436357023,
+            -0.08438010702987889,
+            0.29650332617585434,
+            1.0283133433866252,
+            -0.08847129091673932
+          ],
+          [
+            0.296487484822224,
+            1.0373658620195145,
+            -0.08246207478955653,
+            0.2947276555551844,
+            1.071192157067187,
+            -0.06781176597192085
+          ],
+          [
+            0.2947276555551844,
+            1.071192157067187,
+            -0.06781176597192085,
+            0.275801807075252,
+            1.0611069622987979,
+            -0.07780681893685795
+          ],
+          [
+            0.275801807075252,
+            1.0611069622987979,
+            -0.07780681893685795,
+            0.296487484822224,
+            1.0373658620195145,
+            -0.08246207478955653
+          ],
+          [
+            0.27652648124881346,
+            1.050452436357023,
+            -0.08438010702987889,
+            0.27163154618050456,
+            1.0773364090851019,
+            -0.06477342053587133
+          ],
+          [
+            0.27163154618050456,
+            1.0773364090851019,
+            -0.06477342053587133,
+            0.2827372290192386,
+            1.0398231999978567,
+            -0.09362505928937427
+          ],
+          [
+            0.2827372290192386,
+            1.0398231999978567,
+            -0.09362505928937427,
+            0.27652648124881346,
+            1.050452436357023,
+            -0.08438010702987889
+          ]
+        ],
+        "highlightsTruncated": false
+      },
+      {
+        "time": 4,
+        "reasons": [
+          "clip end"
+        ],
+        "seamRegionIds": [],
+        "seamRegionIdsTruncated": false,
+        "skinContinuity": {
+          "weightTolerance": 0.0001,
+          "poseEvaluated": true,
+          "meshes": [
+            {
+              "meshNodeIndex": 32,
+              "meshIndex": 0,
+              "skinIndex": 0,
+              "vertexCount": 12401,
+              "positionTolerance": 0.000002112458924219899,
+              "separationTolerance": 0.000021124590384124045,
+              "candidatePairCount": 6207,
+              "weightMismatchPairCount": 0,
+              "sourceSeparatedPairCount": 0,
+              "maxWeightL1Difference": 0,
+              "maxSourceSeparation": 0,
+              "posedSeparatedPairCount": 0,
+              "maxPosedSeparation": 0
+            }
+          ],
+          "samples": [],
+          "samplesTruncated": false,
+          "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+        },
+        "highlights": [
+          [
+            0.28306979329640636,
+            1.043197686348487,
+            -0.09361592314114602,
+            0.27321304982885897,
+            1.0817069452787937,
+            -0.06516221840196057
+          ],
+          [
+            0.27321304982885897,
+            1.0817069452787937,
+            -0.06516221840196057,
+            0.28257098738303593,
+            1.0262850644946173,
+            -0.09647397849108841
+          ],
+          [
+            0.28257098738303593,
+            1.0262850644946173,
+            -0.09647397849108841,
+            0.28306979329640636,
+            1.043197686348487,
+            -0.09361592314114602
+          ],
+          [
+            0.2971677234696227,
+            1.0411443166507446,
+            -0.08269974105143002,
+            0.2773825701288849,
+            1.0655263638921733,
+            -0.07842605603466121
+          ],
+          [
+            0.2773825701288849,
+            1.0655263638921733,
+            -0.07842605603466121,
+            0.27787193290095613,
+            1.0547710857157062,
+            -0.08485443877925741
+          ],
+          [
+            0.27787193290095613,
+            1.0547710857157062,
+            -0.08485443877925741,
+            0.2971677234696227,
+            1.0411443166507446,
+            -0.08269974105143002
+          ],
+          [
+            0.2968285788653955,
+            1.0316668598253362,
+            -0.08851887061967835,
+            0.2971677234696227,
+            1.0411443166507446,
+            -0.08269974105143002
+          ],
+          [
+            0.2971677234696227,
+            1.0411443166507446,
+            -0.08269974105143002,
+            0.27787193290095613,
+            1.0547710857157062,
+            -0.08485443877925741
+          ],
+          [
+            0.27787193290095613,
+            1.0547710857157062,
+            -0.08485443877925741,
+            0.2968285788653955,
+            1.0316668598253362,
+            -0.08851887061967835
+          ]
+        ],
+        "highlightsTruncated": false
+      }
+    ],
+    "unselectedAnomalies": {
+      "seams": [],
+      "intersections": [],
+      "seamRegionCount": 0,
+      "intersectionRegionCount": 0,
+      "truncated": false
+    },
+    "coverage": {
+      "times": [
+        0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        0.9666666388511658,
+        1,
+        1.0333333015441895,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5,
+        1.6,
+        1.7,
+        1.8,
+        1.9,
+        2,
+        2.1,
+        2.2,
+        2.3,
+        2.4,
+        2.5,
+        2.6,
+        2.7,
+        2.8,
+        2.9,
+        2.9666666984558105,
+        3,
+        3.0333333015441895,
+        3.1,
+        3.2,
+        3.3,
+        3.4,
+        3.5,
+        3.6,
+        3.7,
+        3.8,
+        3.9,
+        4
+      ],
+      "maxSampleGap": 0.10000000000000009,
+      "meshNodeIndices": [
+        32
+      ],
+      "intersectionComparisons": 12589037,
+      "curveSampling": {
+        "candidateCount": 6,
+        "addedSampleBudget": 32,
+        "addedTimes": [
+          0.9666666388511658,
+          1.0333333015441895,
+          2.9666666984558105,
+          3.0333333015441895
+        ],
+        "omittedCount": 0,
+        "omittedTimes": [],
+        "omittedTimesTruncated": false
+      },
+      "limitations": [
+        "Discrete samples only; inspect phase transitions and refine suspect intervals.",
+        "Curve candidates are heuristic, not all keyframes or extrema; zero omitted candidates does not imply continuous coverage.",
+        "Self-intersections cover nonadjacent triangles within each skinned mesh node, not cross-node, unskinned or ground collisions.",
+        "Shared or coincident vertex neighbors, point contact, degenerate faces and near-coplanar contact are excluded.",
+        "Intersection length is not penetration depth; source overlap and coincident seam candidates require visual interpretation."
+      ]
+    }
+  },
+  "animation": {
+    "name": "Idle",
+    "times": [
+      0,
+      2,
+      2.4,
+      2.5,
+      2.6,
+      3.6,
+      4
+    ]
+  },
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "time": 0,
+      "mesh": ".animation-inspections/check-aLsBB4/0-mesh.png",
+      "skeleton": ".animation-inspections/check-aLsBB4/0-skeleton.png",
+      "diagnostic": ".animation-inspections/check-aLsBB4/0-diagnostic.png",
+      "reasons": [
+        "clip start",
+        "first sampled anomaly"
+      ],
+      "highlightsTruncated": false,
+      "skinContinuity": {
+        "weightTolerance": 0.0001,
+        "poseEvaluated": true,
+        "meshes": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "samples": [],
+        "samplesTruncated": false,
+        "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+      }
+    },
+    {
+      "time": 2,
+      "mesh": ".animation-inspections/check-aLsBB4/1-mesh.png",
+      "skeleton": ".animation-inspections/check-aLsBB4/1-skeleton.png",
+      "diagnostic": ".animation-inspections/check-aLsBB4/1-diagnostic.png",
+      "reasons": [
+        "timeline midpoint"
+      ],
+      "highlightsTruncated": false,
+      "skinContinuity": {
+        "weightTolerance": 0.0001,
+        "poseEvaluated": true,
+        "meshes": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "samples": [],
+        "samplesTruncated": false,
+        "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+      }
+    },
+    {
+      "time": 2.4,
+      "mesh": ".animation-inspections/check-aLsBB4/2-mesh.png",
+      "skeleton": ".animation-inspections/check-aLsBB4/2-skeleton.png",
+      "diagnostic": ".animation-inspections/check-aLsBB4/2-diagnostic.png",
+      "reasons": [
+        "neighbor of anomaly peak"
+      ],
+      "highlightsTruncated": false,
+      "skinContinuity": {
+        "weightTolerance": 0.0001,
+        "poseEvaluated": true,
+        "meshes": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "samples": [],
+        "samplesTruncated": false,
+        "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+      }
+    },
+    {
+      "time": 2.5,
+      "mesh": ".animation-inspections/check-aLsBB4/3-mesh.png",
+      "skeleton": ".animation-inspections/check-aLsBB4/3-skeleton.png",
+      "diagnostic": ".animation-inspections/check-aLsBB4/3-diagnostic.png",
+      "reasons": [
+        "maximum intersection pairs",
+        "maximum new or worsened intersection pairs"
+      ],
+      "highlightsTruncated": false,
+      "skinContinuity": {
+        "weightTolerance": 0.0001,
+        "poseEvaluated": true,
+        "meshes": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "samples": [],
+        "samplesTruncated": false,
+        "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+      }
+    },
+    {
+      "time": 2.6,
+      "mesh": ".animation-inspections/check-aLsBB4/4-mesh.png",
+      "skeleton": ".animation-inspections/check-aLsBB4/4-skeleton.png",
+      "diagnostic": ".animation-inspections/check-aLsBB4/4-diagnostic.png",
+      "reasons": [
+        "neighbor of anomaly peak"
+      ],
+      "highlightsTruncated": false,
+      "skinContinuity": {
+        "weightTolerance": 0.0001,
+        "poseEvaluated": true,
+        "meshes": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "samples": [],
+        "samplesTruncated": false,
+        "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+      }
+    },
+    {
+      "time": 3.6,
+      "mesh": ".animation-inspections/check-aLsBB4/5-mesh.png",
+      "skeleton": ".animation-inspections/check-aLsBB4/5-skeleton.png",
+      "diagnostic": ".animation-inspections/check-aLsBB4/5-diagnostic.png",
+      "reasons": [
+        "intersection region peak at mesh node 32"
+      ],
+      "highlightsTruncated": false,
+      "skinContinuity": {
+        "weightTolerance": 0.0001,
+        "poseEvaluated": true,
+        "meshes": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "samples": [],
+        "samplesTruncated": false,
+        "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+      }
+    },
+    {
+      "time": 4,
+      "mesh": ".animation-inspections/check-aLsBB4/6-mesh.png",
+      "skeleton": ".animation-inspections/check-aLsBB4/6-skeleton.png",
+      "diagnostic": ".animation-inspections/check-aLsBB4/6-diagnostic.png",
+      "reasons": [
+        "clip end"
+      ],
+      "highlightsTruncated": false,
+      "skinContinuity": {
+        "weightTolerance": 0.0001,
+        "poseEvaluated": true,
+        "meshes": [
+          {
+            "meshNodeIndex": 32,
+            "meshIndex": 0,
+            "skinIndex": 0,
+            "vertexCount": 12401,
+            "positionTolerance": 0.000002112458924219899,
+            "separationTolerance": 0.000021124590384124045,
+            "candidatePairCount": 6207,
+            "weightMismatchPairCount": 0,
+            "sourceSeparatedPairCount": 0,
+            "maxWeightL1Difference": 0,
+            "maxSourceSeparation": 0,
+            "posedSeparatedPairCount": 0,
+            "maxPosedSeparation": 0
+          }
+        ],
+        "samples": [],
+        "samplesTruncated": false,
+        "interpretation": "Coincident vertices are candidates, not confirmed seams. Review overlapping parts; no cross-node, collision or face-flip check."
+      }
+    }
+  ]
+}
