@@ -1,0 +1,1 @@
+{"recordSeq":1,"recordedAt":"2026-11-22T18:23:58.432+08:00","recordKind":"host.event","eventName":"turn.failed","payload":{"error":"生成连接超时，任务已自动停止。请重新发起生成。","status":"failed"}}
