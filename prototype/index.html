@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jungle Survival Prototype</title><link rel="stylesheet" href="styles.css"></head>
+<body><main class="shell"><header><div><p>JUNGLE / GAMEPLAY LAB</p><h1>Survive the Wilds</h1></div><span class="live">● Live prototype</span></header>
+<section class="game"><canvas id="game" width="1280" height="720"></canvas>
+<div class="top"><div class="health">HEALTH <span><i id="healthBar"></i></span><b id="healthText">100</b></div><div id="objective">Collect supplies and avoid the hunter</div></div>
+<div class="bottom"><div class="inventory"><button data-use="speed"><kbd>1</kbd> ⚡ Speed <b id="speedCount">0</b></button><button data-use="invisibility"><kbd>2</kbd> ◈ Invisible <b id="invisibilityCount">0</b></button><span><kbd>E</kbd> Collect</span></div><div class="score">SUPPLIES <b><span id="collected">0</span>/<span id="total">0</span></b></div></div>
+<div id="effectBar" class="effect hidden"><span id="effectName"></span><i><b id="effectFill"></b></i><strong id="effectTime"></strong></div><div id="message" class="message">Explore the jungle</div>
+<div id="gameOver" class="overlay hidden"><p>THE HUNTER FOUND YOU</p><h2>Run again?</h2><button id="restartButton">Restart <kbd>R</kbd></button></div></section>
+<footer><span><kbd>WASD</kbd> Move</span><span><kbd>Shift</kbd> Sprint</span><span><kbd>E</kbd> Collect</span><a href="https://github.com/sami124-coder/Jungle">Source on GitHub</a></footer></main><script src="game.js"></script></body></html>
