@@ -1,0 +1,74 @@
+﻿{
+  "views_checked": [
+    {
+      "name": "外观正侧",
+      "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/exterior-front.png",
+      "checks": "体量与屋顶：8m 宽门楼 + 塔楼四坡蓝灰屋顶 + 雉堞；象牙白石墙、蓝灰屋顶、木门与旗帜配色；拱门、壁柱、腰线、窗套与火把齐全"
+    },
+    {
+      "name": "外观侧向",
+      "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/exterior-side.png",
+      "checks": "侧墙两扇深窗与石窗台；扶壁柱、勒脚、腰线、塔楼盾徽；屋顶出檐与塔身接合"
+    },
+    {
+      "name": "入口视线",
+      "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/front-door-outside.png",
+      "checks": "门洞净宽 2.0 / 拱顶 2.5，门槛与地面齐平；透过门洞可见大厅地面、楼梯与吊灯；门扇开启后不占通行净空"
+    },
+    {
+      "name": "门洞近景",
+      "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/gate-arch-close.png",
+      "checks": "拱券饰带、门洞内壁厚度；门内楼梯扶手与平台；无门框与通行净空冲突"
+    },
+    {
+      "name": "一层大厅回看城门",
+      "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/hall-to-gate.png",
+      "checks": "地面、墙面、平顶（含木梁与吊灯）完整；两扇门扇贴墙开启、桶与凳与窗位置；楼梯井位于西侧不遮挡主通道"
+    },
+    {
+      "name": "一层看楼梯",
+      "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/hall-to-stairs.png",
+      "checks": "第一跑起步位置、斜向石栏墙与木扶手；楼梯井上方露台栏杆、踏步可见；楼梯不侵占大厅主通道"
+    },
+    {
+      "name": "楼梯近景",
+      "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/stair-close.png",
+      "checks": "踏步连续、平台标高 1.8、第二跑转向；石栏墙、扶手、平台护栏；未出现悬空踏步或缺口"
+    },
+    {
+      "name": "一层剖视（前）",
+      "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/cut-hall-front.png",
+      "checks": "墙体、楼板、楼梯与地面关系；入口至楼梯无断墙；上层楼板与楼梯顶步齐平"
+    },
+    {
+      "name": "一层剖视（侧）",
+      "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/cut-hall-side.png",
+      "checks": "后墙、侧墙、楼板边界闭合；楼梯井开洞范围与栏杆；地面无缺口"
+    },
+    {
+      "name": "二层露台",
+      "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/terrace-wide.png",
+      "checks": "露台地面完整、塔楼门与盾徽；雉堞与压顶、通行面宽度；塔楼南侧通道无遮挡"
+    },
+    {
+      "name": "楼梯到达点",
+      "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/terrace-stairhead.png",
+      "checks": "楼梯顶步与楼板齐平、到达口满足净宽；楼梯井护栏、扶手与端柱；无未防护临空边"
+    },
+    {
+      "name": "塔楼室内",
+      "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/tower-room.png",
+      "checks": "塔楼室内墙地顶完整、门与窗；木箱、吊灯、火把；窗洞深度与窗台"
+    },
+    {
+      "name": "塔楼剖视",
+      "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/tower-cut-top.png",
+      "checks": "塔楼墙体闭合、楼板与顶板；门窗位置与通行面；无缺墙缺顶"
+    },
+    {
+      "name": "总平面",
+      "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/top-down.png",
+      "checks": "L 形楼梯与楼板开洞平面关系；露台可行走范围与塔楼占位；雉堞环绕与屋面覆盖"
+    }
+  ]
+}

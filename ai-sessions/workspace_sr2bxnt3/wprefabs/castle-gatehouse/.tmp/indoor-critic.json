@@ -1,0 +1,7 @@
+{
+  "action": "advance",
+  "prefabId": "castle-gatehouse",
+  "resourceId": "model-castle-gatehouse",
+  "stage": "critic",
+  "note": "复核当前采集：外观体量/屋顶/拱门/窗套/雉堞与统一色板成立；室内墙地顶、L 形楼梯、露台与塔楼小室连通，剖视无缺墙缺板；review.json 记录 ready 与未运行碰撞/步进验证的限制，delivery.md 给出边界、入口与装配注意。"
+}

@@ -1,0 +1,7 @@
+{
+  "action": "start",
+  "prefabId": "castle-gatehouse",
+  "resourceId": "model-castle-gatehouse",
+  "request": "重做一座小型可进入城堡门楼：浅米白/象牙白石墙、蓝灰冷色屋顶，统一童话奇幻城堡风格；+Z 为主入口，局部入口完成面 Y=0；内部一层大厅有完整墙地顶，楼梯通往 Y≈3.0m 上层平台，平台有护栏可站立；门洞、楼梯、平台、地板全部实体可行走；尺度约 8m x 7m 占地、总高约 9m，与 0.84m 身高角色比例协调；含火把、窗、装饰柱等简单细节，不做迷宫。",
+  "budgetSeconds": 1500
+}

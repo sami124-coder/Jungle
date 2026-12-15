@@ -1,0 +1,7 @@
+{
+  "action": "advance",
+  "prefabId": "castle-gatehouse",
+  "resourceId": "model-castle-gatehouse",
+  "stage": "regions",
+  "note": "区域与动线已保存：入口-大厅-双跑楼梯-露台-塔楼小室，各级宽高、临空护栏与共享尺寸均已记录并按实际视图核对。"
+}

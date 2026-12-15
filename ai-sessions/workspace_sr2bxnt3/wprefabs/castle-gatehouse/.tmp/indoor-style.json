@@ -1,0 +1,7 @@
+{
+  "action": "advance",
+  "prefabId": "castle-gatehouse",
+  "resourceId": "model-castle-gatehouse",
+  "stage": "style",
+  "note": "设计已保存：8.0x7.2m 占地，入口 Y=0，一层净高 2.9，二层露台 Y=3.2，塔楼屋顶至约 8.0m；L 形双跑楼梯连接，正门净宽 2.0 高 2.4。"
+}

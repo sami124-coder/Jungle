@@ -1,0 +1,7 @@
+{
+  "action": "advance",
+  "prefabId": "castle-gatehouse",
+  "resourceId": "model-castle-gatehouse",
+  "stage": "furnish",
+  "note": "陈设与内表面完成并按当前 GLB 采集 14 张实际视图（外观/入口/大厅/楼梯/剖视/露台/塔楼/总平面），已记入 preview.json，修正了横幅嵌入楼梯、火把落在窗洞、木桶挡楼梯等问题。"
+}

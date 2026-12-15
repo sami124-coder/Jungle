@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "95d3cb8c89584f6929a7555a4c02e61a81cca5a1f24e78d1eae441e6a808d844",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "model.glb",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/txiosf3zleotlnnd.glb",
+    "contentHash": "0e40fcd0c1ad6da540a1dd909a06322003a0f3abec6ed5d3b1d8fc77d3b923db",
+    "displayName": "小型可进入城堡门楼"
+  }
+}

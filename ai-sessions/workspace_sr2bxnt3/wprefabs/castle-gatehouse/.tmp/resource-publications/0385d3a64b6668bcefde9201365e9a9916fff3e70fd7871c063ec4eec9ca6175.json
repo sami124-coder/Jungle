@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "c81f0fd8ff404472bedb338ba3166b9cefa8b5ddee969e11ee9428ec9636b081",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "model.glb",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/qi2spqnmu7wtizhy.glb",
+    "contentHash": "93767ea6fe8b74e1425069dfd627792f2ffa22edce58c465264c0a161815cf26",
+    "displayName": "未命名模型"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "prefabId": "castle-gatehouse",
+  "resourceId": "model-castle-gatehouse",
+  "request": "重做一座小型可进入城堡门楼：浅米白/象牙白石墙、蓝灰冷色屋顶，统一童话奇幻城堡风格；+Z 为主入口，局部入口完成面 Y=0；内部一层大厅有完整墙地顶，楼梯通往 Y≈3.0m 上层平台，平台有护栏可站立；门洞、楼梯、平台、地板全部实体可行走；尺度约 8m x 7m 占地、总高约 9m，与 0.84m 身高角色比例协调；含火把、窗、装饰柱等简单细节，不做迷宫。",
+  "budgetSeconds": 1500,
+  "startedAt": 1795669267957,
+  "stageStartedAt": 1795670852315,
+  "completed": [
+    {
+      "stage": "style",
+      "finishedAt": 1795669331466,
+      "elapsedSeconds": 63.509,
+      "note": "设计已保存：8.0x7.2m 占地，入口 Y=0，一层净高 2.9，二层露台 Y=3.2，塔楼屋顶至约 8.0m；L 形双跑楼梯连接，正门净宽 2.0 高 2.4。"
+    },
+    {
+      "stage": "architecture",
+      "finishedAt": 1795670582529,
+      "elapsedSeconds": 1251.063,
+      "note": "建筑结构完成：外墙真实门窗洞与拱门、实体楼板、L 形双跑楼梯与平台、二层露台、雉堞、塔楼及四坡屋顶均已建；剖视核对无缺墙缺板。"
+    },
+    {
+      "stage": "regions",
+      "finishedAt": 1795670593071,
+      "elapsedSeconds": 10.542,
+      "note": "区域与动线已保存：入口-大厅-双跑楼梯-露台-塔楼小室，各级宽高、临空护栏与共享尺寸均已记录并按实际视图核对。"
+    },
+    {
+      "stage": "furnish",
+      "finishedAt": 1795670820876,
+      "elapsedSeconds": 46.06,
+      "note": "资源显示名更新后重新采集：预览模块与 GLB 未变，14 张实际视图继续覆盖外观/入口/大厅/楼梯/剖视/露台/塔楼/总平面。"
+    },
+    {
+      "stage": "critic",
+      "finishedAt": 1795670852315,
+      "elapsedSeconds": 31.439,
+      "note": "复核当前采集：外观体量/屋顶/拱门/窗套/雉堞与统一色板成立；室内墙地顶、L 形楼梯、露台与塔楼小室连通，剖视无缺墙缺板；review.json 记录 ready 与未运行碰撞/步进验证的限制，delivery.md 给出边界、入口与装配注意。"
+    }
+  ],
+  "revisions": [
+    {
+      "stage": "furnish",
+      "at": 1795670774816,
+      "note": "仅将资源 meta 的 displayName/summary 改为中文名称，预览模块与 GLB 几何未改；重新采集当前版本。",
+      "invalidated": [
+        "furnish",
+        "critic"
+      ]
+    }
+  ],
+  "capture": {
+    "sourceFingerprint": "cb6ce275074c7696c1f29e8cb9823458b3fc8057d71a179527e572242a1fc5c0",
+    "modelFingerprint": "0e40fcd0c1ad6da540a1dd909a06322003a0f3abec6ed5d3b1d8fc77d3b923db",
+    "images": [
+      {
+        "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/exterior-front.png",
+        "fingerprint": "b98164901b39236c87521aeb252559c8016fa37f3942b781e1ea8916e7887a07"
+      },
+      {
+        "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/exterior-side.png",
+        "fingerprint": "a06fa4c4b96a50b816c7a0ec78e7128da95b2bf6ffd68dfb833a7f8f2a31233d"
+      },
+      {
+        "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/front-door-outside.png",
+        "fingerprint": "10f984a8f2dea95b0d02054c26ee31b29fe2e722822e02d773a0c1856d5398fd"
+      },
+      {
+        "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/gate-arch-close.png",
+        "fingerprint": "3d2a3fc034c63dfd602d59608f11ab4f7b3ea9113f785253588aa99b85f4b83e"
+      },
+      {
+        "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/hall-to-gate.png",
+        "fingerprint": "53cbfb0c986f27d3c4dca75aeb0b3d730b4f2bd822211ceda899a94064c85e9f"
+      },
+      {
+        "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/hall-to-stairs.png",
+        "fingerprint": "af419c815432b4a3b5b0480de3b6009419a24507fbd4dc677fff18ff628a8ed3"
+      },
+      {
+        "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/stair-close.png",
+        "fingerprint": "ee87685c2cd5dd2a3afadcc0f2da78c52a66f5559050efe5fe6d188b23b19e23"
+      },
+      {
+        "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/cut-hall-front.png",
+        "fingerprint": "e04f97a4f5b29826fe6cbbabcf0223733fd9e9b7d95cce5582bbff5d6efd3739"
+      },
+      {
+        "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/cut-hall-side.png",
+        "fingerprint": "612dd48f5e266ce2f566710c27bcb97775c002f15758fd93bf2292886dd21e26"
+      },
+      {
+        "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/terrace-wide.png",
+        "fingerprint": "6d777526b87532ac8bdacd005f70032a6d77a0aea4a98364d1809fbb295a7265"
+      },
+      {
+        "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/terrace-stairhead.png",
+        "fingerprint": "29465c62f61af755f9946d1c68d65608897750fabd3ddde303d5c96c0d64c5e5"
+      },
+      {
+        "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/tower-room.png",
+        "fingerprint": "9956cd860fcab026b105386bb4645fd88d75c873376f8f4b5206a772f5f42b9b"
+      },
+      {
+        "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/tower-cut-top.png",
+        "fingerprint": "e0b7e1ff04919823831c68288a9c8123068910c74bd4dc3721c8437d0f2c61bc"
+      },
+      {
+        "file": "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/top-down.png",
+        "fingerprint": "baa353ae2fd888e242bc7a5739eeb09e1001ce8eed6d1c9543b569ee7a688413"
+      }
+    ]
+  },
+  "reviewStatus": "ready",
+  "reviewedCaptureFingerprint": "2df811dad7e19bb0cebf73e0f5ed4667e224f6cc2f92e55db900a43389776d5e"
+}

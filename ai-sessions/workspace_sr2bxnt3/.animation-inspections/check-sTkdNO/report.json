@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 3,
+  "mode": "nodes",
+  "status": "completed",
+  "createdAt": "2026-11-26T05:07:47.545Z",
+  "source": {
+    "modelPath": "wprefabs/castle-gatehouse/assets/models/model-castle-gatehouse/package/model.glb",
+    "sha256": "9fa9255d66aa161a1b702dcd2e97b39b72330962b11052d9c19659ed9e495b37",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": null
+  },
+  "request": {
+    "modelPath": "wprefabs/castle-gatehouse/assets/models/model-castle-gatehouse/package/model.glb",
+    "nodes": true,
+    "view": "tree",
+    "maxDepth": 1
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "not_run"
+    },
+    "warnings": [],
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts.",
+    "tree": {
+      "childCount": 1,
+      "name": "CastleGatehouse",
+      "path": "",
+      "children": [
+        {
+          "childCount": 32,
+          "name": "CastleGatehouse",
+          "path": "CastleGatehouse"
+        }
+      ]
+    },
+    "treeTruncated": false,
+    "nodeNameDiagnostics": null
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-sTkdNO/report.json",
+    "frames": []
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "request": {
+      "nodePath": "",
+      "view": "tree",
+      "maxDepth": 1
+    },
+    "schemaVersion": 2,
+    "source": {
+      "coordinateSpace": "world",
+      "kind": "model-glb",
+      "filePath": "wprefabs/castle-gatehouse/assets/models/model-castle-gatehouse/package/model.glb"
+    },
+    "tree": {
+      "childCount": 1,
+      "name": "CastleGatehouse",
+      "path": "",
+      "children": [
+        {
+          "childCount": 32,
+          "name": "CastleGatehouse",
+          "path": "CastleGatehouse"
+        }
+      ]
+    },
+    "modelPath": "wprefabs/castle-gatehouse/assets/models/model-castle-gatehouse/package/model.glb",
+    "sourceSha256": "9fa9255d66aa161a1b702dcd2e97b39b72330962b11052d9c19659ed9e495b37",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "CastleGatehouse"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "Foundation"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "GateBlock"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "HallFloor"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "UpperSlab"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "Stairs"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "Battlements"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "TowerBlock"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "TowerRoof"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "Openings"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "Details"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "GateDoorLeafWest"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "GateDoorLeafEast"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "BenchSeat"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "Torch_01"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "Torch_02"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "Torch_03"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "Torch_04"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "Torch_05"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "Torch_06"
+      },
+      {
+        "nodeIndex": 20,
+        "name": "FrontWall"
+      },
+      {
+        "nodeIndex": 21,
+        "name": "BackWall"
+      },
+      {
+        "nodeIndex": 22,
+        "name": "WestWall"
+      },
+      {
+        "nodeIndex": 23,
+        "name": "EastWall"
+      },
+      {
+        "nodeIndex": 24,
+        "name": "TowerWestWall"
+      },
+      {
+        "nodeIndex": 25,
+        "name": "TowerSouthWall"
+      },
+      {
+        "nodeIndex": 26,
+        "name": "TowerEastWall"
+      },
+      {
+        "nodeIndex": 27,
+        "name": "TowerBackWall"
+      },
+      {
+        "nodeIndex": 28,
+        "name": "__optimized_merged_material_0"
+      },
+      {
+        "nodeIndex": 29,
+        "name": "__optimized_merged_material_1"
+      },
+      {
+        "nodeIndex": 30,
+        "name": "__optimized_merged_material_2"
+      },
+      {
+        "nodeIndex": 31,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 32,
+        "name": "__optimized_merged_material_4"
+      },
+      {
+        "nodeIndex": 33,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 34,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 35,
+        "name": "__optimized_merged_material_7"
+      },
+      {
+        "nodeIndex": 36,
+        "name": "__optimized_merged_material_8"
+      },
+      {
+        "nodeIndex": 37,
+        "name": "__optimized_merged_material_9"
+      },
+      {
+        "nodeIndex": 38,
+        "name": "__optimized_merged_material_10"
+      },
+      {
+        "nodeIndex": 39,
+        "name": "__optimized_merged_material_11"
+      },
+      {
+        "nodeIndex": 40,
+        "name": "__optimized_merged_material_12"
+      },
+      {
+        "nodeIndex": 41,
+        "name": "__optimized_merged_material_13"
+      }
+    ]
+  }
+}

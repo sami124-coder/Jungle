@@ -1,0 +1,33 @@
+﻿{
+  "captureFingerprint": "2df811dad7e19bb0cebf73e0f5ed4667e224f6cc2f92e55db900a43389776d5e",
+  "status": "ready",
+  "summary": "对照原始需求与 design/regions 复核：外观为 8.0×7.2 占地、约 8.0m 檐口/9.1m 含旗杆的象牙白石墙门楼，蓝灰四坡塔楼屋顶、雉堞、拱门、壁柱、腰线与深窗，保留童话城堡的统一色板与体量层次；室内从 2.0×2.5 拱门进入 7.0×6.2×2.9 大厅，L 形双跑石梯（9+7 级，踏面 0.30、级高 0.20、梯宽 1.2）经 1.8 平台到达 Y=3.2 露台，再进入 2.0×2.95 塔楼小室；门洞、楼板、楼梯、露台与塔楼地面/顶面均由实体几何构成，临空侧有石栏墙、扶手与雉堞。实际渲染的 14 张视图覆盖外观、入口、大厅、楼梯、剖视、露台、塔楼与总平面，未发现缺墙、缺板、悬空踏步或门洞不通。",
+  "issues": [
+    "外观：东、西侧墙中段留白较多，仅靠腰线、窗套与扶壁分层，属简洁取向；如需更繁复的立面可再加壁龛或盲窗。",
+    "楼梯：临空侧为斜向石栏墙 + 开放木扶手，栏墙使一层看到的主要是斜向石面，踏步从正面与上方可读；这是为保证防坠与轮廓整洁的取舍。",
+    "楼梯下方与后墙之间形成约 1.2m 进深的低矮空间，未封闭，可作为次要角落。",
+    "塔楼小室净空 2.0×2.95，仅容一名角色转身与观景，未布置大型家具。",
+    "离线渲染为自建光栅化检查图，材质以固有色近似，未包含引擎内 PBR 反射、阴影与灯光；最终观感以编辑器预览为准。"
+  ],
+  "views_checked": [
+    "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/exterior-front.png",
+    "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/exterior-side.png",
+    "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/front-door-outside.png",
+    "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/gate-arch-close.png",
+    "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/hall-to-gate.png",
+    "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/hall-to-stairs.png",
+    "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/stair-close.png",
+    "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/cut-hall-front.png",
+    "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/cut-hall-side.png",
+    "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/terrace-wide.png",
+    "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/terrace-stairhead.png",
+    "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/tower-room.png",
+    "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/tower-cut-top.png",
+    "wprefabs/castle-gatehouse/docs/indoor/model-castle-gatehouse/renders/top-down.png"
+  ],
+  "limitations": [
+    "尚未在运行环境中用真实角色验证碰撞、台阶步进高度、门洞通过和寻路；几何上踏面连续、顶步与楼板齐平、无悬空构件。",
+    "离线检查渲染无阴影、无 PBR 环境反射，材质明暗与引擎内会有差异。",
+    "塔楼屋顶内部为封闭顶板，屋面不承重行走；屋脊旗杆/宝顶为装饰，不提供可站立面。"
+  ]
+}
