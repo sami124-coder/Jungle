@@ -1,0 +1,72 @@
+{
+  "captureId": "db4057bc-58d7-435c-bcca-3863ce05fb4c",
+  "sha256": "da6223edf0916b5f3d0ef19c7bf41d62b81fc2900c1c451015f7c169201b4ab2",
+  "sessionID": "effect-skill-db4057bc-58d7-435c-bcca-3863ce05fb4c",
+  "prefabId": "ghost-knight",
+  "resourceId": "effect-ghost-flame",
+  "plan": {
+    "frames": [
+      0,
+      12,
+      24,
+      36,
+      48,
+      60,
+      72,
+      84,
+      96,
+      108,
+      120,
+      132,
+      144,
+      156,
+      168,
+      180
+    ],
+    "times": [
+      0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2,
+      2.2,
+      2.4,
+      2.6,
+      2.8,
+      3
+    ],
+    "seed": 9137
+  },
+  "renderOptions": {
+    "version": 1,
+    "camera": {
+      "position": [
+        1.1,
+        0.85,
+        2.2
+      ],
+      "target": [
+        0,
+        0.42,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "halfHeight": 0.75,
+      "near": 0.01,
+      "far": 100
+    },
+    "depthPreset": "empty",
+    "motion": "auto"
+  },
+  "intentSha256": "a1de2dd1a75ab1826570c0f190cefe8d94d4c18a37322f3225cbe20f892e7a7c"
+}

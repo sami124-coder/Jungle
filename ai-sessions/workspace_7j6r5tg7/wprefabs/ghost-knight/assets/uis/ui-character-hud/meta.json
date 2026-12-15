@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 4,
+  "resourceId": "ui-character-hud",
+  "displayName": "角色切换界面",
+  "summary": "显示当前角色并提供角色切换按钮的哥特风 HUD"
+}

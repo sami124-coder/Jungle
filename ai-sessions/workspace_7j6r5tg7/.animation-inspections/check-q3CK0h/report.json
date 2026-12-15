@@ -1,0 +1,1290 @@
+{
+  "schemaVersion": 3,
+  "mode": "nodes",
+  "status": "completed",
+  "createdAt": "2026-11-24T07:28:52.987Z",
+  "source": {
+    "modelPath": "wprefabs/ghost-knight/assets/models/model-ghost-knight/package/model.glb",
+    "sha256": "6b0f7b6ebaa2edfbefb7999734544845dd300711afb89836888bb2065b320fa1",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": null
+  },
+  "request": {
+    "modelPath": "wprefabs/ghost-knight/assets/models/model-ghost-knight/package/model.glb",
+    "nodes": true,
+    "view": "tree",
+    "nodePath": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot",
+    "maxDepth": 3
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "not_run"
+    },
+    "warnings": [],
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts.",
+    "tree": {
+      "childCount": 20,
+      "name": "SkullPivot",
+      "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot",
+      "children": [
+        {
+          "childCount": 0,
+          "name": "SkullShell",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/SkullShell"
+        },
+        {
+          "childCount": 0,
+          "name": "SkullFaceBone",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/SkullFaceBone"
+        },
+        {
+          "childCount": 0,
+          "name": "SkullBrow",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/SkullBrow"
+        },
+        {
+          "childCount": 0,
+          "name": "SkullCheekL",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/SkullCheekL"
+        },
+        {
+          "childCount": 0,
+          "name": "SkullCheekR",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/SkullCheekR"
+        },
+        {
+          "childCount": 0,
+          "name": "EyeSocket0",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/EyeSocket0"
+        },
+        {
+          "childCount": 0,
+          "name": "EyeEmber0",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/EyeEmber0"
+        },
+        {
+          "childCount": 0,
+          "name": "EyeSocket1",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/EyeSocket1"
+        },
+        {
+          "childCount": 0,
+          "name": "EyeEmber1",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/EyeEmber1"
+        },
+        {
+          "childCount": 0,
+          "name": "NoseCavity",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/NoseCavity"
+        },
+        {
+          "childCount": 0,
+          "name": "SkullMaxilla",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/SkullMaxilla"
+        },
+        {
+          "childCount": 0,
+          "name": "SkullMouthGap",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/SkullMouthGap"
+        },
+        {
+          "childCount": 0,
+          "name": "SkullJaw",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/SkullJaw"
+        },
+        {
+          "childCount": 0,
+          "name": "Tooth0",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/Tooth0"
+        },
+        {
+          "childCount": 0,
+          "name": "Tooth1",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/Tooth1"
+        },
+        {
+          "childCount": 0,
+          "name": "Tooth2",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/Tooth2"
+        },
+        {
+          "childCount": 0,
+          "name": "Tooth3",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/Tooth3"
+        },
+        {
+          "childCount": 0,
+          "name": "Tooth4",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/Tooth4"
+        },
+        {
+          "childCount": 0,
+          "name": "Tooth5",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/Tooth5"
+        },
+        {
+          "childCount": 9,
+          "name": "FlameRoot",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot",
+          "children": [
+            {
+              "childCount": 1,
+              "name": "FlameBasePivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameBasePivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameBaseMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameBasePivot/FlameBaseMesh"
+                }
+              ]
+            },
+            {
+              "childCount": 1,
+              "name": "FlameAPivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameAPivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameAMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameAPivot/FlameAMesh"
+                }
+              ]
+            },
+            {
+              "childCount": 1,
+              "name": "FlameBPivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameBPivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameBMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameBPivot/FlameBMesh"
+                }
+              ]
+            },
+            {
+              "childCount": 1,
+              "name": "FlameCPivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameCPivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameCMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameCPivot/FlameCMesh"
+                }
+              ]
+            },
+            {
+              "childCount": 1,
+              "name": "FlameDPivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameDPivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameDMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameDPivot/FlameDMesh"
+                }
+              ]
+            },
+            {
+              "childCount": 1,
+              "name": "FlameEPivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameEPivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameEMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameEPivot/FlameEMesh"
+                }
+              ]
+            },
+            {
+              "childCount": 1,
+              "name": "FlameFPivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameFPivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameFMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameFPivot/FlameFMesh"
+                }
+              ]
+            },
+            {
+              "childCount": 1,
+              "name": "FlameCorePivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameCorePivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameCoreMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameCorePivot/FlameCoreMesh"
+                }
+              ]
+            },
+            {
+              "childCount": 1,
+              "name": "FlameHotPivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameHotPivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameHotMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameHotPivot/FlameHotMesh"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "treeTruncated": false,
+    "nodeNameDiagnostics": null
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-q3CK0h/report.json",
+    "frames": []
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "request": {
+      "nodePath": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot",
+      "view": "tree",
+      "maxDepth": 3
+    },
+    "schemaVersion": 2,
+    "source": {
+      "coordinateSpace": "world",
+      "kind": "model-glb",
+      "filePath": "wprefabs/ghost-knight/assets/models/model-ghost-knight/package/model.glb"
+    },
+    "tree": {
+      "childCount": 20,
+      "name": "SkullPivot",
+      "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot",
+      "children": [
+        {
+          "childCount": 0,
+          "name": "SkullShell",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/SkullShell"
+        },
+        {
+          "childCount": 0,
+          "name": "SkullFaceBone",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/SkullFaceBone"
+        },
+        {
+          "childCount": 0,
+          "name": "SkullBrow",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/SkullBrow"
+        },
+        {
+          "childCount": 0,
+          "name": "SkullCheekL",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/SkullCheekL"
+        },
+        {
+          "childCount": 0,
+          "name": "SkullCheekR",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/SkullCheekR"
+        },
+        {
+          "childCount": 0,
+          "name": "EyeSocket0",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/EyeSocket0"
+        },
+        {
+          "childCount": 0,
+          "name": "EyeEmber0",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/EyeEmber0"
+        },
+        {
+          "childCount": 0,
+          "name": "EyeSocket1",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/EyeSocket1"
+        },
+        {
+          "childCount": 0,
+          "name": "EyeEmber1",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/EyeEmber1"
+        },
+        {
+          "childCount": 0,
+          "name": "NoseCavity",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/NoseCavity"
+        },
+        {
+          "childCount": 0,
+          "name": "SkullMaxilla",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/SkullMaxilla"
+        },
+        {
+          "childCount": 0,
+          "name": "SkullMouthGap",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/SkullMouthGap"
+        },
+        {
+          "childCount": 0,
+          "name": "SkullJaw",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/SkullJaw"
+        },
+        {
+          "childCount": 0,
+          "name": "Tooth0",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/Tooth0"
+        },
+        {
+          "childCount": 0,
+          "name": "Tooth1",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/Tooth1"
+        },
+        {
+          "childCount": 0,
+          "name": "Tooth2",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/Tooth2"
+        },
+        {
+          "childCount": 0,
+          "name": "Tooth3",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/Tooth3"
+        },
+        {
+          "childCount": 0,
+          "name": "Tooth4",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/Tooth4"
+        },
+        {
+          "childCount": 0,
+          "name": "Tooth5",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/Tooth5"
+        },
+        {
+          "childCount": 9,
+          "name": "FlameRoot",
+          "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot",
+          "children": [
+            {
+              "childCount": 1,
+              "name": "FlameBasePivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameBasePivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameBaseMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameBasePivot/FlameBaseMesh"
+                }
+              ]
+            },
+            {
+              "childCount": 1,
+              "name": "FlameAPivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameAPivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameAMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameAPivot/FlameAMesh"
+                }
+              ]
+            },
+            {
+              "childCount": 1,
+              "name": "FlameBPivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameBPivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameBMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameBPivot/FlameBMesh"
+                }
+              ]
+            },
+            {
+              "childCount": 1,
+              "name": "FlameCPivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameCPivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameCMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameCPivot/FlameCMesh"
+                }
+              ]
+            },
+            {
+              "childCount": 1,
+              "name": "FlameDPivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameDPivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameDMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameDPivot/FlameDMesh"
+                }
+              ]
+            },
+            {
+              "childCount": 1,
+              "name": "FlameEPivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameEPivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameEMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameEPivot/FlameEMesh"
+                }
+              ]
+            },
+            {
+              "childCount": 1,
+              "name": "FlameFPivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameFPivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameFMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameFPivot/FlameFMesh"
+                }
+              ]
+            },
+            {
+              "childCount": 1,
+              "name": "FlameCorePivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameCorePivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameCoreMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameCorePivot/FlameCoreMesh"
+                }
+              ]
+            },
+            {
+              "childCount": 1,
+              "name": "FlameHotPivot",
+              "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameHotPivot",
+              "children": [
+                {
+                  "childCount": 0,
+                  "name": "FlameHotMesh",
+                  "path": "GhostKnightRoot/MotionRoot/HipsPivot/TorsoPivot/HeadPivot/SkullPivot/FlameRoot/FlameHotPivot/FlameHotMesh"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "modelPath": "wprefabs/ghost-knight/assets/models/model-ghost-knight/package/model.glb",
+    "sourceSha256": "6b0f7b6ebaa2edfbefb7999734544845dd300711afb89836888bb2065b320fa1",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "GhostKnightRoot"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "MotionRoot"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "HipsPivot"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "PelvisShell"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "TorsoPivot"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "WaistShell"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "ChestShell"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "ChestRidge"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "ChestRidgePoint"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "ChestPlate"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "ChestPlateTrim"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "ChestRib0"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "ChestRib1"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "ChestEmberSlit0"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "ChestEmberSlit1"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "ChestEmberSlit2"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "ShoulderYoke"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "ShoulderYokeTrim"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "PauldronL"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "PauldronShellL"
+      },
+      {
+        "nodeIndex": 20,
+        "name": "PauldronLowerL"
+      },
+      {
+        "nodeIndex": 21,
+        "name": "PauldronFinialL"
+      },
+      {
+        "nodeIndex": 22,
+        "name": "PauldronRimL"
+      },
+      {
+        "nodeIndex": 23,
+        "name": "PauldronR"
+      },
+      {
+        "nodeIndex": 24,
+        "name": "PauldronShellR"
+      },
+      {
+        "nodeIndex": 25,
+        "name": "PauldronLowerR"
+      },
+      {
+        "nodeIndex": 26,
+        "name": "PauldronFinialR"
+      },
+      {
+        "nodeIndex": 27,
+        "name": "PauldronRimR"
+      },
+      {
+        "nodeIndex": 28,
+        "name": "HeadPivot"
+      },
+      {
+        "nodeIndex": 29,
+        "name": "CrownRoot"
+      },
+      {
+        "nodeIndex": 30,
+        "name": "CrownSpike0"
+      },
+      {
+        "nodeIndex": 31,
+        "name": "CrownSpike1"
+      },
+      {
+        "nodeIndex": 32,
+        "name": "CrownSpike2"
+      },
+      {
+        "nodeIndex": 33,
+        "name": "CrownSpike3"
+      },
+      {
+        "nodeIndex": 34,
+        "name": "CrownSpike4"
+      },
+      {
+        "nodeIndex": 35,
+        "name": "CrownSpike5"
+      },
+      {
+        "nodeIndex": 36,
+        "name": "CrownSpike6"
+      },
+      {
+        "nodeIndex": 37,
+        "name": "CrownSpike7"
+      },
+      {
+        "nodeIndex": 38,
+        "name": "CrownSpike8"
+      },
+      {
+        "nodeIndex": 39,
+        "name": "CrownSpike9"
+      },
+      {
+        "nodeIndex": 40,
+        "name": "CrownSpike10"
+      },
+      {
+        "nodeIndex": 41,
+        "name": "CrownRing"
+      },
+      {
+        "nodeIndex": 42,
+        "name": "NeckColumn"
+      },
+      {
+        "nodeIndex": 43,
+        "name": "SkullPivot"
+      },
+      {
+        "nodeIndex": 44,
+        "name": "SkullShell"
+      },
+      {
+        "nodeIndex": 45,
+        "name": "SkullFaceBone"
+      },
+      {
+        "nodeIndex": 46,
+        "name": "SkullBrow"
+      },
+      {
+        "nodeIndex": 47,
+        "name": "SkullCheekL"
+      },
+      {
+        "nodeIndex": 48,
+        "name": "SkullCheekR"
+      },
+      {
+        "nodeIndex": 49,
+        "name": "EyeSocket0"
+      },
+      {
+        "nodeIndex": 50,
+        "name": "EyeEmber0"
+      },
+      {
+        "nodeIndex": 51,
+        "name": "EyeSocket1"
+      },
+      {
+        "nodeIndex": 52,
+        "name": "EyeEmber1"
+      },
+      {
+        "nodeIndex": 53,
+        "name": "NoseCavity"
+      },
+      {
+        "nodeIndex": 54,
+        "name": "SkullMaxilla"
+      },
+      {
+        "nodeIndex": 55,
+        "name": "SkullMouthGap"
+      },
+      {
+        "nodeIndex": 56,
+        "name": "SkullJaw"
+      },
+      {
+        "nodeIndex": 57,
+        "name": "Tooth0"
+      },
+      {
+        "nodeIndex": 58,
+        "name": "Tooth1"
+      },
+      {
+        "nodeIndex": 59,
+        "name": "Tooth2"
+      },
+      {
+        "nodeIndex": 60,
+        "name": "Tooth3"
+      },
+      {
+        "nodeIndex": 61,
+        "name": "Tooth4"
+      },
+      {
+        "nodeIndex": 62,
+        "name": "Tooth5"
+      },
+      {
+        "nodeIndex": 63,
+        "name": "FlameRoot"
+      },
+      {
+        "nodeIndex": 64,
+        "name": "FlameBasePivot"
+      },
+      {
+        "nodeIndex": 65,
+        "name": "FlameBaseMesh"
+      },
+      {
+        "nodeIndex": 66,
+        "name": "FlameAPivot"
+      },
+      {
+        "nodeIndex": 67,
+        "name": "FlameAMesh"
+      },
+      {
+        "nodeIndex": 68,
+        "name": "FlameBPivot"
+      },
+      {
+        "nodeIndex": 69,
+        "name": "FlameBMesh"
+      },
+      {
+        "nodeIndex": 70,
+        "name": "FlameCPivot"
+      },
+      {
+        "nodeIndex": 71,
+        "name": "FlameCMesh"
+      },
+      {
+        "nodeIndex": 72,
+        "name": "FlameDPivot"
+      },
+      {
+        "nodeIndex": 73,
+        "name": "FlameDMesh"
+      },
+      {
+        "nodeIndex": 74,
+        "name": "FlameEPivot"
+      },
+      {
+        "nodeIndex": 75,
+        "name": "FlameEMesh"
+      },
+      {
+        "nodeIndex": 76,
+        "name": "FlameFPivot"
+      },
+      {
+        "nodeIndex": 77,
+        "name": "FlameFMesh"
+      },
+      {
+        "nodeIndex": 78,
+        "name": "FlameCorePivot"
+      },
+      {
+        "nodeIndex": 79,
+        "name": "FlameCoreMesh"
+      },
+      {
+        "nodeIndex": 80,
+        "name": "FlameHotPivot"
+      },
+      {
+        "nodeIndex": 81,
+        "name": "FlameHotMesh"
+      },
+      {
+        "nodeIndex": 82,
+        "name": "CapeRoot"
+      },
+      {
+        "nodeIndex": 83,
+        "name": "CapeMantle"
+      },
+      {
+        "nodeIndex": 84,
+        "name": "CapeMantleTrim"
+      },
+      {
+        "nodeIndex": 85,
+        "name": "CapeSeg1"
+      },
+      {
+        "nodeIndex": 86,
+        "name": "CapeSheet1"
+      },
+      {
+        "nodeIndex": 87,
+        "name": "CapeSeg2"
+      },
+      {
+        "nodeIndex": 88,
+        "name": "CapeSheet2"
+      },
+      {
+        "nodeIndex": 89,
+        "name": "CapeSeg3"
+      },
+      {
+        "nodeIndex": 90,
+        "name": "CapeSheet3"
+      },
+      {
+        "nodeIndex": 91,
+        "name": "CapeEmberLining"
+      },
+      {
+        "nodeIndex": 92,
+        "name": "CapeClasp"
+      },
+      {
+        "nodeIndex": 93,
+        "name": "ShoulderL"
+      },
+      {
+        "nodeIndex": 94,
+        "name": "UpperArmL"
+      },
+      {
+        "nodeIndex": 95,
+        "name": "ElbowL"
+      },
+      {
+        "nodeIndex": 96,
+        "name": "ElbowBallL"
+      },
+      {
+        "nodeIndex": 97,
+        "name": "ForearmL"
+      },
+      {
+        "nodeIndex": 98,
+        "name": "HandL"
+      },
+      {
+        "nodeIndex": 99,
+        "name": "WristBallL"
+      },
+      {
+        "nodeIndex": 100,
+        "name": "GauntletCuffL"
+      },
+      {
+        "nodeIndex": 101,
+        "name": "PalmL"
+      },
+      {
+        "nodeIndex": 102,
+        "name": "FingerL0"
+      },
+      {
+        "nodeIndex": 103,
+        "name": "FingerL1"
+      },
+      {
+        "nodeIndex": 104,
+        "name": "FingerL2"
+      },
+      {
+        "nodeIndex": 105,
+        "name": "ShoulderR"
+      },
+      {
+        "nodeIndex": 106,
+        "name": "UpperArmR"
+      },
+      {
+        "nodeIndex": 107,
+        "name": "ElbowR"
+      },
+      {
+        "nodeIndex": 108,
+        "name": "ElbowBallR"
+      },
+      {
+        "nodeIndex": 109,
+        "name": "ForearmR"
+      },
+      {
+        "nodeIndex": 110,
+        "name": "HandR"
+      },
+      {
+        "nodeIndex": 111,
+        "name": "WristBallR"
+      },
+      {
+        "nodeIndex": 112,
+        "name": "GauntletCuffR"
+      },
+      {
+        "nodeIndex": 113,
+        "name": "PalmR"
+      },
+      {
+        "nodeIndex": 114,
+        "name": "FingerR0"
+      },
+      {
+        "nodeIndex": 115,
+        "name": "FingerR1"
+      },
+      {
+        "nodeIndex": 116,
+        "name": "FingerR2"
+      },
+      {
+        "nodeIndex": 117,
+        "name": "SwordPivot"
+      },
+      {
+        "nodeIndex": 118,
+        "name": "SwordGrip"
+      },
+      {
+        "nodeIndex": 119,
+        "name": "SwordPommel"
+      },
+      {
+        "nodeIndex": 120,
+        "name": "SwordGuard"
+      },
+      {
+        "nodeIndex": 121,
+        "name": "SwordGuardCenter"
+      },
+      {
+        "nodeIndex": 122,
+        "name": "SwordGuardTipL"
+      },
+      {
+        "nodeIndex": 123,
+        "name": "SwordGuardTipR"
+      },
+      {
+        "nodeIndex": 124,
+        "name": "SwordBlade"
+      },
+      {
+        "nodeIndex": 125,
+        "name": "SwordFuller"
+      },
+      {
+        "nodeIndex": 126,
+        "name": "SwordFullerBack"
+      },
+      {
+        "nodeIndex": 127,
+        "name": "SwordTipEmber"
+      },
+      {
+        "nodeIndex": 128,
+        "name": "SkirtPlateLong0"
+      },
+      {
+        "nodeIndex": 129,
+        "name": "SkirtSheetLong0"
+      },
+      {
+        "nodeIndex": 130,
+        "name": "SkirtTrim0"
+      },
+      {
+        "nodeIndex": 131,
+        "name": "SkirtPlateLong1"
+      },
+      {
+        "nodeIndex": 132,
+        "name": "SkirtSheetLong1"
+      },
+      {
+        "nodeIndex": 133,
+        "name": "SkirtTrim1"
+      },
+      {
+        "nodeIndex": 134,
+        "name": "SkirtPlateLong2"
+      },
+      {
+        "nodeIndex": 135,
+        "name": "SkirtSheetLong2"
+      },
+      {
+        "nodeIndex": 136,
+        "name": "SkirtTrim2"
+      },
+      {
+        "nodeIndex": 137,
+        "name": "SkirtPlateLong3"
+      },
+      {
+        "nodeIndex": 138,
+        "name": "SkirtSheetLong3"
+      },
+      {
+        "nodeIndex": 139,
+        "name": "SkirtTrim3"
+      },
+      {
+        "nodeIndex": 140,
+        "name": "SkirtPlateLong4"
+      },
+      {
+        "nodeIndex": 141,
+        "name": "SkirtSheetLong4"
+      },
+      {
+        "nodeIndex": 142,
+        "name": "SkirtTrim4"
+      },
+      {
+        "nodeIndex": 143,
+        "name": "SkirtPlateLong5"
+      },
+      {
+        "nodeIndex": 144,
+        "name": "SkirtSheetLong5"
+      },
+      {
+        "nodeIndex": 145,
+        "name": "SkirtTrim5"
+      },
+      {
+        "nodeIndex": 146,
+        "name": "SkirtPlateLong6"
+      },
+      {
+        "nodeIndex": 147,
+        "name": "SkirtSheetLong6"
+      },
+      {
+        "nodeIndex": 148,
+        "name": "SkirtTrim6"
+      },
+      {
+        "nodeIndex": 149,
+        "name": "SkirtPlateLong7"
+      },
+      {
+        "nodeIndex": 150,
+        "name": "SkirtSheetLong7"
+      },
+      {
+        "nodeIndex": 151,
+        "name": "SkirtTrim7"
+      },
+      {
+        "nodeIndex": 152,
+        "name": "SkirtPlateShort0"
+      },
+      {
+        "nodeIndex": 153,
+        "name": "SkirtSheetShort0"
+      },
+      {
+        "nodeIndex": 154,
+        "name": "SkirtPlateShort1"
+      },
+      {
+        "nodeIndex": 155,
+        "name": "SkirtSheetShort1"
+      },
+      {
+        "nodeIndex": 156,
+        "name": "SkirtPlateShort2"
+      },
+      {
+        "nodeIndex": 157,
+        "name": "SkirtSheetShort2"
+      },
+      {
+        "nodeIndex": 158,
+        "name": "SkirtPlateShort3"
+      },
+      {
+        "nodeIndex": 159,
+        "name": "SkirtSheetShort3"
+      },
+      {
+        "nodeIndex": 160,
+        "name": "SkirtPlateShort4"
+      },
+      {
+        "nodeIndex": 161,
+        "name": "SkirtSheetShort4"
+      },
+      {
+        "nodeIndex": 162,
+        "name": "SkirtPlateShort5"
+      },
+      {
+        "nodeIndex": 163,
+        "name": "SkirtSheetShort5"
+      },
+      {
+        "nodeIndex": 164,
+        "name": "BeltRing"
+      },
+      {
+        "nodeIndex": 165,
+        "name": "BeltBuckle"
+      },
+      {
+        "nodeIndex": 166,
+        "name": "ThighL"
+      },
+      {
+        "nodeIndex": 167,
+        "name": "HipBallL"
+      },
+      {
+        "nodeIndex": 168,
+        "name": "ThighBoneL"
+      },
+      {
+        "nodeIndex": 169,
+        "name": "ThighPlateL"
+      },
+      {
+        "nodeIndex": 170,
+        "name": "KneeL"
+      },
+      {
+        "nodeIndex": 171,
+        "name": "KneeBallL"
+      },
+      {
+        "nodeIndex": 172,
+        "name": "KneeSpikeL"
+      },
+      {
+        "nodeIndex": 173,
+        "name": "ShinBoneL"
+      },
+      {
+        "nodeIndex": 174,
+        "name": "GreaveL"
+      },
+      {
+        "nodeIndex": 175,
+        "name": "AnkleL"
+      },
+      {
+        "nodeIndex": 176,
+        "name": "AnkleBallL"
+      },
+      {
+        "nodeIndex": 177,
+        "name": "FootL"
+      },
+      {
+        "nodeIndex": 178,
+        "name": "FootHeelL"
+      },
+      {
+        "nodeIndex": 179,
+        "name": "FootToeL"
+      },
+      {
+        "nodeIndex": 180,
+        "name": "FootTipEmberL"
+      },
+      {
+        "nodeIndex": 181,
+        "name": "FootSoleL"
+      },
+      {
+        "nodeIndex": 182,
+        "name": "ThighR"
+      },
+      {
+        "nodeIndex": 183,
+        "name": "HipBallR"
+      },
+      {
+        "nodeIndex": 184,
+        "name": "ThighBoneR"
+      },
+      {
+        "nodeIndex": 185,
+        "name": "ThighPlateR"
+      },
+      {
+        "nodeIndex": 186,
+        "name": "KneeR"
+      },
+      {
+        "nodeIndex": 187,
+        "name": "KneeBallR"
+      },
+      {
+        "nodeIndex": 188,
+        "name": "KneeSpikeR"
+      },
+      {
+        "nodeIndex": 189,
+        "name": "ShinBoneR"
+      },
+      {
+        "nodeIndex": 190,
+        "name": "GreaveR"
+      },
+      {
+        "nodeIndex": 191,
+        "name": "AnkleR"
+      },
+      {
+        "nodeIndex": 192,
+        "name": "AnkleBallR"
+      },
+      {
+        "nodeIndex": 193,
+        "name": "FootR"
+      },
+      {
+        "nodeIndex": 194,
+        "name": "FootHeelR"
+      },
+      {
+        "nodeIndex": 195,
+        "name": "FootToeR"
+      },
+      {
+        "nodeIndex": 196,
+        "name": "FootTipEmberR"
+      },
+      {
+        "nodeIndex": 197,
+        "name": "FootSoleR"
+      }
+    ]
+  }
+}

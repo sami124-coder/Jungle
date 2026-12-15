@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "9eb18d01fb91b22b45cf8f40442730699a971c6044d4a67236f860cba4d11b5d",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "ui.glb",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/eh36aqmjhuvzd9b0.glb",
+    "contentHash": "464d5f2b81e4cca6ba4fc7549147ee458257193cebc8044b4ecaccaba492d17c",
+    "displayName": "角色切换界面"
+  }
+}

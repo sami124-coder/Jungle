@@ -1,0 +1,2741 @@
+{
+  "modelPath": "wprefabs/ghost-knight/assets/models/model-ghost-knight/package/model.glb",
+  "sourceSha256": "bfac41d1bbecb951837fac38bcda50b457844b10676fe6028354e1c569a61094",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "GhostKnightRoot"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "MotionRoot"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "HipsPivot"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "PelvisShell"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "TorsoPivot"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "WaistShell"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "ChestShell"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "ChestRidge"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "ChestRidgePoint"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "ChestPlate"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "ChestPlateTrim"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "ChestRib0"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "ChestRib1"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "ChestEmberSlit0"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "ChestEmberSlit1"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "ChestEmberSlit2"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "ShoulderYoke"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "ShoulderYokeTrim"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "PauldronL"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "PauldronShellL"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "PauldronLowerL"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "PauldronFinialL"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "PauldronRimL"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "PauldronR"
+    },
+    {
+      "nodeIndex": 24,
+      "name": "PauldronShellR"
+    },
+    {
+      "nodeIndex": 25,
+      "name": "PauldronLowerR"
+    },
+    {
+      "nodeIndex": 26,
+      "name": "PauldronFinialR"
+    },
+    {
+      "nodeIndex": 27,
+      "name": "PauldronRimR"
+    },
+    {
+      "nodeIndex": 28,
+      "name": "HeadPivot"
+    },
+    {
+      "nodeIndex": 29,
+      "name": "CrownRoot"
+    },
+    {
+      "nodeIndex": 30,
+      "name": "CrownSpike0"
+    },
+    {
+      "nodeIndex": 31,
+      "name": "CrownSpike1"
+    },
+    {
+      "nodeIndex": 32,
+      "name": "CrownSpike2"
+    },
+    {
+      "nodeIndex": 33,
+      "name": "CrownSpike3"
+    },
+    {
+      "nodeIndex": 34,
+      "name": "CrownSpike4"
+    },
+    {
+      "nodeIndex": 35,
+      "name": "CrownSpike5"
+    },
+    {
+      "nodeIndex": 36,
+      "name": "CrownSpike6"
+    },
+    {
+      "nodeIndex": 37,
+      "name": "CrownSpike7"
+    },
+    {
+      "nodeIndex": 38,
+      "name": "CrownSpike8"
+    },
+    {
+      "nodeIndex": 39,
+      "name": "CrownSpike9"
+    },
+    {
+      "nodeIndex": 40,
+      "name": "CrownSpike10"
+    },
+    {
+      "nodeIndex": 41,
+      "name": "CrownRing"
+    },
+    {
+      "nodeIndex": 42,
+      "name": "NeckColumn"
+    },
+    {
+      "nodeIndex": 43,
+      "name": "SkullPivot"
+    },
+    {
+      "nodeIndex": 44,
+      "name": "SkullShell"
+    },
+    {
+      "nodeIndex": 45,
+      "name": "SkullFaceBone"
+    },
+    {
+      "nodeIndex": 46,
+      "name": "SkullBrow0"
+    },
+    {
+      "nodeIndex": 47,
+      "name": "SkullBrow1"
+    },
+    {
+      "nodeIndex": 48,
+      "name": "SkullCheekL"
+    },
+    {
+      "nodeIndex": 49,
+      "name": "SkullCheekR"
+    },
+    {
+      "nodeIndex": 50,
+      "name": "EyeSocket0"
+    },
+    {
+      "nodeIndex": 51,
+      "name": "EyeEmber0"
+    },
+    {
+      "nodeIndex": 52,
+      "name": "EyeSocket1"
+    },
+    {
+      "nodeIndex": 53,
+      "name": "EyeEmber1"
+    },
+    {
+      "nodeIndex": 54,
+      "name": "NoseCavity"
+    },
+    {
+      "nodeIndex": 55,
+      "name": "SkullMaxilla"
+    },
+    {
+      "nodeIndex": 56,
+      "name": "SkullMouthGap"
+    },
+    {
+      "nodeIndex": 57,
+      "name": "SkullJaw"
+    },
+    {
+      "nodeIndex": 58,
+      "name": "Tooth0"
+    },
+    {
+      "nodeIndex": 59,
+      "name": "Tooth1"
+    },
+    {
+      "nodeIndex": 60,
+      "name": "Tooth2"
+    },
+    {
+      "nodeIndex": 61,
+      "name": "Tooth3"
+    },
+    {
+      "nodeIndex": 62,
+      "name": "Tooth4"
+    },
+    {
+      "nodeIndex": 63,
+      "name": "Tooth5"
+    },
+    {
+      "nodeIndex": 64,
+      "name": "FlameRoot"
+    },
+    {
+      "nodeIndex": 65,
+      "name": "FlameBasePivot"
+    },
+    {
+      "nodeIndex": 66,
+      "name": "FlameBaseMesh"
+    },
+    {
+      "nodeIndex": 67,
+      "name": "FlameAPivot"
+    },
+    {
+      "nodeIndex": 68,
+      "name": "FlameAMesh"
+    },
+    {
+      "nodeIndex": 69,
+      "name": "FlameBPivot"
+    },
+    {
+      "nodeIndex": 70,
+      "name": "FlameBMesh"
+    },
+    {
+      "nodeIndex": 71,
+      "name": "FlameCPivot"
+    },
+    {
+      "nodeIndex": 72,
+      "name": "FlameCMesh"
+    },
+    {
+      "nodeIndex": 73,
+      "name": "FlameDPivot"
+    },
+    {
+      "nodeIndex": 74,
+      "name": "FlameDMesh"
+    },
+    {
+      "nodeIndex": 75,
+      "name": "FlameEPivot"
+    },
+    {
+      "nodeIndex": 76,
+      "name": "FlameEMesh"
+    },
+    {
+      "nodeIndex": 77,
+      "name": "FlameFPivot"
+    },
+    {
+      "nodeIndex": 78,
+      "name": "FlameFMesh"
+    },
+    {
+      "nodeIndex": 79,
+      "name": "FlameGPivot"
+    },
+    {
+      "nodeIndex": 80,
+      "name": "FlameGMesh"
+    },
+    {
+      "nodeIndex": 81,
+      "name": "FlameHPivot"
+    },
+    {
+      "nodeIndex": 82,
+      "name": "FlameHMesh"
+    },
+    {
+      "nodeIndex": 83,
+      "name": "FlameIPivot"
+    },
+    {
+      "nodeIndex": 84,
+      "name": "FlameIMesh"
+    },
+    {
+      "nodeIndex": 85,
+      "name": "FlameCorePivot"
+    },
+    {
+      "nodeIndex": 86,
+      "name": "FlameCoreMesh"
+    },
+    {
+      "nodeIndex": 87,
+      "name": "FlameHotPivot"
+    },
+    {
+      "nodeIndex": 88,
+      "name": "FlameHotMesh"
+    },
+    {
+      "nodeIndex": 89,
+      "name": "CapeRoot"
+    },
+    {
+      "nodeIndex": 90,
+      "name": "CapeMantle"
+    },
+    {
+      "nodeIndex": 91,
+      "name": "CapeMantleTrim"
+    },
+    {
+      "nodeIndex": 92,
+      "name": "CapeSeg1"
+    },
+    {
+      "nodeIndex": 93,
+      "name": "CapeSheet1"
+    },
+    {
+      "nodeIndex": 94,
+      "name": "CapeSeg2"
+    },
+    {
+      "nodeIndex": 95,
+      "name": "CapeSheet2"
+    },
+    {
+      "nodeIndex": 96,
+      "name": "CapeSeg3"
+    },
+    {
+      "nodeIndex": 97,
+      "name": "CapeSheet3"
+    },
+    {
+      "nodeIndex": 98,
+      "name": "CapeEmberLining"
+    },
+    {
+      "nodeIndex": 99,
+      "name": "CapeClasp"
+    },
+    {
+      "nodeIndex": 100,
+      "name": "ShoulderL"
+    },
+    {
+      "nodeIndex": 101,
+      "name": "UpperArmL"
+    },
+    {
+      "nodeIndex": 102,
+      "name": "ElbowL"
+    },
+    {
+      "nodeIndex": 103,
+      "name": "ElbowBallL"
+    },
+    {
+      "nodeIndex": 104,
+      "name": "ForearmL"
+    },
+    {
+      "nodeIndex": 105,
+      "name": "HandL"
+    },
+    {
+      "nodeIndex": 106,
+      "name": "WristBallL"
+    },
+    {
+      "nodeIndex": 107,
+      "name": "GauntletCuffL"
+    },
+    {
+      "nodeIndex": 108,
+      "name": "PalmL"
+    },
+    {
+      "nodeIndex": 109,
+      "name": "FingerL0"
+    },
+    {
+      "nodeIndex": 110,
+      "name": "FingerL1"
+    },
+    {
+      "nodeIndex": 111,
+      "name": "FingerL2"
+    },
+    {
+      "nodeIndex": 112,
+      "name": "ShoulderR"
+    },
+    {
+      "nodeIndex": 113,
+      "name": "UpperArmR"
+    },
+    {
+      "nodeIndex": 114,
+      "name": "ElbowR"
+    },
+    {
+      "nodeIndex": 115,
+      "name": "ElbowBallR"
+    },
+    {
+      "nodeIndex": 116,
+      "name": "ForearmR"
+    },
+    {
+      "nodeIndex": 117,
+      "name": "HandR"
+    },
+    {
+      "nodeIndex": 118,
+      "name": "WristBallR"
+    },
+    {
+      "nodeIndex": 119,
+      "name": "GauntletCuffR"
+    },
+    {
+      "nodeIndex": 120,
+      "name": "PalmR"
+    },
+    {
+      "nodeIndex": 121,
+      "name": "FingerR0"
+    },
+    {
+      "nodeIndex": 122,
+      "name": "FingerR1"
+    },
+    {
+      "nodeIndex": 123,
+      "name": "FingerR2"
+    },
+    {
+      "nodeIndex": 124,
+      "name": "SwordPivot"
+    },
+    {
+      "nodeIndex": 125,
+      "name": "SwordGrip"
+    },
+    {
+      "nodeIndex": 126,
+      "name": "SwordPommel"
+    },
+    {
+      "nodeIndex": 127,
+      "name": "SwordGuard"
+    },
+    {
+      "nodeIndex": 128,
+      "name": "SwordGuardCenter"
+    },
+    {
+      "nodeIndex": 129,
+      "name": "SwordGuardTipL"
+    },
+    {
+      "nodeIndex": 130,
+      "name": "SwordGuardTipR"
+    },
+    {
+      "nodeIndex": 131,
+      "name": "SwordBlade"
+    },
+    {
+      "nodeIndex": 132,
+      "name": "SwordFuller"
+    },
+    {
+      "nodeIndex": 133,
+      "name": "SwordFullerBack"
+    },
+    {
+      "nodeIndex": 134,
+      "name": "SwordEdgeBevel0"
+    },
+    {
+      "nodeIndex": 135,
+      "name": "SwordEdgeGlow0"
+    },
+    {
+      "nodeIndex": 136,
+      "name": "SwordEdgeBevel1"
+    },
+    {
+      "nodeIndex": 137,
+      "name": "SwordEdgeGlow1"
+    },
+    {
+      "nodeIndex": 138,
+      "name": "SwordTipEmber"
+    },
+    {
+      "nodeIndex": 139,
+      "name": "SkirtPlateLong0"
+    },
+    {
+      "nodeIndex": 140,
+      "name": "SkirtSheetLong0"
+    },
+    {
+      "nodeIndex": 141,
+      "name": "SkirtTrim0"
+    },
+    {
+      "nodeIndex": 142,
+      "name": "SkirtPlateLong1"
+    },
+    {
+      "nodeIndex": 143,
+      "name": "SkirtSheetLong1"
+    },
+    {
+      "nodeIndex": 144,
+      "name": "SkirtTrim1"
+    },
+    {
+      "nodeIndex": 145,
+      "name": "SkirtPlateLong2"
+    },
+    {
+      "nodeIndex": 146,
+      "name": "SkirtSheetLong2"
+    },
+    {
+      "nodeIndex": 147,
+      "name": "SkirtTrim2"
+    },
+    {
+      "nodeIndex": 148,
+      "name": "SkirtPlateLong3"
+    },
+    {
+      "nodeIndex": 149,
+      "name": "SkirtSheetLong3"
+    },
+    {
+      "nodeIndex": 150,
+      "name": "SkirtTrim3"
+    },
+    {
+      "nodeIndex": 151,
+      "name": "SkirtPlateLong4"
+    },
+    {
+      "nodeIndex": 152,
+      "name": "SkirtSheetLong4"
+    },
+    {
+      "nodeIndex": 153,
+      "name": "SkirtTrim4"
+    },
+    {
+      "nodeIndex": 154,
+      "name": "SkirtPlateLong5"
+    },
+    {
+      "nodeIndex": 155,
+      "name": "SkirtSheetLong5"
+    },
+    {
+      "nodeIndex": 156,
+      "name": "SkirtTrim5"
+    },
+    {
+      "nodeIndex": 157,
+      "name": "SkirtPlateLong6"
+    },
+    {
+      "nodeIndex": 158,
+      "name": "SkirtSheetLong6"
+    },
+    {
+      "nodeIndex": 159,
+      "name": "SkirtTrim6"
+    },
+    {
+      "nodeIndex": 160,
+      "name": "SkirtPlateLong7"
+    },
+    {
+      "nodeIndex": 161,
+      "name": "SkirtSheetLong7"
+    },
+    {
+      "nodeIndex": 162,
+      "name": "SkirtTrim7"
+    },
+    {
+      "nodeIndex": 163,
+      "name": "SkirtPlateShort0"
+    },
+    {
+      "nodeIndex": 164,
+      "name": "SkirtSheetShort0"
+    },
+    {
+      "nodeIndex": 165,
+      "name": "SkirtPlateShort1"
+    },
+    {
+      "nodeIndex": 166,
+      "name": "SkirtSheetShort1"
+    },
+    {
+      "nodeIndex": 167,
+      "name": "SkirtPlateShort2"
+    },
+    {
+      "nodeIndex": 168,
+      "name": "SkirtSheetShort2"
+    },
+    {
+      "nodeIndex": 169,
+      "name": "SkirtPlateShort3"
+    },
+    {
+      "nodeIndex": 170,
+      "name": "SkirtSheetShort3"
+    },
+    {
+      "nodeIndex": 171,
+      "name": "SkirtPlateShort4"
+    },
+    {
+      "nodeIndex": 172,
+      "name": "SkirtSheetShort4"
+    },
+    {
+      "nodeIndex": 173,
+      "name": "SkirtPlateShort5"
+    },
+    {
+      "nodeIndex": 174,
+      "name": "SkirtSheetShort5"
+    },
+    {
+      "nodeIndex": 175,
+      "name": "BeltRing"
+    },
+    {
+      "nodeIndex": 176,
+      "name": "BeltBuckle"
+    },
+    {
+      "nodeIndex": 177,
+      "name": "ThighL"
+    },
+    {
+      "nodeIndex": 178,
+      "name": "HipBallL"
+    },
+    {
+      "nodeIndex": 179,
+      "name": "ThighBoneL"
+    },
+    {
+      "nodeIndex": 180,
+      "name": "ThighPlateL"
+    },
+    {
+      "nodeIndex": 181,
+      "name": "KneeL"
+    },
+    {
+      "nodeIndex": 182,
+      "name": "KneeBallL"
+    },
+    {
+      "nodeIndex": 183,
+      "name": "KneeSpikeL"
+    },
+    {
+      "nodeIndex": 184,
+      "name": "ShinBoneL"
+    },
+    {
+      "nodeIndex": 185,
+      "name": "GreaveL"
+    },
+    {
+      "nodeIndex": 186,
+      "name": "AnkleL"
+    },
+    {
+      "nodeIndex": 187,
+      "name": "AnkleBallL"
+    },
+    {
+      "nodeIndex": 188,
+      "name": "FootL"
+    },
+    {
+      "nodeIndex": 189,
+      "name": "FootHeelL"
+    },
+    {
+      "nodeIndex": 190,
+      "name": "FootToeL"
+    },
+    {
+      "nodeIndex": 191,
+      "name": "FootTipEmberL"
+    },
+    {
+      "nodeIndex": 192,
+      "name": "FootSoleL"
+    },
+    {
+      "nodeIndex": 193,
+      "name": "ThighR"
+    },
+    {
+      "nodeIndex": 194,
+      "name": "HipBallR"
+    },
+    {
+      "nodeIndex": 195,
+      "name": "ThighBoneR"
+    },
+    {
+      "nodeIndex": 196,
+      "name": "ThighPlateR"
+    },
+    {
+      "nodeIndex": 197,
+      "name": "KneeR"
+    },
+    {
+      "nodeIndex": 198,
+      "name": "KneeBallR"
+    },
+    {
+      "nodeIndex": 199,
+      "name": "KneeSpikeR"
+    },
+    {
+      "nodeIndex": 200,
+      "name": "ShinBoneR"
+    },
+    {
+      "nodeIndex": 201,
+      "name": "GreaveR"
+    },
+    {
+      "nodeIndex": 202,
+      "name": "AnkleR"
+    },
+    {
+      "nodeIndex": 203,
+      "name": "AnkleBallR"
+    },
+    {
+      "nodeIndex": 204,
+      "name": "FootR"
+    },
+    {
+      "nodeIndex": 205,
+      "name": "FootHeelR"
+    },
+    {
+      "nodeIndex": 206,
+      "name": "FootToeR"
+    },
+    {
+      "nodeIndex": 207,
+      "name": "FootTipEmberR"
+    },
+    {
+      "nodeIndex": 208,
+      "name": "FootSoleR"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "bfac41d1bbecb951837fac38bcda50b457844b10676fe6028354e1c569a61094",
+  "animations": [
+    {
+      "animationIndex": 0,
+      "animationName": "Idle",
+      "duration": 4,
+      "channels": [
+        {
+          "nodeIndex": 1,
+          "nodeName": "MotionRoot",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "HipsPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "TorsoPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "HeadPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 43,
+          "nodeName": "SkullPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 65,
+          "nodeName": "FlameBasePivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 65,
+          "nodeName": "FlameBasePivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 67,
+          "nodeName": "FlameAPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 67,
+          "nodeName": "FlameAPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 69,
+          "nodeName": "FlameBPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 69,
+          "nodeName": "FlameBPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 71,
+          "nodeName": "FlameCPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 71,
+          "nodeName": "FlameCPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 73,
+          "nodeName": "FlameDPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 73,
+          "nodeName": "FlameDPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 75,
+          "nodeName": "FlameEPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 75,
+          "nodeName": "FlameEPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 77,
+          "nodeName": "FlameFPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 77,
+          "nodeName": "FlameFPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 79,
+          "nodeName": "FlameGPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 79,
+          "nodeName": "FlameGPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 81,
+          "nodeName": "FlameHPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 81,
+          "nodeName": "FlameHPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 83,
+          "nodeName": "FlameIPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 83,
+          "nodeName": "FlameIPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 85,
+          "nodeName": "FlameCorePivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 85,
+          "nodeName": "FlameCorePivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 87,
+          "nodeName": "FlameHotPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 87,
+          "nodeName": "FlameHotPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 92,
+          "nodeName": "CapeSeg1",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 94,
+          "nodeName": "CapeSeg2",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 96,
+          "nodeName": "CapeSeg3",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 100,
+          "nodeName": "ShoulderL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 102,
+          "nodeName": "ElbowL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 105,
+          "nodeName": "HandL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 112,
+          "nodeName": "ShoulderR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 114,
+          "nodeName": "ElbowR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 117,
+          "nodeName": "HandR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 124,
+          "nodeName": "SwordPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 177,
+          "nodeName": "ThighL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 181,
+          "nodeName": "KneeL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 186,
+          "nodeName": "AnkleL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 193,
+          "nodeName": "ThighR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 197,
+          "nodeName": "KneeR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 202,
+          "nodeName": "AnkleR",
+          "path": "rotation"
+        }
+      ],
+      "name": "Idle"
+    },
+    {
+      "animationIndex": 1,
+      "animationName": "Walk",
+      "duration": 1,
+      "channels": [
+        {
+          "nodeIndex": 1,
+          "nodeName": "MotionRoot",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "HipsPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "TorsoPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "HeadPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 43,
+          "nodeName": "SkullPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 65,
+          "nodeName": "FlameBasePivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 65,
+          "nodeName": "FlameBasePivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 67,
+          "nodeName": "FlameAPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 67,
+          "nodeName": "FlameAPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 69,
+          "nodeName": "FlameBPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 69,
+          "nodeName": "FlameBPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 71,
+          "nodeName": "FlameCPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 71,
+          "nodeName": "FlameCPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 73,
+          "nodeName": "FlameDPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 73,
+          "nodeName": "FlameDPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 75,
+          "nodeName": "FlameEPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 75,
+          "nodeName": "FlameEPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 77,
+          "nodeName": "FlameFPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 77,
+          "nodeName": "FlameFPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 79,
+          "nodeName": "FlameGPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 79,
+          "nodeName": "FlameGPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 81,
+          "nodeName": "FlameHPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 81,
+          "nodeName": "FlameHPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 83,
+          "nodeName": "FlameIPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 83,
+          "nodeName": "FlameIPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 85,
+          "nodeName": "FlameCorePivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 85,
+          "nodeName": "FlameCorePivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 87,
+          "nodeName": "FlameHotPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 87,
+          "nodeName": "FlameHotPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 92,
+          "nodeName": "CapeSeg1",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 94,
+          "nodeName": "CapeSeg2",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 96,
+          "nodeName": "CapeSeg3",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 100,
+          "nodeName": "ShoulderL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 102,
+          "nodeName": "ElbowL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 105,
+          "nodeName": "HandL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 112,
+          "nodeName": "ShoulderR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 114,
+          "nodeName": "ElbowR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 117,
+          "nodeName": "HandR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 124,
+          "nodeName": "SwordPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 177,
+          "nodeName": "ThighL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 181,
+          "nodeName": "KneeL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 186,
+          "nodeName": "AnkleL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 193,
+          "nodeName": "ThighR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 197,
+          "nodeName": "KneeR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 202,
+          "nodeName": "AnkleR",
+          "path": "rotation"
+        }
+      ],
+      "name": "Walk"
+    },
+    {
+      "animationIndex": 2,
+      "animationName": "Run",
+      "duration": 0.6800000071525574,
+      "channels": [
+        {
+          "nodeIndex": 1,
+          "nodeName": "MotionRoot",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "HipsPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "TorsoPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "HeadPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 43,
+          "nodeName": "SkullPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 65,
+          "nodeName": "FlameBasePivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 65,
+          "nodeName": "FlameBasePivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 67,
+          "nodeName": "FlameAPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 67,
+          "nodeName": "FlameAPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 69,
+          "nodeName": "FlameBPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 69,
+          "nodeName": "FlameBPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 71,
+          "nodeName": "FlameCPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 71,
+          "nodeName": "FlameCPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 73,
+          "nodeName": "FlameDPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 73,
+          "nodeName": "FlameDPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 75,
+          "nodeName": "FlameEPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 75,
+          "nodeName": "FlameEPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 77,
+          "nodeName": "FlameFPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 77,
+          "nodeName": "FlameFPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 79,
+          "nodeName": "FlameGPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 79,
+          "nodeName": "FlameGPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 81,
+          "nodeName": "FlameHPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 81,
+          "nodeName": "FlameHPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 83,
+          "nodeName": "FlameIPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 83,
+          "nodeName": "FlameIPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 85,
+          "nodeName": "FlameCorePivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 85,
+          "nodeName": "FlameCorePivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 87,
+          "nodeName": "FlameHotPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 87,
+          "nodeName": "FlameHotPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 92,
+          "nodeName": "CapeSeg1",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 94,
+          "nodeName": "CapeSeg2",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 96,
+          "nodeName": "CapeSeg3",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 100,
+          "nodeName": "ShoulderL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 102,
+          "nodeName": "ElbowL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 105,
+          "nodeName": "HandL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 112,
+          "nodeName": "ShoulderR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 114,
+          "nodeName": "ElbowR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 117,
+          "nodeName": "HandR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 124,
+          "nodeName": "SwordPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 177,
+          "nodeName": "ThighL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 181,
+          "nodeName": "KneeL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 186,
+          "nodeName": "AnkleL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 193,
+          "nodeName": "ThighR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 197,
+          "nodeName": "KneeR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 202,
+          "nodeName": "AnkleR",
+          "path": "rotation"
+        }
+      ],
+      "name": "Run"
+    },
+    {
+      "animationIndex": 3,
+      "animationName": "Turn",
+      "duration": 0.6000000238418579,
+      "channels": [
+        {
+          "nodeIndex": 1,
+          "nodeName": "MotionRoot",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "HipsPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "TorsoPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "HeadPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 43,
+          "nodeName": "SkullPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 65,
+          "nodeName": "FlameBasePivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 65,
+          "nodeName": "FlameBasePivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 67,
+          "nodeName": "FlameAPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 67,
+          "nodeName": "FlameAPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 69,
+          "nodeName": "FlameBPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 69,
+          "nodeName": "FlameBPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 71,
+          "nodeName": "FlameCPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 71,
+          "nodeName": "FlameCPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 73,
+          "nodeName": "FlameDPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 73,
+          "nodeName": "FlameDPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 75,
+          "nodeName": "FlameEPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 75,
+          "nodeName": "FlameEPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 77,
+          "nodeName": "FlameFPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 77,
+          "nodeName": "FlameFPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 79,
+          "nodeName": "FlameGPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 79,
+          "nodeName": "FlameGPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 81,
+          "nodeName": "FlameHPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 81,
+          "nodeName": "FlameHPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 83,
+          "nodeName": "FlameIPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 83,
+          "nodeName": "FlameIPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 85,
+          "nodeName": "FlameCorePivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 85,
+          "nodeName": "FlameCorePivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 87,
+          "nodeName": "FlameHotPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 87,
+          "nodeName": "FlameHotPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 92,
+          "nodeName": "CapeSeg1",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 94,
+          "nodeName": "CapeSeg2",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 96,
+          "nodeName": "CapeSeg3",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 100,
+          "nodeName": "ShoulderL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 102,
+          "nodeName": "ElbowL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 105,
+          "nodeName": "HandL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 112,
+          "nodeName": "ShoulderR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 114,
+          "nodeName": "ElbowR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 117,
+          "nodeName": "HandR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 124,
+          "nodeName": "SwordPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 177,
+          "nodeName": "ThighL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 181,
+          "nodeName": "KneeL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 186,
+          "nodeName": "AnkleL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 193,
+          "nodeName": "ThighR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 197,
+          "nodeName": "KneeR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 202,
+          "nodeName": "AnkleR",
+          "path": "rotation"
+        }
+      ],
+      "name": "Turn"
+    },
+    {
+      "animationIndex": 4,
+      "animationName": "WalkStart",
+      "duration": 0.5,
+      "channels": [
+        {
+          "nodeIndex": 1,
+          "nodeName": "MotionRoot",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "HipsPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "TorsoPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "HeadPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 43,
+          "nodeName": "SkullPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 65,
+          "nodeName": "FlameBasePivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 65,
+          "nodeName": "FlameBasePivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 67,
+          "nodeName": "FlameAPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 67,
+          "nodeName": "FlameAPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 69,
+          "nodeName": "FlameBPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 69,
+          "nodeName": "FlameBPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 71,
+          "nodeName": "FlameCPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 71,
+          "nodeName": "FlameCPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 73,
+          "nodeName": "FlameDPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 73,
+          "nodeName": "FlameDPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 75,
+          "nodeName": "FlameEPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 75,
+          "nodeName": "FlameEPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 77,
+          "nodeName": "FlameFPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 77,
+          "nodeName": "FlameFPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 79,
+          "nodeName": "FlameGPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 79,
+          "nodeName": "FlameGPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 81,
+          "nodeName": "FlameHPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 81,
+          "nodeName": "FlameHPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 83,
+          "nodeName": "FlameIPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 83,
+          "nodeName": "FlameIPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 85,
+          "nodeName": "FlameCorePivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 85,
+          "nodeName": "FlameCorePivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 87,
+          "nodeName": "FlameHotPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 87,
+          "nodeName": "FlameHotPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 92,
+          "nodeName": "CapeSeg1",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 94,
+          "nodeName": "CapeSeg2",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 96,
+          "nodeName": "CapeSeg3",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 100,
+          "nodeName": "ShoulderL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 102,
+          "nodeName": "ElbowL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 105,
+          "nodeName": "HandL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 112,
+          "nodeName": "ShoulderR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 114,
+          "nodeName": "ElbowR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 117,
+          "nodeName": "HandR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 124,
+          "nodeName": "SwordPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 177,
+          "nodeName": "ThighL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 181,
+          "nodeName": "KneeL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 186,
+          "nodeName": "AnkleL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 193,
+          "nodeName": "ThighR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 197,
+          "nodeName": "KneeR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 202,
+          "nodeName": "AnkleR",
+          "path": "rotation"
+        }
+      ],
+      "name": "WalkStart"
+    },
+    {
+      "animationIndex": 5,
+      "animationName": "Stop",
+      "duration": 0.5,
+      "channels": [
+        {
+          "nodeIndex": 1,
+          "nodeName": "MotionRoot",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "HipsPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "TorsoPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "HeadPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 43,
+          "nodeName": "SkullPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 65,
+          "nodeName": "FlameBasePivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 65,
+          "nodeName": "FlameBasePivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 67,
+          "nodeName": "FlameAPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 67,
+          "nodeName": "FlameAPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 69,
+          "nodeName": "FlameBPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 69,
+          "nodeName": "FlameBPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 71,
+          "nodeName": "FlameCPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 71,
+          "nodeName": "FlameCPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 73,
+          "nodeName": "FlameDPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 73,
+          "nodeName": "FlameDPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 75,
+          "nodeName": "FlameEPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 75,
+          "nodeName": "FlameEPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 77,
+          "nodeName": "FlameFPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 77,
+          "nodeName": "FlameFPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 79,
+          "nodeName": "FlameGPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 79,
+          "nodeName": "FlameGPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 81,
+          "nodeName": "FlameHPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 81,
+          "nodeName": "FlameHPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 83,
+          "nodeName": "FlameIPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 83,
+          "nodeName": "FlameIPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 85,
+          "nodeName": "FlameCorePivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 85,
+          "nodeName": "FlameCorePivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 87,
+          "nodeName": "FlameHotPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 87,
+          "nodeName": "FlameHotPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 92,
+          "nodeName": "CapeSeg1",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 94,
+          "nodeName": "CapeSeg2",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 96,
+          "nodeName": "CapeSeg3",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 100,
+          "nodeName": "ShoulderL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 102,
+          "nodeName": "ElbowL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 105,
+          "nodeName": "HandL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 112,
+          "nodeName": "ShoulderR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 114,
+          "nodeName": "ElbowR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 117,
+          "nodeName": "HandR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 124,
+          "nodeName": "SwordPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 177,
+          "nodeName": "ThighL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 181,
+          "nodeName": "KneeL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 186,
+          "nodeName": "AnkleL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 193,
+          "nodeName": "ThighR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 197,
+          "nodeName": "KneeR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 202,
+          "nodeName": "AnkleR",
+          "path": "rotation"
+        }
+      ],
+      "name": "Stop"
+    },
+    {
+      "animationIndex": 6,
+      "animationName": "Jump",
+      "duration": 0.8999999761581421,
+      "channels": [
+        {
+          "nodeIndex": 1,
+          "nodeName": "MotionRoot",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "HipsPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "TorsoPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "HeadPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 43,
+          "nodeName": "SkullPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 65,
+          "nodeName": "FlameBasePivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 65,
+          "nodeName": "FlameBasePivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 67,
+          "nodeName": "FlameAPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 67,
+          "nodeName": "FlameAPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 69,
+          "nodeName": "FlameBPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 69,
+          "nodeName": "FlameBPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 71,
+          "nodeName": "FlameCPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 71,
+          "nodeName": "FlameCPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 73,
+          "nodeName": "FlameDPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 73,
+          "nodeName": "FlameDPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 75,
+          "nodeName": "FlameEPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 75,
+          "nodeName": "FlameEPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 77,
+          "nodeName": "FlameFPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 77,
+          "nodeName": "FlameFPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 79,
+          "nodeName": "FlameGPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 79,
+          "nodeName": "FlameGPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 81,
+          "nodeName": "FlameHPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 81,
+          "nodeName": "FlameHPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 83,
+          "nodeName": "FlameIPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 83,
+          "nodeName": "FlameIPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 85,
+          "nodeName": "FlameCorePivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 85,
+          "nodeName": "FlameCorePivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 87,
+          "nodeName": "FlameHotPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 87,
+          "nodeName": "FlameHotPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 92,
+          "nodeName": "CapeSeg1",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 94,
+          "nodeName": "CapeSeg2",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 96,
+          "nodeName": "CapeSeg3",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 100,
+          "nodeName": "ShoulderL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 102,
+          "nodeName": "ElbowL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 105,
+          "nodeName": "HandL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 112,
+          "nodeName": "ShoulderR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 114,
+          "nodeName": "ElbowR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 117,
+          "nodeName": "HandR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 124,
+          "nodeName": "SwordPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 177,
+          "nodeName": "ThighL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 181,
+          "nodeName": "KneeL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 186,
+          "nodeName": "AnkleL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 193,
+          "nodeName": "ThighR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 197,
+          "nodeName": "KneeR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 202,
+          "nodeName": "AnkleR",
+          "path": "rotation"
+        }
+      ],
+      "name": "Jump"
+    },
+    {
+      "animationIndex": 7,
+      "animationName": "SwordSwing",
+      "duration": 1.100000023841858,
+      "channels": [
+        {
+          "nodeIndex": 1,
+          "nodeName": "MotionRoot",
+          "path": "translation"
+        },
+        {
+          "nodeIndex": 2,
+          "nodeName": "HipsPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 4,
+          "nodeName": "TorsoPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 28,
+          "nodeName": "HeadPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 43,
+          "nodeName": "SkullPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 65,
+          "nodeName": "FlameBasePivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 65,
+          "nodeName": "FlameBasePivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 67,
+          "nodeName": "FlameAPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 67,
+          "nodeName": "FlameAPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 69,
+          "nodeName": "FlameBPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 69,
+          "nodeName": "FlameBPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 71,
+          "nodeName": "FlameCPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 71,
+          "nodeName": "FlameCPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 73,
+          "nodeName": "FlameDPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 73,
+          "nodeName": "FlameDPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 75,
+          "nodeName": "FlameEPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 75,
+          "nodeName": "FlameEPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 77,
+          "nodeName": "FlameFPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 77,
+          "nodeName": "FlameFPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 79,
+          "nodeName": "FlameGPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 79,
+          "nodeName": "FlameGPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 81,
+          "nodeName": "FlameHPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 81,
+          "nodeName": "FlameHPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 83,
+          "nodeName": "FlameIPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 83,
+          "nodeName": "FlameIPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 85,
+          "nodeName": "FlameCorePivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 85,
+          "nodeName": "FlameCorePivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 87,
+          "nodeName": "FlameHotPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 87,
+          "nodeName": "FlameHotPivot",
+          "path": "scale"
+        },
+        {
+          "nodeIndex": 92,
+          "nodeName": "CapeSeg1",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 94,
+          "nodeName": "CapeSeg2",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 96,
+          "nodeName": "CapeSeg3",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 100,
+          "nodeName": "ShoulderL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 102,
+          "nodeName": "ElbowL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 105,
+          "nodeName": "HandL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 112,
+          "nodeName": "ShoulderR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 114,
+          "nodeName": "ElbowR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 117,
+          "nodeName": "HandR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 124,
+          "nodeName": "SwordPivot",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 177,
+          "nodeName": "ThighL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 181,
+          "nodeName": "KneeL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 186,
+          "nodeName": "AnkleL",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 193,
+          "nodeName": "ThighR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 197,
+          "nodeName": "KneeR",
+          "path": "rotation"
+        },
+        {
+          "nodeIndex": 202,
+          "nodeName": "AnkleR",
+          "path": "rotation"
+        }
+      ],
+      "name": "SwordSwing"
+    }
+  ],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X"
+    ],
+    "focus": {
+      "center": [
+        0,
+        0.45,
+        0
+      ],
+      "radius": 0.55
+    }
+  },
+  "framing": "Fixed model-space focus; inspect the full model separately.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-H4H1FF/0-mesh.png"
+    }
+  ]
+}
