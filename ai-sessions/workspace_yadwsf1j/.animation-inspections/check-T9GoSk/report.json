@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-11-27T12:00:57.428Z",
+  "source": {
+    "modelPath": "wprefabs/moonwell-garden/assets/maps/map-moonwell-garden/package/map.glb",
+    "sha256": "1a758e246529bd8986ae4049f87169d233f99687f11d89be31443402e8a379ab",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "1a758e246529bd8986ae4049f87169d233f99687f11d89be31443402e8a379ab"
+  },
+  "request": {
+    "modelPath": "wprefabs/moonwell-garden/assets/maps/map-moonwell-garden/package/map.glb"
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "not_run"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "animationCount": 0,
+    "animations": [],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-T9GoSk/report.json",
+    "frames": []
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/moonwell-garden/assets/maps/map-moonwell-garden/package/map.glb",
+    "sourceSha256": "1a758e246529bd8986ae4049f87169d233f99687f11d89be31443402e8a379ab",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "Environment"
+      },
+      {
+        "nodeIndex": 1,
+        "name": null
+      },
+      {
+        "nodeIndex": 2,
+        "name": "MoonwellGarden_Environment"
+      },
+      {
+        "nodeIndex": 3,
+        "name": null
+      },
+      {
+        "nodeIndex": 4,
+        "name": null
+      },
+      {
+        "nodeIndex": 5,
+        "name": "Pool_RippleOverlay"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "FlowerBed_Flowers"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "Overflow_Fall"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "Overflow_Glow"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "Overflow_Fall"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "Overflow_Glow"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "Overflow_Fall"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "Overflow_Glow"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "Overflow_Fall"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "Overflow_Glow"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "Overflow_Fall"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "Overflow_Glow"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "Overflow_Fall"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "Overflow_Glow"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "Magic_Glow"
+      },
+      {
+        "nodeIndex": 20,
+        "name": null
+      },
+      {
+        "nodeIndex": 21,
+        "name": null
+      },
+      {
+        "nodeIndex": 22,
+        "name": null
+      },
+      {
+        "nodeIndex": 23,
+        "name": null
+      },
+      {
+        "nodeIndex": 24,
+        "name": null
+      },
+      {
+        "nodeIndex": 25,
+        "name": null
+      },
+      {
+        "nodeIndex": 26,
+        "name": null
+      },
+      {
+        "nodeIndex": 27,
+        "name": null
+      },
+      {
+        "nodeIndex": 28,
+        "name": null
+      },
+      {
+        "nodeIndex": 29,
+        "name": null
+      },
+      {
+        "nodeIndex": 30,
+        "name": null
+      },
+      {
+        "nodeIndex": 31,
+        "name": null
+      },
+      {
+        "nodeIndex": 32,
+        "name": null
+      },
+      {
+        "nodeIndex": 33,
+        "name": null
+      },
+      {
+        "nodeIndex": 34,
+        "name": null
+      },
+      {
+        "nodeIndex": 35,
+        "name": null
+      },
+      {
+        "nodeIndex": 36,
+        "name": null
+      },
+      {
+        "nodeIndex": 37,
+        "name": null
+      },
+      {
+        "nodeIndex": 38,
+        "name": null
+      },
+      {
+        "nodeIndex": 39,
+        "name": null
+      },
+      {
+        "nodeIndex": 40,
+        "name": null
+      },
+      {
+        "nodeIndex": 41,
+        "name": null
+      },
+      {
+        "nodeIndex": 42,
+        "name": null
+      },
+      {
+        "nodeIndex": 43,
+        "name": null
+      },
+      {
+        "nodeIndex": 44,
+        "name": null
+      },
+      {
+        "nodeIndex": 45,
+        "name": null
+      },
+      {
+        "nodeIndex": 46,
+        "name": null
+      },
+      {
+        "nodeIndex": 47,
+        "name": null
+      },
+      {
+        "nodeIndex": 48,
+        "name": null
+      },
+      {
+        "nodeIndex": 49,
+        "name": null
+      },
+      {
+        "nodeIndex": 50,
+        "name": null
+      },
+      {
+        "nodeIndex": 51,
+        "name": null
+      },
+      {
+        "nodeIndex": 52,
+        "name": "Water_Mist"
+      },
+      {
+        "nodeIndex": 53,
+        "name": null
+      },
+      {
+        "nodeIndex": 54,
+        "name": null
+      },
+      {
+        "nodeIndex": 55,
+        "name": null
+      },
+      {
+        "nodeIndex": 56,
+        "name": null
+      },
+      {
+        "nodeIndex": 57,
+        "name": null
+      },
+      {
+        "nodeIndex": 58,
+        "name": null
+      },
+      {
+        "nodeIndex": 59,
+        "name": null
+      },
+      {
+        "nodeIndex": 60,
+        "name": null
+      },
+      {
+        "nodeIndex": 61,
+        "name": null
+      },
+      {
+        "nodeIndex": 62,
+        "name": null
+      },
+      {
+        "nodeIndex": 63,
+        "name": null
+      },
+      {
+        "nodeIndex": 64,
+        "name": null
+      },
+      {
+        "nodeIndex": 65,
+        "name": null
+      },
+      {
+        "nodeIndex": 66,
+        "name": null
+      },
+      {
+        "nodeIndex": 67,
+        "name": null
+      },
+      {
+        "nodeIndex": 68,
+        "name": null
+      },
+      {
+        "nodeIndex": 69,
+        "name": null
+      },
+      {
+        "nodeIndex": 70,
+        "name": null
+      },
+      {
+        "nodeIndex": 71,
+        "name": "Platform_Pedestal"
+      },
+      {
+        "nodeIndex": 72,
+        "name": "Platform_CarvedLines"
+      },
+      {
+        "nodeIndex": 73,
+        "name": "Terrace_Paving"
+      },
+      {
+        "nodeIndex": 74,
+        "name": "RuneRing_Grooves"
+      },
+      {
+        "nodeIndex": 75,
+        "name": "RuneRing_Glow"
+      },
+      {
+        "nodeIndex": 76,
+        "name": "Terrace_GoldInlay"
+      },
+      {
+        "nodeIndex": 77,
+        "name": "Pool_Curb"
+      },
+      {
+        "nodeIndex": 78,
+        "name": "Pool_Basin"
+      },
+      {
+        "nodeIndex": 79,
+        "name": "Pool_Runes"
+      },
+      {
+        "nodeIndex": 80,
+        "name": "Pool_Water"
+      },
+      {
+        "nodeIndex": 81,
+        "name": "FlowerBed_Edging"
+      },
+      {
+        "nodeIndex": 82,
+        "name": "FlowerBed_Soil"
+      },
+      {
+        "nodeIndex": 83,
+        "name": "FlowerBed_Foliage"
+      },
+      {
+        "nodeIndex": 84,
+        "name": "FlowerBed_Pebbles"
+      },
+      {
+        "nodeIndex": 85,
+        "name": "TreePits"
+      },
+      {
+        "nodeIndex": 86,
+        "name": "TreePit_Soil"
+      },
+      {
+        "nodeIndex": 87,
+        "name": "RingRailing_Stone"
+      },
+      {
+        "nodeIndex": 88,
+        "name": "PavilionDeck"
+      },
+      {
+        "nodeIndex": 89,
+        "name": "GreatStairs"
+      },
+      {
+        "nodeIndex": 90,
+        "name": "SouthStairs"
+      },
+      {
+        "nodeIndex": 91,
+        "name": "SouthLanding"
+      },
+      {
+        "nodeIndex": 92,
+        "name": "Landing_Lamps"
+      },
+      {
+        "nodeIndex": 93,
+        "name": "Landing_LampGlass"
+      },
+      {
+        "nodeIndex": 94,
+        "name": "Overflow_Trough"
+      },
+      {
+        "nodeIndex": 95,
+        "name": "Overflow_Water"
+      },
+      {
+        "nodeIndex": 96,
+        "name": "Terrace_Petals"
+      },
+      {
+        "nodeIndex": 97,
+        "name": "Railings_Balusters"
+      }
+    ],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "sampledSha256": "1a758e246529bd8986ae4049f87169d233f99687f11d89be31443402e8a379ab",
+    "animations": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "modelPath": "wprefabs/moonwell-garden/assets/models/model-lantern/package/model.glb",
+  "sourceSha256": "edba1c66312de500dd803957383cbfc8feb74da058aee1109c1fa91aea2ccba4",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "LanternRoot"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "StoneBase_LayeredPlinth"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "GoldPost_And_GlassHouse"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "__optimized_merged_material_6"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "__optimized_merged_material_7"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "edba1c66312de500dd803957383cbfc8feb74da058aee1109c1fa91aea2ccba4",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-hjkZ29/0-mesh.png"
+    }
+  ]
+}

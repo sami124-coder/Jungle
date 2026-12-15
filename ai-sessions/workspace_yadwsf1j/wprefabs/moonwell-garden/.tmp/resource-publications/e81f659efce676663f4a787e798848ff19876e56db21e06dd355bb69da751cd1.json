@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "0c3c262c2b641b200979871864007a532ab53bd872d02f411668d289f6207212",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "model.glb",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/ckp0wpo1gimcmsds.glb",
+    "contentHash": "a14b8a1666e28ba94e5ffff2cee8b4dd4238ccc152152a28da9edca2b89853b0",
+    "displayName": "花拱廊"
+  }
+}

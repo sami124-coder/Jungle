@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 4,
+  "resourceId": "model-flower-tree",
+  "displayName": "白花奇幻树",
+  "summary": "金色枝干的白花奇幻树，垂枝层次分明，带蓝紫地被",
+  "nodeMergeBlacklist": [
+    "ModelRoot/TreeTrunk/TreeTrunk_Bark",
+    "ModelRoot/CanopyPivot/CanopyFit/CanopyBranches/CanopyBranches_Bark",
+    "ModelRoot/CanopyPivot/CanopyFit/CanopyBranches/CanopyBranches_Twigs",
+    "ModelRoot/CanopyPivot/CanopyFit/Canopy_WhiteBlossoms",
+    "ModelRoot/CanopyPivot/CanopyFit/Canopy_PurpleBlossoms",
+    "ModelRoot/CanopyPivot/CanopyFit/Canopy_GlowBuds",
+    "ModelRoot/StonePool/StonePool_stone",
+    "ModelRoot/StonePool/StonePool_stoneDark",
+    "ModelRoot/StonePool/StonePool_soil",
+    "ModelRoot/Groundcover/Groundcover_PurpleFlowers",
+    "ModelRoot/Groundcover/Groundcover_PaleFlowers",
+    "ModelRoot/Groundcover/Groundcover_LeafMounds"
+  ]
+}

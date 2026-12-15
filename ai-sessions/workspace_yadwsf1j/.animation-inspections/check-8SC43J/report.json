@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-11-27T11:23:14.835Z",
+  "source": {
+    "modelPath": "wprefabs/moonwell-garden/assets/models/model-crystal-shard/package/model.glb",
+    "sha256": "4b8e12469388bdc0e2f7c0ed1a21d90480b59512904231a3b8bed53bf230c982",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "4b8e12469388bdc0e2f7c0ed1a21d90480b59512904231a3b8bed53bf230c982"
+  },
+  "request": {
+    "modelPath": "wprefabs/moonwell-garden/assets/models/model-crystal-shard/package/model.glb",
+    "render": true
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "images_ready"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "animationCount": 0,
+    "animations": [],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-8SC43J/report.json",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-8SC43J/0-mesh.png"
+      }
+    ]
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/moonwell-garden/assets/models/model-crystal-shard/package/model.glb",
+    "sourceSha256": "4b8e12469388bdc0e2f7c0ed1a21d90480b59512904231a3b8bed53bf230c982",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "CrystalShardRoot"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "ShardVisualPivot"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "ShardRingPivot"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "__optimized_merged_material_0"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "__optimized_merged_material_1"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "__optimized_merged_material_2"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "__optimized_merged_material_4"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "__optimized_merged_material_5"
+      }
+    ],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "sampledSha256": "4b8e12469388bdc0e2f7c0ed1a21d90480b59512904231a3b8bed53bf230c982",
+    "animations": [],
+    "warnings": [],
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ],
+    "renderOptions": {
+      "views": [
+        "+Z",
+        "+X",
+        "-Z"
+      ]
+    },
+    "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-8SC43J/0-mesh.png"
+      }
+    ]
+  }
+}

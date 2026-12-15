@@ -1,0 +1,110 @@
+{
+  "modelPath": "wprefabs/moonwell-garden/assets/models/model-flower-tree/package/model.glb",
+  "sourceSha256": "9635ad5cbb8674967b2c38f0aa628feba97d355d9b76bbc65888cd589d8e7014",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "ModelRoot"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "TreeTrunk"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "CanopyPivot"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "CanopyFit"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "CanopyBranches"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "StonePool"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "Groundcover"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "__optimized_merged_material_6"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "__optimized_merged_material_7"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "__optimized_merged_material_8"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "__optimized_merged_material_9"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "__optimized_merged_material_10"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "9635ad5cbb8674967b2c38f0aa628feba97d355d9b76bbc65888cd589d8e7014",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-4vgcIp/0-mesh.png"
+    }
+  ]
+}

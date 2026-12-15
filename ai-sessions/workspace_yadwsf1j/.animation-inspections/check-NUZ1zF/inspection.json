@@ -1,0 +1,114 @@
+{
+  "modelPath": "wprefabs/moonwell-garden/assets/models/model-arch-gate/package/model.glb",
+  "sourceSha256": "8e84f0ba4bbcf67a38c47e3dd464869b06bc315f324b6c1ab104378af545f2a8",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "ArchGateRoot"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "ArchStructure"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "Left_Column"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "Right_Column"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "TopCornice_Group"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "ArchOrnament"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "GoldVines_SpandrelOrnament"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "TopCornice_GoldDetails"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "ArchFlora_BluePurpleClusters"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "Wisteria_HangingCurtains"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "BannerPivot"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "__optimized_merged_material_6"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "__optimized_merged_material_7"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "8e84f0ba4bbcf67a38c47e3dd464869b06bc315f324b6c1ab104378af545f2a8",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-NUZ1zF/0-mesh.png"
+    }
+  ]
+}

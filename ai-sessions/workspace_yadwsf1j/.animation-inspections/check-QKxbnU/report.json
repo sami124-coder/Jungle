@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-11-27T10:55:30.829Z",
+  "source": {
+    "modelPath": "wprefabs/moonwell-garden/assets/models/model-great-crystal/package/model.glb",
+    "sha256": "1a3be9b45a4fbd9ac55ee74852b965cce44e3a1bc774525675dfd2c521aaa928",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "1a3be9b45a4fbd9ac55ee74852b965cce44e3a1bc774525675dfd2c521aaa928"
+  },
+  "request": {
+    "modelPath": "wprefabs/moonwell-garden/assets/models/model-great-crystal/package/model.glb",
+    "render": true,
+    "renderOptions": "{\"views\":[\"+Z\",\"+X\",\"oblique\"],\"focus\":{\"center\":[0,1.4,0],\"radius\":2.1}}"
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "images_ready"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "animationCount": 0,
+    "animations": [],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-QKxbnU/report.json",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-QKxbnU/0-mesh.png"
+      }
+    ]
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/moonwell-garden/assets/models/model-great-crystal/package/model.glb",
+    "sourceSha256": "1a3be9b45a4fbd9ac55ee74852b965cce44e3a1bc774525675dfd2c521aaa928",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "PreviewModuleRoot"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "CrystalVisualPivot"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "CrystalShell"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "CrystalCore"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "CrystalEdgeGlow"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "CrystalFissures"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "RingsPivot"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "Ring01_Tilt"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "Ring01_Body"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "Ring01_Runes"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "Ring01_Halo"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "Ring02_Tilt"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "Ring02_Body"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "Ring02_Runes"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "Ring02_Halo"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "Ring03_Tilt"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "Ring03_Body"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "Ring03_Runes"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "Ring03_Halo"
+      }
+    ],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "sampledSha256": "1a3be9b45a4fbd9ac55ee74852b965cce44e3a1bc774525675dfd2c521aaa928",
+    "animations": [],
+    "warnings": [],
+    "views": [
+      "+Z",
+      "+X",
+      "oblique"
+    ],
+    "renderOptions": {
+      "views": [
+        "+Z",
+        "+X",
+        "oblique"
+      ],
+      "focus": {
+        "center": [
+          0,
+          1.4,
+          0
+        ],
+        "radius": 2.1
+      }
+    },
+    "framing": "Fixed model-space focus; inspect the full model separately.",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-QKxbnU/0-mesh.png"
+      }
+    ]
+  }
+}

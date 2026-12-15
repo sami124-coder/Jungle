@@ -1,0 +1,110 @@
+{
+  "modelPath": "wprefabs/moonwell-garden/assets/models/model-crystal-cluster/package/model.glb",
+  "sourceSha256": "2a88e89623d89f95fc41f6e806749b5194653794546b420c3e56ad5f2a819531",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "CrystalClusterRoot"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "ClusterRock"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "ClusterCrystals"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "CrystalMain"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "CrystalTall"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "CrystalMid"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "CrystalLow"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "CrystalSmall"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "ClusterFlora"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "__optimized_merged_material_6"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "__optimized_merged_material_7"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "2a88e89623d89f95fc41f6e806749b5194653794546b420c3e56ad5f2a819531",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "oblique"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "oblique"
+    ],
+    "focus": {
+      "center": [
+        0,
+        0.7,
+        0
+      ],
+      "radius": 1.9
+    }
+  },
+  "framing": "Fixed model-space focus; inspect the full model separately.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-zNv2Io/0-mesh.png"
+    }
+  ]
+}

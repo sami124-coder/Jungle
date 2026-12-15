@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-11-27T10:56:13.181Z",
+  "source": {
+    "modelPath": "wprefabs/moonwell-garden/assets/models/model-stone-bench/package/model.glb",
+    "sha256": "98080e3f459603dd3864e533717d72c6e9687d3f1e53aa6859a1ddb984023045",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "98080e3f459603dd3864e533717d72c6e9687d3f1e53aa6859a1ddb984023045"
+  },
+  "request": {
+    "modelPath": "wprefabs/moonwell-garden/assets/models/model-stone-bench/package/model.glb",
+    "render": true
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "images_ready"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "animationCount": 0,
+    "animations": [],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-ZJTodG/report.json",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-ZJTodG/0-mesh.png"
+      }
+    ]
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/moonwell-garden/assets/models/model-stone-bench/package/model.glb",
+    "sourceSha256": "98080e3f459603dd3864e533717d72c6e9687d3f1e53aa6859a1ddb984023045",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "StoneBenchRoot"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "FourLegs_And_Rails"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "SeatSlab_Assembly"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "SeatSlab_Main"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "SeatSlab_UnderApron"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "SeatSlab_FrontNose"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "Backrest_Group"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "GoldScrolls_EndOrnament"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "__optimized_merged_material_0"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "__optimized_merged_material_1"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "__optimized_merged_material_2"
+      }
+    ],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "sampledSha256": "98080e3f459603dd3864e533717d72c6e9687d3f1e53aa6859a1ddb984023045",
+    "animations": [],
+    "warnings": [],
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ],
+    "renderOptions": {
+      "views": [
+        "+Z",
+        "+X",
+        "-Z"
+      ]
+    },
+    "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-ZJTodG/0-mesh.png"
+      }
+    ]
+  }
+}

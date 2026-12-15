@@ -1,0 +1,78 @@
+{
+  "modelPath": "wprefabs/moonwell-garden/assets/models/model-stone-bench/package/model.glb",
+  "sourceSha256": "858f53de973ef005ba31ac1d95cf73a89be9599ec02452ab20112d65dd005555",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "StoneBenchRoot"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "FourLegs_And_Rails"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "SeatSlab_Assembly"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "SeatSlab_Main"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "SeatSlab_UnderApron"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "SeatSlab_FrontNose"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "Backrest_Group"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "GoldScrolls_EndOrnament"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "__optimized_merged_material_2"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "858f53de973ef005ba31ac1d95cf73a89be9599ec02452ab20112d65dd005555",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-PD4Lju/0-mesh.png"
+    }
+  ]
+}

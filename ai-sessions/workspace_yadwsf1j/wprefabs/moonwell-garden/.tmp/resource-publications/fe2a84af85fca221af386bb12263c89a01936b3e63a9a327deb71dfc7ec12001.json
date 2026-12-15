@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "0fd20b2b748e5099acdf3ab214eca13949f72354160cd0526d5049ea587a6958",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "model.glb",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/aawecjxu9akmiois.glb",
+    "contentHash": "c7e256c161e93635d688c3b9c97333379a78f6a7e4db14264b5f3c4823c6d422",
+    "displayName": "月亭"
+  }
+}

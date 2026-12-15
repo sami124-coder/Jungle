@@ -1,0 +1,70 @@
+{
+  "modelPath": "wprefabs/moonwell-garden/assets/models/model-crystal-shard/package/model.glb",
+  "sourceSha256": "4b8e12469388bdc0e2f7c0ed1a21d90480b59512904231a3b8bed53bf230c982",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "CrystalShardRoot"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "ShardVisualPivot"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "ShardRingPivot"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "__optimized_merged_material_5"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "4b8e12469388bdc0e2f7c0ed1a21d90480b59512904231a3b8bed53bf230c982",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-8SC43J/0-mesh.png"
+    }
+  ]
+}

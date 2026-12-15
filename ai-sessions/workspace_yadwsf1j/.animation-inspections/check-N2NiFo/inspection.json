@@ -1,0 +1,86 @@
+{
+  "modelPath": "wprefabs/moonwell-garden/assets/models/model-lantern/package/model.glb",
+  "sourceSha256": "0390ec9dd6ee2ed9598955fa50405fe600c118d1b5ce6febe97be5a69c4e2832",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "LanternRoot"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "StoneBase_LayeredPlinth"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "GoldPost_And_GlassHouse"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "__optimized_merged_material_6"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "__optimized_merged_material_7"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "__optimized_merged_material_8"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "__optimized_merged_material_9"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "0390ec9dd6ee2ed9598955fa50405fe600c118d1b5ce6febe97be5a69c4e2832",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-N2NiFo/0-mesh.png"
+    }
+  ]
+}

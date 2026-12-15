@@ -1,0 +1,1493 @@
+{
+  "captureId": "de9cd8a5-b682-4791-a605-a8bfe50800a6",
+  "sha256": "aa9c0f6c3d6e85123b8b4733805d09b475211bfad3d45d0e2cdc72ab761a09cc",
+  "sessionID": "effect-skill-de9cd8a5-b682-4791-a605-a8bfe50800a6",
+  "prefabId": "moonwell-garden",
+  "resourceId": "effect-magic-motes",
+  "plan": {
+    "frames": [
+      0,
+      76,
+      152,
+      228,
+      304,
+      380,
+      456,
+      532,
+      608,
+      684,
+      760,
+      836,
+      912,
+      988,
+      1064,
+      1140
+    ],
+    "times": [
+      0,
+      1.2666666666666666,
+      2.533333333333333,
+      3.8,
+      5.066666666666666,
+      6.333333333333333,
+      7.6,
+      8.866666666666667,
+      10.133333333333333,
+      11.4,
+      12.666666666666666,
+      13.933333333333334,
+      15.2,
+      16.466666666666665,
+      17.733333333333334,
+      19
+    ],
+    "seed": 9137
+  },
+  "renderOptions": {
+    "version": 1,
+    "camera": null,
+    "depthPreset": "empty",
+    "motion": "auto"
+  },
+  "intentSha256": "ae748b7577a8183cf5cba9266154405fab5d8884014479a29baf0195f30b239c",
+  "rendererVersion": "effect-wprefab-ts-6",
+  "status": "complete",
+  "capabilities": {
+    "version": "effect-wprefab-capabilities-6",
+    "reviewable": true,
+    "fields": [
+      {
+        "path": "node/1/effects.particleSystemData.randomSeed",
+        "status": "validated",
+        "reason": "TS 同版本固定种子可复现；Unity 使用不同的随机序列。"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.autoRandomSeed",
+        "status": "validated",
+        "reason": "TS 同版本固定种子可复现；Unity 使用不同的随机序列。"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.duration",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.loop",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.prewarm",
+        "status": "validated",
+        "reason": "活粒子分布已做原生对照；TS 使用独立随机序列，不计入 Native 预热首帧已死亡的残粒子。"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.startDelay",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.startLifetime",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.startSpeed",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.startSize3D",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.startSizeX",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.startSizeY",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.startSizeZ",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.startRotation3D",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.startRotationX",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.startRotationY",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.startRotationZ",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.flipRotation",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.startColor",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.gravityModifier",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.simulationSpace",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.simulationSpeed",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.useUnscaledTime",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.scalingMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.playOnAwake",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.maxParticles",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.stopAction",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.cullingMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.emitterVelocityMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.emitterVelocity",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.ringBufferMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.main.ringBufferLoopRange",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.emission.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.emission.rateOverTime",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.emission.rateOverDistance",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.emission.bursts",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.type",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.randomDirectionAmount",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.sphericalDirectionAmount",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.randomPositionAmount",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.alignToDirection",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.position",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.rotation",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.scale",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.boxThickness",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.meshShapeType",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.useMeshMaterialIndex",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.meshMaterialIndex",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.useMeshColors",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.normalOffset",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.meshSpawnMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.meshSpawnSpread",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.meshSpawnSpeed",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.radius",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.radiusThickness",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.angle",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.length",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.donutRadius",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.radiusMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.radiusSpread",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.radiusSpeed",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.arc",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.arcMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.arcSpread",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.arcSpeed",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.shape.mesh",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.velocityOverLifetime.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.velocityOverLifetime.x",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.velocityOverLifetime.y",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.velocityOverLifetime.z",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.velocityOverLifetime.orbitalX",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.velocityOverLifetime.orbitalY",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.velocityOverLifetime.orbitalZ",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.velocityOverLifetime.orbitalOffsetX",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.velocityOverLifetime.orbitalOffsetY",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.velocityOverLifetime.orbitalOffsetZ",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.velocityOverLifetime.radial",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.velocityOverLifetime.speedModifier",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.velocityOverLifetime.space",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.limitVelocityOverLifetime.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.inheritVelocity.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.lifetimeByEmitterSpeed.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.forceOverLifetime.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.colorOverLifetime.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.colorOverLifetime.color",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.colorBySpeed.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.sizeOverLifetime.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.sizeOverLifetime.separateAxes",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.sizeOverLifetime.x",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.sizeOverLifetime.y",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.sizeOverLifetime.z",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.sizeBySpeed.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.rotationOverLifetime.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.rotationBySpeed.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.separateAxes",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.strengthX",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.strengthY",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.strengthZ",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.frequency",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.damping",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.octaveCount",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.octaveMultiplier",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.octaveScale",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.quality",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.scrollSpeed",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.remapEnabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.remapX",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.remapY",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.remapZ",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.positionAmount",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.rotationAmount",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.noise.sizeAmount",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.textureSheetAnimation.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.trails.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.renderMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.alignment",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.sortMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.sortingFudge",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.normalDirection",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.minParticleSize",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.maxParticleSize",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.pivot",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.flip",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.allowRoll",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.shadowCastingMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.receiveShadows",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.sortingLayerID",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.sortingOrder",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.renderingLayerMask",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.enableGPUInstancing",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.shadowBias",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.cameraVelocityScale",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.velocityScale",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.lengthScale",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.freeformStretching",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.rotateWithStretchDirection",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.meshDistribution",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.applyActiveColorSpace",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.material",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.trailMaterial",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.meshes",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.renderer.activeVertexStreams",
+        "status": "validated"
+      },
+      {
+        "path": "node/1/effects.particleSystemData.subEmitters.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.randomSeed",
+        "status": "validated",
+        "reason": "TS 同版本固定种子可复现；Unity 使用不同的随机序列。"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.autoRandomSeed",
+        "status": "validated",
+        "reason": "TS 同版本固定种子可复现；Unity 使用不同的随机序列。"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.duration",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.loop",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.prewarm",
+        "status": "validated",
+        "reason": "活粒子分布已做原生对照；TS 使用独立随机序列，不计入 Native 预热首帧已死亡的残粒子。"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.startDelay",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.startLifetime",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.startSpeed",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.startSize3D",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.startSizeX",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.startSizeY",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.startSizeZ",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.startRotation3D",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.startRotationX",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.startRotationY",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.startRotationZ",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.flipRotation",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.startColor",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.gravityModifier",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.simulationSpace",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.simulationSpeed",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.useUnscaledTime",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.scalingMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.playOnAwake",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.maxParticles",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.stopAction",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.cullingMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.emitterVelocityMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.emitterVelocity",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.ringBufferMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.main.ringBufferLoopRange",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.emission.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.emission.rateOverTime",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.emission.rateOverDistance",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.emission.bursts",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.type",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.randomDirectionAmount",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.sphericalDirectionAmount",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.randomPositionAmount",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.alignToDirection",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.position",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.rotation",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.scale",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.boxThickness",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.meshShapeType",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.useMeshMaterialIndex",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.meshMaterialIndex",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.useMeshColors",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.normalOffset",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.meshSpawnMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.meshSpawnSpread",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.meshSpawnSpeed",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.radius",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.radiusThickness",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.angle",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.length",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.donutRadius",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.radiusMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.radiusSpread",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.radiusSpeed",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.arc",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.arcMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.arcSpread",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.arcSpeed",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.shape.mesh",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.velocityOverLifetime.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.velocityOverLifetime.x",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.velocityOverLifetime.y",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.velocityOverLifetime.z",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.velocityOverLifetime.orbitalX",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.velocityOverLifetime.orbitalY",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.velocityOverLifetime.orbitalZ",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.velocityOverLifetime.orbitalOffsetX",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.velocityOverLifetime.orbitalOffsetY",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.velocityOverLifetime.orbitalOffsetZ",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.velocityOverLifetime.radial",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.velocityOverLifetime.speedModifier",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.velocityOverLifetime.space",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.limitVelocityOverLifetime.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.inheritVelocity.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.lifetimeByEmitterSpeed.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.forceOverLifetime.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.colorOverLifetime.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.colorOverLifetime.color",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.colorBySpeed.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.sizeOverLifetime.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.sizeOverLifetime.separateAxes",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.sizeOverLifetime.x",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.sizeOverLifetime.y",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.sizeOverLifetime.z",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.sizeBySpeed.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.rotationOverLifetime.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.rotationBySpeed.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.separateAxes",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.strengthX",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.strengthY",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.strengthZ",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.frequency",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.damping",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.octaveCount",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.octaveMultiplier",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.octaveScale",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.quality",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.scrollSpeed",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.remapEnabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.remapX",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.remapY",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.remapZ",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.positionAmount",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.rotationAmount",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.noise.sizeAmount",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.textureSheetAnimation.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.trails.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.renderMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.alignment",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.sortMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.sortingFudge",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.normalDirection",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.minParticleSize",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.maxParticleSize",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.pivot",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.flip",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.allowRoll",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.shadowCastingMode",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.receiveShadows",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.sortingLayerID",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.sortingOrder",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.renderingLayerMask",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.enableGPUInstancing",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.shadowBias",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.cameraVelocityScale",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.velocityScale",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.lengthScale",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.freeformStretching",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.rotateWithStretchDirection",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.meshDistribution",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.applyActiveColorSpace",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.material",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.trailMaterial",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.meshes",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.renderer.activeVertexStreams",
+        "status": "validated"
+      },
+      {
+        "path": "node/2/effects.particleSystemData.subEmitters.enabled",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.shader",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.renderState.blend",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.renderState.cull",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.renderState.renderQueue",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.renderState.gpuInstancing",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.features.onceUv",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.features.secondDisturbance",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.features.fresnelHardEdge",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.features.colorMapping",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.features.dissolve",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.properties.depthFade",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.properties.base",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.properties.base2",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.properties.mask",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.properties.disturbance1",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.properties.disturbance2",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.properties.colorMapping",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.properties.dissolve",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.properties.fresnel",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.properties.modelSoftEdge",
+        "status": "validated"
+      },
+      {
+        "path": "material/0.properties.vertexOffset",
+        "status": "validated"
+      }
+    ]
+  },
+  "camera": {
+    "position": [
+      28.546462472417765,
+      18.842015890971187,
+      -28.469215996557285
+    ],
+    "target": [
+      -0.08529137339324952,
+      0.23137589119402588,
+      0.16253784925372883
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "halfHeight": 3.78635799549111,
+    "near": 0.01,
+    "far": 4000
+  },
+  "depthPreset": "empty",
+  "observations": [
+    {
+      "frame": 0,
+      "time": 0,
+      "liveParticles": 31,
+      "droppedParticles": 0,
+      "visiblePixels": 63,
+      "touchesBorder": false
+    },
+    {
+      "frame": 76,
+      "time": 1.2666666666666666,
+      "liveParticles": 32,
+      "droppedParticles": 0,
+      "visiblePixels": 64,
+      "touchesBorder": false
+    },
+    {
+      "frame": 152,
+      "time": 2.533333333333333,
+      "liveParticles": 31,
+      "droppedParticles": 0,
+      "visiblePixels": 63,
+      "touchesBorder": false
+    },
+    {
+      "frame": 228,
+      "time": 3.8,
+      "liveParticles": 32,
+      "droppedParticles": 0,
+      "visiblePixels": 61,
+      "touchesBorder": false
+    },
+    {
+      "frame": 304,
+      "time": 5.066666666666666,
+      "liveParticles": 32,
+      "droppedParticles": 0,
+      "visiblePixels": 60,
+      "touchesBorder": false
+    },
+    {
+      "frame": 380,
+      "time": 6.333333333333333,
+      "liveParticles": 30,
+      "droppedParticles": 0,
+      "visiblePixels": 65,
+      "touchesBorder": false
+    },
+    {
+      "frame": 456,
+      "time": 7.6,
+      "liveParticles": 33,
+      "droppedParticles": 0,
+      "visiblePixels": 68,
+      "touchesBorder": false
+    },
+    {
+      "frame": 532,
+      "time": 8.866666666666667,
+      "liveParticles": 33,
+      "droppedParticles": 0,
+      "visiblePixels": 71,
+      "touchesBorder": false
+    },
+    {
+      "frame": 608,
+      "time": 10.133333333333333,
+      "liveParticles": 33,
+      "droppedParticles": 0,
+      "visiblePixels": 75,
+      "touchesBorder": false
+    },
+    {
+      "frame": 684,
+      "time": 11.4,
+      "liveParticles": 32,
+      "droppedParticles": 0,
+      "visiblePixels": 66,
+      "touchesBorder": false
+    },
+    {
+      "frame": 760,
+      "time": 12.666666666666666,
+      "liveParticles": 31,
+      "droppedParticles": 0,
+      "visiblePixels": 66,
+      "touchesBorder": false
+    },
+    {
+      "frame": 836,
+      "time": 13.933333333333334,
+      "liveParticles": 32,
+      "droppedParticles": 0,
+      "visiblePixels": 71,
+      "touchesBorder": false
+    },
+    {
+      "frame": 912,
+      "time": 15.2,
+      "liveParticles": 31,
+      "droppedParticles": 0,
+      "visiblePixels": 62,
+      "touchesBorder": false
+    },
+    {
+      "frame": 988,
+      "time": 16.466666666666665,
+      "liveParticles": 34,
+      "droppedParticles": 0,
+      "visiblePixels": 65,
+      "touchesBorder": false
+    },
+    {
+      "frame": 1064,
+      "time": 17.733333333333334,
+      "liveParticles": 33,
+      "droppedParticles": 0,
+      "visiblePixels": 58,
+      "touchesBorder": false
+    },
+    {
+      "frame": 1140,
+      "time": 19,
+      "liveParticles": 30,
+      "droppedParticles": 0,
+      "visiblePixels": 55,
+      "touchesBorder": false
+    }
+  ],
+  "renderStatistics": {
+    "captureMs": 1371.6000000238419,
+    "peakDrawCalls": 3,
+    "peakTriangles": 70,
+    "peakGeometries": 3,
+    "peakTextures": 5
+  },
+  "activatedEffectRoots": [],
+  "backend": "typescript",
+  "seed": 9137,
+  "frames": [
+    0,
+    76,
+    152,
+    228,
+    304,
+    380,
+    456,
+    532,
+    608,
+    684,
+    760,
+    836,
+    912,
+    988,
+    1064,
+    1140
+  ],
+  "imageSha256": "8d11a9576040ed3ac78a511ee8ef38c0d960f8680c3b8071e6d3e96f00ab57f5",
+  "rendererBundleSha256": "4e08a9b930b95d42eaf3910cf3ad66afff6a019bc8bd2447a6055a2e31b88e8e",
+  "runtimeErrors": []
+}

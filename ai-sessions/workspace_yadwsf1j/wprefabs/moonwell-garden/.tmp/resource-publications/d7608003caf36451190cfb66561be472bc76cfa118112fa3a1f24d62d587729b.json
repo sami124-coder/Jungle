@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "cda046ec4502b49c16fa42e8898dade98b0d6936950a3c335ef9e672f17d3c66",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "model.glb",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/b2z108326plnb3ix.glb",
+    "contentHash": "87b080bc4cd2aea9ae437636af421a1199162453b1cb30ebd2dd6587affd0efb",
+    "displayName": "地面晶簇"
+  }
+}

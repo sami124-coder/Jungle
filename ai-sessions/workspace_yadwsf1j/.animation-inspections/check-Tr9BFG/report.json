@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-11-27T11:27:16.064Z",
+  "source": {
+    "modelPath": "wprefabs/moonwell-garden/assets/models/model-moon-pavilion/package/model.glb",
+    "sha256": "26d0b32cd3d2c252a149d3a3d2893d46a6a0ac37a068af092b02c29f535c5f64",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "26d0b32cd3d2c252a149d3a3d2893d46a6a0ac37a068af092b02c29f535c5f64"
+  },
+  "request": {
+    "modelPath": "wprefabs/moonwell-garden/assets/models/model-moon-pavilion/package/model.glb",
+    "render": true
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "images_ready"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "animationCount": 0,
+    "animations": [],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-Tr9BFG/report.json",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-Tr9BFG/0-mesh.png"
+      }
+    ]
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/moonwell-garden/assets/models/model-moon-pavilion/package/model.glb",
+    "sourceSha256": "26d0b32cd3d2c252a149d3a3d2893d46a6a0ac37a068af092b02c29f535c5f64",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "MoonPavilion"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "Base"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "BaseShell"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "Columns"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "Column_01"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "Column_02"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "Column_03"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "Column_04"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "Column_05"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "Column_06"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "Column_07"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "Column_08"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "Arches"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "Arch_PZ"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "Arch_SpandrelScroll_PZ_1"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "Arch_SpandrelScroll_PZ_2"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "Arch_PX"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "Arch_SpandrelScroll_PX_1"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "Arch_SpandrelScroll_PX_2"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "Arch_NZ"
+      },
+      {
+        "nodeIndex": 20,
+        "name": "Arch_SpandrelScroll_NZ_1"
+      },
+      {
+        "nodeIndex": 21,
+        "name": "Arch_SpandrelScroll_NZ_2"
+      },
+      {
+        "nodeIndex": 22,
+        "name": "Arch_NX"
+      },
+      {
+        "nodeIndex": 23,
+        "name": "Arch_SpandrelScroll_NX_1"
+      },
+      {
+        "nodeIndex": 24,
+        "name": "Arch_SpandrelScroll_NX_2"
+      },
+      {
+        "nodeIndex": 25,
+        "name": "Roof"
+      },
+      {
+        "nodeIndex": 26,
+        "name": "RoofShell"
+      },
+      {
+        "nodeIndex": 27,
+        "name": "DrumWindow_01"
+      },
+      {
+        "nodeIndex": 28,
+        "name": "DrumWindow_02"
+      },
+      {
+        "nodeIndex": 29,
+        "name": "DrumWindow_03"
+      },
+      {
+        "nodeIndex": 30,
+        "name": "DrumWindow_04"
+      },
+      {
+        "nodeIndex": 31,
+        "name": "DrumWindow_05"
+      },
+      {
+        "nodeIndex": 32,
+        "name": "DrumWindow_06"
+      },
+      {
+        "nodeIndex": 33,
+        "name": "DrumWindow_07"
+      },
+      {
+        "nodeIndex": 34,
+        "name": "DrumWindow_08"
+      },
+      {
+        "nodeIndex": 35,
+        "name": "DrumWindow_09"
+      },
+      {
+        "nodeIndex": 36,
+        "name": "DrumWindow_10"
+      },
+      {
+        "nodeIndex": 37,
+        "name": "DrumWindow_11"
+      },
+      {
+        "nodeIndex": 38,
+        "name": "DrumWindow_12"
+      },
+      {
+        "nodeIndex": 39,
+        "name": "DrumWindow_13"
+      },
+      {
+        "nodeIndex": 40,
+        "name": "DrumWindow_14"
+      },
+      {
+        "nodeIndex": 41,
+        "name": "DrumWindow_15"
+      },
+      {
+        "nodeIndex": 42,
+        "name": "DrumWindow_16"
+      },
+      {
+        "nodeIndex": 43,
+        "name": "Finial"
+      },
+      {
+        "nodeIndex": 44,
+        "name": "FinialShell"
+      },
+      {
+        "nodeIndex": 45,
+        "name": "Interior"
+      },
+      {
+        "nodeIndex": 46,
+        "name": "InteriorShell"
+      },
+      {
+        "nodeIndex": 47,
+        "name": "__optimized_merged_material_0"
+      },
+      {
+        "nodeIndex": 48,
+        "name": "__optimized_merged_material_1"
+      },
+      {
+        "nodeIndex": 49,
+        "name": "__optimized_merged_material_2"
+      },
+      {
+        "nodeIndex": 50,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 51,
+        "name": "__optimized_merged_material_4"
+      },
+      {
+        "nodeIndex": 52,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 53,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 54,
+        "name": "__optimized_merged_material_7"
+      }
+    ],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "sampledSha256": "26d0b32cd3d2c252a149d3a3d2893d46a6a0ac37a068af092b02c29f535c5f64",
+    "animations": [],
+    "warnings": [],
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ],
+    "renderOptions": {
+      "views": [
+        "+Z",
+        "+X",
+        "-Z"
+      ]
+    },
+    "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-Tr9BFG/0-mesh.png"
+      }
+    ]
+  }
+}

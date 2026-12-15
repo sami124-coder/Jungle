@@ -1,0 +1,302 @@
+{
+  "modelPath": "wprefabs/moonwell-garden/assets/models/model-flower-tree/package/model.glb",
+  "sourceSha256": "c9874cc0db58f3ed28f7a811dd6df3e220a53f6ab921309d29f7aad00da24be4",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "ModelRoot"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "TreeTrunk"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "TreeTrunk_Trunk"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "TreeTrunk_RootSpur_1"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "TreeTrunk_RootSpur_2"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "TreeTrunk_RootSpur_3"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "TreeTrunk_RootSpur_4"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "TreeTrunk_RootSpur_5"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "TreeTrunk_RootSpur_6"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "TreeTrunk_KnotStub_1"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "TreeTrunk_KnotStub_2"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "TreeTrunk_KnotStub_3"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "CanopyPivot"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "CanopyFit"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "CanopyBranches"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "CanopyBranches_Primary_1"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "CanopyBranches_Secondary_1_1"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "CanopyBranches_Twig_1_1_1"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "CanopyBranches_Twig_1_1_2"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "CanopyBranches_Secondary_1_2"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "CanopyBranches_Twig_1_2_1"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "CanopyBranches_Twig_1_2_2"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "CanopyBranches_Twig_1_2_3"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "CanopyBranches_Primary_2"
+    },
+    {
+      "nodeIndex": 24,
+      "name": "CanopyBranches_Secondary_2_1"
+    },
+    {
+      "nodeIndex": 25,
+      "name": "CanopyBranches_Twig_2_1_1"
+    },
+    {
+      "nodeIndex": 26,
+      "name": "CanopyBranches_Twig_2_1_2"
+    },
+    {
+      "nodeIndex": 27,
+      "name": "CanopyBranches_Secondary_2_2"
+    },
+    {
+      "nodeIndex": 28,
+      "name": "CanopyBranches_Twig_2_2_1"
+    },
+    {
+      "nodeIndex": 29,
+      "name": "CanopyBranches_Twig_2_2_2"
+    },
+    {
+      "nodeIndex": 30,
+      "name": "CanopyBranches_Twig_2_2_3"
+    },
+    {
+      "nodeIndex": 31,
+      "name": "CanopyBranches_Primary_3"
+    },
+    {
+      "nodeIndex": 32,
+      "name": "CanopyBranches_Secondary_3_1"
+    },
+    {
+      "nodeIndex": 33,
+      "name": "CanopyBranches_Twig_3_1_1"
+    },
+    {
+      "nodeIndex": 34,
+      "name": "CanopyBranches_Twig_3_1_2"
+    },
+    {
+      "nodeIndex": 35,
+      "name": "CanopyBranches_Secondary_3_2"
+    },
+    {
+      "nodeIndex": 36,
+      "name": "CanopyBranches_Twig_3_2_1"
+    },
+    {
+      "nodeIndex": 37,
+      "name": "CanopyBranches_Twig_3_2_2"
+    },
+    {
+      "nodeIndex": 38,
+      "name": "CanopyBranches_Twig_3_2_3"
+    },
+    {
+      "nodeIndex": 39,
+      "name": "CanopyBranches_Primary_4"
+    },
+    {
+      "nodeIndex": 40,
+      "name": "CanopyBranches_Secondary_4_1"
+    },
+    {
+      "nodeIndex": 41,
+      "name": "CanopyBranches_Twig_4_1_1"
+    },
+    {
+      "nodeIndex": 42,
+      "name": "CanopyBranches_Twig_4_1_2"
+    },
+    {
+      "nodeIndex": 43,
+      "name": "CanopyBranches_Secondary_4_2"
+    },
+    {
+      "nodeIndex": 44,
+      "name": "CanopyBranches_Twig_4_2_1"
+    },
+    {
+      "nodeIndex": 45,
+      "name": "CanopyBranches_Twig_4_2_2"
+    },
+    {
+      "nodeIndex": 46,
+      "name": "CanopyBranches_Twig_4_2_3"
+    },
+    {
+      "nodeIndex": 47,
+      "name": "Canopy_WhiteBlossoms"
+    },
+    {
+      "nodeIndex": 48,
+      "name": "Canopy_PurpleBlossoms"
+    },
+    {
+      "nodeIndex": 49,
+      "name": "Canopy_GlowBuds"
+    },
+    {
+      "nodeIndex": 50,
+      "name": "StonePool"
+    },
+    {
+      "nodeIndex": 51,
+      "name": "StonePool_Plinth"
+    },
+    {
+      "nodeIndex": 52,
+      "name": "StonePool_Body"
+    },
+    {
+      "nodeIndex": 53,
+      "name": "StonePool_Lip"
+    },
+    {
+      "nodeIndex": 54,
+      "name": "StonePool_BaseRing"
+    },
+    {
+      "nodeIndex": 55,
+      "name": "StonePool_Groove_1"
+    },
+    {
+      "nodeIndex": 56,
+      "name": "StonePool_Groove_2"
+    },
+    {
+      "nodeIndex": 57,
+      "name": "StonePool_InnerLip"
+    },
+    {
+      "nodeIndex": 58,
+      "name": "StonePool_Soil"
+    },
+    {
+      "nodeIndex": 59,
+      "name": "StonePool_Pebble_1"
+    },
+    {
+      "nodeIndex": 60,
+      "name": "StonePool_Pebble_2"
+    },
+    {
+      "nodeIndex": 61,
+      "name": "StonePool_Pebble_3"
+    },
+    {
+      "nodeIndex": 62,
+      "name": "StonePool_Pebble_4"
+    },
+    {
+      "nodeIndex": 63,
+      "name": "Groundcover"
+    },
+    {
+      "nodeIndex": 64,
+      "name": "Groundcover_LeafMounds"
+    },
+    {
+      "nodeIndex": 65,
+      "name": "Groundcover_PurpleFlowers"
+    },
+    {
+      "nodeIndex": 66,
+      "name": "Groundcover_PaleFlowers"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "c9874cc0db58f3ed28f7a811dd6df3e220a53f6ab921309d29f7aad00da24be4",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-HKpsuc/0-mesh.png"
+    }
+  ]
+}

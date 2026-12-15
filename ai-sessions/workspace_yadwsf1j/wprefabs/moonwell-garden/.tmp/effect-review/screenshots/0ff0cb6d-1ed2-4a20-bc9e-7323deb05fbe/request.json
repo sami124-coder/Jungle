@@ -1,0 +1,53 @@
+{
+  "captureId": "0ff0cb6d-1ed2-4a20-bc9e-7323deb05fbe",
+  "sha256": "9f3affeb3937c103004551b78efda93cc44f6769006aebc79c591e430a15e73a",
+  "sessionID": "effect-skill-0ff0cb6d-1ed2-4a20-bc9e-7323deb05fbe",
+  "prefabId": "moonwell-garden",
+  "resourceId": "effect-magic-motes",
+  "plan": {
+    "frames": [
+      0,
+      76,
+      152,
+      228,
+      304,
+      380,
+      456,
+      532,
+      608,
+      684,
+      760,
+      836,
+      912,
+      988,
+      1064,
+      1140
+    ],
+    "times": [
+      0,
+      1.2666666666666666,
+      2.533333333333333,
+      3.8,
+      5.066666666666666,
+      6.333333333333333,
+      7.6,
+      8.866666666666667,
+      10.133333333333333,
+      11.4,
+      12.666666666666666,
+      13.933333333333334,
+      15.2,
+      16.466666666666665,
+      17.733333333333334,
+      19
+    ],
+    "seed": 9137
+  },
+  "renderOptions": {
+    "version": 1,
+    "camera": null,
+    "depthPreset": "empty",
+    "motion": "auto"
+  },
+  "intentSha256": "ae748b7577a8183cf5cba9266154405fab5d8884014479a29baf0195f30b239c"
+}

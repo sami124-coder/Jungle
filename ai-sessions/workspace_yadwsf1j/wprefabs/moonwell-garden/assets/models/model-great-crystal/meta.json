@@ -1,0 +1,10 @@
+﻿{
+  "schemaVersion": 4,
+  "resourceId": "model-great-crystal",
+  "displayName": "巨型浮空水晶",
+  "summary": "六棱双尖蓝水晶，外挂三个缓慢旋转的倾斜金环",
+  "nodeMergeBlacklist": [
+    "PreviewModuleRoot/CrystalVisualPivot",
+    "PreviewModuleRoot/RingsPivot"
+  ]
+}
