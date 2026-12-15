@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "ca7174f2e4c348db452a3b048b6b8b36e20d7a4c8502d2ff6b0878e4c64908a0",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "model.glb",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/ct1kmud1smzb6bkj.glb",
+    "contentHash": "c99fe5dc15e1ee569768f65e78530d0dc460fd543e48a85541af902b5132a472",
+    "displayName": "童话城堡（可进入）"
+  }
+}

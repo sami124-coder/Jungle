@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-11-27T04:06:46.280Z",
+  "source": {
+    "modelPath": "wprefabs/fairy-castle/.tmp/inspect/plan-f1.glb",
+    "sha256": "5285a01dc967eb66c3886d15c4d1318b71999a1431d8fb5a23bb352a83847c6f",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "5285a01dc967eb66c3886d15c4d1318b71999a1431d8fb5a23bb352a83847c6f"
+  },
+  "request": {
+    "modelPath": "wprefabs/fairy-castle/.tmp/inspect/plan-f1.glb",
+    "render": true,
+    "renderOptions": "{\"views\":[\"+Y\"]}"
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "images_ready"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "animationCount": 0,
+    "animations": [],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-r5L1Q9/report.json",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-r5L1Q9/0-mesh.png"
+      }
+    ]
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/fairy-castle/.tmp/inspect/plan-f1.glb",
+    "sourceSha256": "5285a01dc967eb66c3886d15c4d1318b71999a1431d8fb5a23bb352a83847c6f",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "FairyCastle"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "Structure"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "Furn_ChairSeat"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "Furn_SofaSeat"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "Furn_ArmSeat"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "__optimized_merged_material_0"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "__optimized_merged_material_1"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "__optimized_merged_material_2"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "__optimized_merged_material_4"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 12,
+        "name": "__optimized_merged_material_7"
+      },
+      {
+        "nodeIndex": 13,
+        "name": "__optimized_merged_material_8"
+      },
+      {
+        "nodeIndex": 14,
+        "name": "__optimized_merged_material_9"
+      },
+      {
+        "nodeIndex": 15,
+        "name": "__optimized_merged_material_10"
+      },
+      {
+        "nodeIndex": 16,
+        "name": "__optimized_merged_material_11"
+      },
+      {
+        "nodeIndex": 17,
+        "name": "__optimized_merged_material_12"
+      },
+      {
+        "nodeIndex": 18,
+        "name": "__optimized_merged_material_13"
+      },
+      {
+        "nodeIndex": 19,
+        "name": "__optimized_merged_material_14"
+      },
+      {
+        "nodeIndex": 20,
+        "name": "__optimized_merged_material_15"
+      },
+      {
+        "nodeIndex": 21,
+        "name": "__optimized_merged_material_16"
+      },
+      {
+        "nodeIndex": 22,
+        "name": "__optimized_merged_material_17"
+      },
+      {
+        "nodeIndex": 23,
+        "name": "__optimized_merged_material_18"
+      },
+      {
+        "nodeIndex": 24,
+        "name": "__optimized_merged_material_19"
+      },
+      {
+        "nodeIndex": 25,
+        "name": "__optimized_merged_material_20"
+      },
+      {
+        "nodeIndex": 26,
+        "name": "__optimized_merged_material_21"
+      },
+      {
+        "nodeIndex": 27,
+        "name": "__optimized_merged_material_22"
+      },
+      {
+        "nodeIndex": 28,
+        "name": "__optimized_merged_material_23"
+      },
+      {
+        "nodeIndex": 29,
+        "name": "__optimized_merged_material_24"
+      }
+    ],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "sampledSha256": "5285a01dc967eb66c3886d15c4d1318b71999a1431d8fb5a23bb352a83847c6f",
+    "animations": [],
+    "warnings": [],
+    "views": [
+      "+Y"
+    ],
+    "renderOptions": {
+      "views": [
+        "+Y"
+      ]
+    },
+    "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-r5L1Q9/0-mesh.png"
+      }
+    ]
+  }
+}

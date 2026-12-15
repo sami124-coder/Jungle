@@ -1,0 +1,162 @@
+{
+  "modelPath": "wprefabs/fairy-castle/.tmp/inspect/v-dining.glb",
+  "sourceSha256": "cb2fd30e632846cd5fbd929d52e604d38a4b67210b33d9b32c691db411eee444",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "FairyCastle"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "Structure"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "Furn_ChairSeat"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "Furn_SofaSeat"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "Furn_ArmSeat"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "Furn_TelescopeMount"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "__optimized_merged_material_6"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "__optimized_merged_material_7"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "__optimized_merged_material_8"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "__optimized_merged_material_9"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "__optimized_merged_material_10"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "__optimized_merged_material_11"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "__optimized_merged_material_12"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "__optimized_merged_material_13"
+    },
+    {
+      "nodeIndex": 20,
+      "name": "__optimized_merged_material_14"
+    },
+    {
+      "nodeIndex": 21,
+      "name": "__optimized_merged_material_15"
+    },
+    {
+      "nodeIndex": 22,
+      "name": "__optimized_merged_material_16"
+    },
+    {
+      "nodeIndex": 23,
+      "name": "__optimized_merged_material_17"
+    },
+    {
+      "nodeIndex": 24,
+      "name": "__optimized_merged_material_18"
+    },
+    {
+      "nodeIndex": 25,
+      "name": "__optimized_merged_material_19"
+    },
+    {
+      "nodeIndex": 26,
+      "name": "__optimized_merged_material_20"
+    },
+    {
+      "nodeIndex": 27,
+      "name": "__optimized_merged_material_21"
+    },
+    {
+      "nodeIndex": 28,
+      "name": "__optimized_merged_material_22"
+    },
+    {
+      "nodeIndex": 29,
+      "name": "__optimized_merged_material_23"
+    },
+    {
+      "nodeIndex": 30,
+      "name": "__optimized_merged_material_24"
+    },
+    {
+      "nodeIndex": 31,
+      "name": "__optimized_merged_material_25"
+    },
+    {
+      "nodeIndex": 32,
+      "name": "__optimized_merged_material_26"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "cb2fd30e632846cd5fbd929d52e604d38a4b67210b33d9b32c691db411eee444",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "oblique"
+  ],
+  "renderOptions": {
+    "views": [
+      "oblique"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-HswHrW/0-mesh.png"
+    }
+  ]
+}

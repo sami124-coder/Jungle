@@ -1,0 +1,47 @@
+{
+  "model": "wprefabs/fairy-castle/assets/models/model-fantasy-castle/package/model.glb",
+  "source": "wprefabs/fairy-castle/assets/models/model-fantasy-castle/static/preview-module.js",
+  "renderer": "resource-generation/model/scripts/inspect-model.mjs --render（正式 prepared GLB；楼层平面按标高裁切、房间图按房间包围盒裁切后观察，交付 GLB 保留完整外墙与屋顶）",
+  "views_checked": [
+    {
+      "file": "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/exterior.png",
+      "name": "外观 3/4（正面+侧面）",
+      "checks": "体量主次（中央高体块+四角圆塔+两翼）、钴蓝四坡顶与尖锥、门廊尖拱+旗帜+壁灯、哥特尖拱窗节奏、宝瓶栏杆露台、城垛与金饰；无宗教符号"
+    },
+    {
+      "file": "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/plan-f1.png",
+      "name": "F1 平面（+Y，标高 3.02 处裁切）",
+      "checks": "大厅蓝毯+金边与入口蓝毯、餐厅长桌两侧各两座+两端各一座（修正后）、储物间箱桶层架、备餐间、厨房操作台与灶台、会客厅沙发组、后走廊长凳、四塔房间；门洞与楼梯口留空"
+    },
+    {
+      "file": "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/plan-f2.png",
+      "name": "F2 平面（+Y，标高 6.32 处裁切）",
+      "checks": "挑台画廊栏杆、中央走廊、图书室三面书架+阅读桌、书房写字台、客房与皇家卧室四柱床、东北会客厅沙发组、塔楼房间家具朝向"
+    },
+    {
+      "file": "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/plan-f3.png",
+      "name": "F3 平面（+Y，标高 9.62 处裁切）",
+      "checks": "十字走廊、主卧四柱床+窗边座、会客厅沙发+壁炉、卧室2、观星书房望远镜、前阳台栏杆、四塔房间与螺旋梯口"
+    },
+    {
+      "file": "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/room-hall.png",
+      "name": "大厅近景（裁切至大厅体积，含天花梁与吊灯）",
+      "checks": "天花木梁、吊灯居中对齐地毯轴线、东墙旗帜顶端低于天花、长凳贴东墙、条案贴北墙、蓝毯与金边、入口与楼梯口通行"
+    },
+    {
+      "file": "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/room-dining.png",
+      "name": "餐厅近景（裁切至餐厅体积）",
+      "checks": "6 把椅子贴合长桌两侧与两端、桌腿与横撑落地、吊灯链条顶端接天花、壁炉嵌墙、西墙矮柜贴墙、蓝毯与木地板交接"
+    },
+    {
+      "file": "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/room-kitchen.png",
+      "name": "厨房近景（裁切至厨房体积）",
+      "checks": "挂锅横杆由两根吊杆固定到天花、锅具挂在横杆钩下、操作台落地、碗架贴西墙、灶台贴东墙、酒桶贴前墙"
+    }
+  ],
+  "notes": [
+    "本轮按用户反馈集中修正一层家具：餐椅成组布置、餐厅吊灯接天花、挂锅横杆增设吊杆、叠放木箱取消 2cm 悬空、会客厅扶手椅退出墙内、大厅吊灯对齐中轴、烛台贴合桌面。",
+    "剖面图（前一版按剖切标高拍摄）已不再对应当前家具，已从本目录移除，改用房间裁切近景作为室内证据。",
+    "本资源为静态建筑资产：发光面为自发光材质，未内置动态光源与后处理；实际照明在预制体实例上用 lightData 点光配置。"
+  ]
+}

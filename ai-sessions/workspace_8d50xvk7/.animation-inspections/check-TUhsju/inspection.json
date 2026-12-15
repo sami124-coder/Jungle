@@ -1,0 +1,114 @@
+{
+  "modelPath": "wprefabs/fairy-castle/assets/models/model-fantasy-castle/package/model.glb",
+  "sourceSha256": "2823012cd2f660d1fc5a9e5b3b9d221bb186db18bbc0ae83b7ed8b6b04f76f50",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "FairyCastle"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "Structure"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "__optimized_merged_material_6"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "__optimized_merged_material_7"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "__optimized_merged_material_8"
+    },
+    {
+      "nodeIndex": 11,
+      "name": "__optimized_merged_material_9"
+    },
+    {
+      "nodeIndex": 12,
+      "name": "__optimized_merged_material_10"
+    },
+    {
+      "nodeIndex": 13,
+      "name": "__optimized_merged_material_11"
+    },
+    {
+      "nodeIndex": 14,
+      "name": "__optimized_merged_material_12"
+    },
+    {
+      "nodeIndex": 15,
+      "name": "__optimized_merged_material_13"
+    },
+    {
+      "nodeIndex": 16,
+      "name": "__optimized_merged_material_14"
+    },
+    {
+      "nodeIndex": 17,
+      "name": "__optimized_merged_material_15"
+    },
+    {
+      "nodeIndex": 18,
+      "name": "__optimized_merged_material_16"
+    },
+    {
+      "nodeIndex": 19,
+      "name": "__optimized_merged_material_17"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "2823012cd2f660d1fc5a9e5b3b9d221bb186db18bbc0ae83b7ed8b6b04f76f50",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-TUhsju/0-mesh.png"
+    }
+  ]
+}

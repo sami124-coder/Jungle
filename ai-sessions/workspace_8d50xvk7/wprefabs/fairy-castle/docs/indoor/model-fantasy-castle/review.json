@@ -1,0 +1,106 @@
+{
+  "captureFingerprint": "7107f318cbd2bdb5f68d068a1d5415f7cd9a8df663049baa040df6a9deac0dec",
+  "status": "ready",
+  "summary": "浅米白石墙+钴蓝屋顶+金饰的大型童话城堡：中央高体块、四角圆塔、尖拱门廊（金星王冠旗、壁灯、台基）、密集哥特尖拱暖光窗、层间石饰带与壁柱、露台宝瓶栏杆与四坡屋顶（老虎窗+烟囱+采光塔）。内部三层+露台可探索：通高大厅、餐厅、厨房、储物/备餐、两处会客厅、图书室、书房、四间卧室、观星书房、前阳台，三组楼梯（大厅折返直跑+两座圆塔螺旋梯）连通各层。本轮按用户反馈集中修正一层家具的穿墙/悬空/朝向问题，并逐间用裁切近景与平面图复核。",
+  "views_checked": [
+    "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/exterior.png",
+    "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/plan-f1.png",
+    "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/plan-f2.png",
+    "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/plan-f3.png",
+    "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/room-hall.png",
+    "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/room-dining.png",
+    "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/room-kitchen.png"
+  ],
+  "fixed_this_round": [
+    {
+      "area": "F1 餐厅",
+      "issue": "6 把餐椅原先全部摆在长桌两端（±1.3m 已超出 1.2m 桌面宽度），椅面朝空处",
+      "fix": "改为长边每侧 2 把朝桌心、两端各 1 把，椅背与桌沿留 0.12m",
+      "evidence": "plan-f1.png / room-dining.png"
+    },
+    {
+      "area": "F1 餐厅吊灯",
+      "issue": "链条顶端停在 2.9m，天花在 3.0m，整盏灯悬空 0.1m",
+      "fix": "吊点改到 3.0m，链条与天花相接",
+      "evidence": "room-dining.png"
+    },
+    {
+      "area": "F1 厨房挂锅横杆",
+      "issue": "横杆悬在 2.5m 高度，无任何固定件",
+      "fix": "两端各加 0.5m 铁吊杆接天花（y 2.5~3.0），锅具仍挂在横杆钩下",
+      "evidence": "room-kitchen.png"
+    },
+    {
+      "area": "F1 储藏间叠放木箱",
+      "issue": "上层木箱底面 0.82m，下层箱顶 0.80m，悬空 2cm",
+      "fix": "上层箱落地到 0.80m，面贴面",
+      "evidence": "plan-f1.png"
+    },
+    {
+      "area": "F1 东会客厅扶手椅",
+      "issue": "靠东墙扶手椅外沿到 11.48~11.50m，超过墙内表面 11.45m（穿墙 5cm）",
+      "fix": "椅子内移到 10.92m，外沿 11.30m，与墙留 0.15m",
+      "evidence": "plan-f1.png"
+    },
+    {
+      "area": "F1 大厅吊灯",
+      "issue": "吊灯在 x=0.8，与中轴对称的地毯、天花梁错位",
+      "fix": "移到 x=0，正对地毯轴线",
+      "evidence": "room-hall.png / plan-f1.png"
+    },
+    {
+      "area": "F1 餐厅/备餐蜡烛",
+      "issue": "烛台底面分别比桌面高 0.02m / 0.01m",
+      "fix": "落到桌面标高（0.78 / 0.85）",
+      "evidence": "plan-f1.png"
+    },
+    {
+      "area": "F1 大厅条案",
+      "issue": "靠北墙的条案旋转 90°，窄端对墙、离墙 0.25m，读起来是随手摆放",
+      "fix": "改为长边贴北墙（z=1.36，背面距墙面 0.01m）",
+      "evidence": "plan-f1.png"
+    }
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "area": "外观/屋顶",
+      "image": "exterior.png",
+      "fact": "查看器照明均匀，四坡屋面明暗差小，斜面在截图中偏平；实际为檐口 9.9 → 屋脊 14.2 的正四坡。",
+      "conclusion": "属查看器表现，不改结构。"
+    },
+    {
+      "severity": "minor",
+      "area": "F1 大厅回廊栏杆",
+      "image": "room-hall.png",
+      "fact": "F2 回廊栏杆只覆盖大厅北墙 4.4m 宽的大窗开口（x -0.6~3.8），相邻 1.7m 宽窗洞没有对应栏杆。",
+      "conclusion": "该窗洞位于 F2 走廊尽端、下一轮可按同一样式补齐；不影响一层使用与外观，记为待办。"
+    },
+    {
+      "severity": "minor",
+      "area": "F1 厨房碗架",
+      "image": "room-kitchen.png",
+      "fact": "厨房西墙的置物架沿用书架原型，格内是书脊几何，在厨房语境下读作书而非餐具。",
+      "conclusion": "属内容语义问题，不影响结构；如需可换为陶罐/盘架。"
+    },
+    {
+      "severity": "minor",
+      "area": "交互与运行",
+      "image": "plan-f1.png",
+      "fact": "入口、门洞与楼梯为真实可通行几何，但角色碰撞、步进、寻路与交互未在运行环境实测。",
+      "conclusion": "记入 limitations，属实例与运行验证阶段事项。"
+    }
+  ],
+  "limitations": [
+    "静态建筑资产，不含可开合门与动态灯光；窗、吊灯、壁灯为自发光材质，实际照明由预制体实例上的 lightData 点光提供。",
+    "角色碰撞、爬梯步进、防坠、寻路与交互未经运行测试；楼梯级高 0.165/0.183、踏面 0.34、梯宽 1.4 按流程检查值建模。",
+    "室内证据使用按房间包围盒裁切的查看器渲染；楼层平面为按标高裁切后的 +Y 视图，交付 GLB 保留完整外墙、楼板与屋顶。",
+    "本次只复核并修正一层（用户指定范围）：二层、三层沿用了此前的平面核对结果，未逐件重做。",
+    "四角塔与主体交接处按塔身围合主体收口处理，目视无露缝，未做全量穿模自动检测。"
+  ],
+  "verdicts": {
+    "exterior_fidelity": "参考的主次体量、蓝顶尖锥、门廊尖拱与旗帜、哥特尖拱窗节奏、宝瓶栏杆露台均成立，金饰与暖光窗可辨识，无宗教元素。",
+    "interior_usability": "一层：入口→门厅→通高大厅→餐厅（桌椅成组、吊灯接顶）→厨房（横杆吊装、操作台落地）→储物/备餐（箱桶层架落地贴墙）→会客厅（沙发组围合、椅子退出墙内），门洞与楼梯口留空；二三层按平面图核对用途与家具成组。",
+    "delivery_visibility": "以上观察全部来自正式 prepared GLB 的渲染；自发光窗与灯具、几何细节随模型交付，查看器补光不计入观感。"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "prefabId": "fairy-castle",
+  "resourceId": "model-fantasy-castle",
+  "request": "基于参考图的城堡概念图，重做一个大型童话风城堡 3D 建筑资产：浅米白石墙、蓝色尖顶与金色装饰、哥特拱窗、城垛、主入口与旗帜纹章（无十字架等宗教元素）。建筑体量更大更完整，内部必须是可进入、可行走、可探索的完整空间：门厅、多条走廊、通往二三层与顶层的楼梯、多个房间/卧室、图书室、小会客厅、储物间、塔楼内部房间、顶层可到达平台与阳台；内部必须有地板、墙体、天花板、门洞、楼梯、栏杆、窗户与房间分区。加入吊灯、壁灯、发光窗户等暖色灯光氛围。模型需结构完整、比例协调、无悬空破面与明显穿模，适合直接放入地图。",
+  "budgetSeconds": 7200,
+  "startedAt": 1795748954430,
+  "stageStartedAt": 1795756206209,
+  "completed": [
+    {
+      "stage": "style",
+      "finishedAt": 1795749078873,
+      "elapsedSeconds": 124.443,
+      "note": "设计文档已保存：尺度/楼层/动线/材质/代表视角/假设"
+    },
+    {
+      "stage": "architecture",
+      "finishedAt": 1795753040693,
+      "elapsedSeconds": 3961.82,
+      "note": "结构与空间基础完成：外墙/塔身/门廊/窗洞/楼板/三组楼梯/露台栏杆/四坡屋顶与老虎窗已按 design 尺寸落地"
+    },
+    {
+      "stage": "regions",
+      "finishedAt": 1795753074389,
+      "elapsedSeconds": 33.696,
+      "note": "regions.md 已保存：三层+露台的区域用途、家具组合、朝向、保留通道与复用关系，含塔楼房间与有意留白"
+    },
+    {
+      "stage": "furnish",
+      "finishedAt": 1795756183990,
+      "elapsedSeconds": 6.983,
+      "note": "按修正后 GLB 重新采集：外观 3/4、F1/F2/F3 平面、大厅/餐厅/厨房房间近景共 7 张"
+    },
+    {
+      "stage": "critic",
+      "finishedAt": 1795756206209,
+      "elapsedSeconds": 22.219,
+      "note": "复核修正后的一层家具与平面/近景图：8 项穿墙悬空朝向问题已修复并有对应图片，另留 3 项 minor 待办，状态 ready"
+    }
+  ],
+  "revisions": [
+    {
+      "stage": "furnish",
+      "at": 1795753440971,
+      "note": "资源 meta.json 更新为中文名称导致源指纹变化，重新采集同一 GLB 与图片并复核",
+      "invalidated": [
+        "furnish",
+        "critic"
+      ]
+    },
+    {
+      "stage": "furnish",
+      "at": 1795756177007,
+      "note": "按用户反馈修正一层家具：餐椅成组、餐厅吊灯与挂锅横杆接天花、叠箱取消悬空、扶手椅退出墙内、大厅吊灯对齐中轴、烛台贴桌面",
+      "invalidated": [
+        "furnish",
+        "critic"
+      ]
+    }
+  ],
+  "capture": {
+    "sourceFingerprint": "8b7358abd24590effc25b479b2201203da588ffaa72444f5df2edff17642f1d1",
+    "modelFingerprint": "c99fe5dc15e1ee569768f65e78530d0dc460fd543e48a85541af902b5132a472",
+    "images": [
+      {
+        "file": "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/exterior.png",
+        "fingerprint": "0bdaa7659c43d4f7f8440b296dadb940dc8813e6d02cf9aa8ebcd6a04d0d947e"
+      },
+      {
+        "file": "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/plan-f1.png",
+        "fingerprint": "527415494275ffb5aff26b5843f72640e3472785332cb199314f88ecda7cb237"
+      },
+      {
+        "file": "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/plan-f2.png",
+        "fingerprint": "08679a2a313903a9b21dffb7306bd79927bc3c20948704c36a6dc5d06b7ed76d"
+      },
+      {
+        "file": "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/plan-f3.png",
+        "fingerprint": "5ad9ac33e5a2dd20416d4765d40ba9609fbc35245a86bad53618b28ba1646fc0"
+      },
+      {
+        "file": "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/room-hall.png",
+        "fingerprint": "f5ce9024f2be9476788192fdcfe2ea063d86c0217548ce240a3dcb9449f30534"
+      },
+      {
+        "file": "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/room-dining.png",
+        "fingerprint": "cd674802a59c82f3a02a855f229beacedcedbd205b8e534e3f1a7162acb99d4c"
+      },
+      {
+        "file": "wprefabs/fairy-castle/docs/indoor/model-fantasy-castle/room-kitchen.png",
+        "fingerprint": "99d6e5aa75dc833e43ed5f9c9b4de10a54b763c216190773335105a3d8a1e603"
+      }
+    ]
+  },
+  "reviewStatus": "ready",
+  "reviewedCaptureFingerprint": "7107f318cbd2bdb5f68d068a1d5415f7cd9a8df663049baa040df6a9deac0dec"
+}
