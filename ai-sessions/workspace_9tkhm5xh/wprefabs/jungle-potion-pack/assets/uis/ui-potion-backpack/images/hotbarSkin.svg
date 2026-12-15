@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="124" viewBox="0 0 340 124">
+  <defs>
+    <linearGradient id="hotbarBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#172014" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#0A110A" stop-opacity="0.64"/>
+      <stop offset="1" stop-color="#050805" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="hotbarGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3DCA0"/>
+      <stop offset="0.55" stop-color="#B98D3E"/>
+      <stop offset="1" stop-color="#7C5A1E"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="334" height="118" rx="21" fill="url(#hotbarBody)"/>
+  <rect x="3" y="3" width="334" height="118" rx="21" fill="none" stroke="url(#hotbarGold)" stroke-width="2"/>
+  <rect x="10" y="10" width="320" height="104" rx="15" fill="none" stroke="#F3DCA0" stroke-opacity="0.12" stroke-width="1"/>
+</svg>

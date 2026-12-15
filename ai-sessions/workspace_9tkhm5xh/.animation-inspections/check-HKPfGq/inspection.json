@@ -1,0 +1,84 @@
+{
+  "modelPath": "wprefabs/jungle-potion-pack/assets/models/model-potion-speed/package/model.glb",
+  "sourceSha256": "c4c4d0a87e983e633ea69f45a47443c797b63dec980cb768850786dbf359a2af",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "SpeedPotion"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "PotionVisualPivot"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "HangingTag"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "HangingTag_StringAnchor"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "__optimized_merged_material_6"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "c4c4d0a87e983e633ea69f45a47443c797b63dec980cb768850786dbf359a2af",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "oblique"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "oblique"
+    ],
+    "focus": {
+      "center": [
+        0,
+        0.11,
+        0
+      ],
+      "radius": 0.15
+    }
+  },
+  "framing": "Fixed model-space focus; inspect the full model separately.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-HKPfGq/0-mesh.png"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-11-27T15:53:53.640Z",
+  "source": {
+    "modelPath": "wprefabs/jungle-potion-pack/assets/models/model-potion-invisibility/package/model.glb",
+    "sha256": "2b48d0b2caeeda409cc711083fd225f35bc3289551f92e858f7bfcd31ae80f7e",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "2b48d0b2caeeda409cc711083fd225f35bc3289551f92e858f7bfcd31ae80f7e"
+  },
+  "request": {
+    "modelPath": "wprefabs/jungle-potion-pack/assets/models/model-potion-invisibility/package/model.glb",
+    "render": true,
+    "renderOptions": "{\"views\":[\"+Z\",\"oblique\"],\"focus\":{\"center\":[0,0.11,0],\"radius\":0.15}}"
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "images_ready"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "animationCount": 0,
+    "animations": [],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-CoOVbv/report.json",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-CoOVbv/0-mesh.png"
+      }
+    ]
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/jungle-potion-pack/assets/models/model-potion-invisibility/package/model.glb",
+    "sourceSha256": "2b48d0b2caeeda409cc711083fd225f35bc3289551f92e858f7bfcd31ae80f7e",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "InvisibilityPotion"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "PotionVisualPivot"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "HangingTag"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "HangingTag_StringAnchor"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "__optimized_merged_material_0"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "__optimized_merged_material_1"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "__optimized_merged_material_2"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "__optimized_merged_material_4"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "__optimized_merged_material_6"
+      },
+      {
+        "nodeIndex": 11,
+        "name": "__optimized_merged_material_7"
+      }
+    ],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "sampledSha256": "2b48d0b2caeeda409cc711083fd225f35bc3289551f92e858f7bfcd31ae80f7e",
+    "animations": [],
+    "warnings": [],
+    "views": [
+      "+Z",
+      "oblique"
+    ],
+    "renderOptions": {
+      "views": [
+        "+Z",
+        "oblique"
+      ],
+      "focus": {
+        "center": [
+          0,
+          0.11,
+          0
+        ],
+        "radius": 0.15
+      }
+    },
+    "framing": "Fixed model-space focus; inspect the full model separately.",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-CoOVbv/0-mesh.png"
+      }
+    ]
+  }
+}

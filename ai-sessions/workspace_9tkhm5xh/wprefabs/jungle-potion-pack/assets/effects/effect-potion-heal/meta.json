@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 4,
+  "resourceId": "effect-potion-heal",
+  "displayName": "治疗药水特效",
+  "summary": "绿色柔和上升光点与向外扩散的治疗光环，一次性播放约 1.2 秒，可用于角色脚下治疗反馈。"
+}

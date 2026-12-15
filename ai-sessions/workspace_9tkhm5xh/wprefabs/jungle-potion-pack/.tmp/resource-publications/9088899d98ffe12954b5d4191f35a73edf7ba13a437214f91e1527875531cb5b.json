@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "e33231fffac36d586ff37a3f6aba3a469f65d9aba59c176bc9c0a5de4183d1cb",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "model.glb",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/sp42q15ww9715czc.glb",
+    "contentHash": "dd00b9e9976f7c2f7ab291418138841891634459b049c7aee5d22f7a81bd6f15",
+    "displayName": "治疗药水"
+  }
+}

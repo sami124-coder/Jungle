@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 3,
+  "mode": "overview",
+  "status": "completed",
+  "createdAt": "2026-11-27T15:45:17.785Z",
+  "source": {
+    "modelPath": "wprefabs/jungle-potion-pack/assets/models/model-potion-health/package/model.glb",
+    "sha256": "be4e360f1c6d09d0ebc7cf10c13c8850f95b49814edf68e159a7fde1745c2826",
+    "animationSource": null,
+    "animationSourceSha256": null,
+    "sampledSha256": "be4e360f1c6d09d0ebc7cf10c13c8850f95b49814edf68e159a7fde1745c2826"
+  },
+  "request": {
+    "modelPath": "wprefabs/jungle-potion-pack/assets/models/model-potion-health/package/model.glb",
+    "render": true
+  },
+  "summary": {
+    "findings": "not_evaluated",
+    "checks": {
+      "structure": "completed",
+      "jointTransforms": "not_run",
+      "seams": "not_run",
+      "selfIntersections": "not_run",
+      "visual": "images_ready"
+    },
+    "warnings": [],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "animationCount": 0,
+    "animations": [],
+    "animationsTruncated": false,
+    "skin": null,
+    "intersections": null,
+    "interpretation": "Inspection completion and zero numeric findings do not certify visual quality. Open the images; inspect uncovered times and parts."
+  },
+  "artifacts": {
+    "report": ".animation-inspections/check-XqIpr5/report.json",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-XqIpr5/0-mesh.png"
+      }
+    ]
+  },
+  "history": {
+    "actions": [],
+    "actionsTruncated": false,
+    "searchTruncated": false,
+    "unreadableReports": 0,
+    "interpretation": "Current means matching input bytes, not visual approval. Review reported anomalies; stale or absent checks require fresh inspection."
+  },
+  "details": {
+    "modelPath": "wprefabs/jungle-potion-pack/assets/models/model-potion-health/package/model.glb",
+    "sourceSha256": "be4e360f1c6d09d0ebc7cf10c13c8850f95b49814edf68e159a7fde1745c2826",
+    "nodeNames": [
+      {
+        "nodeIndex": 0,
+        "name": "HealthPotion"
+      },
+      {
+        "nodeIndex": 1,
+        "name": "PotionVisualPivot"
+      },
+      {
+        "nodeIndex": 2,
+        "name": "HangingTag"
+      },
+      {
+        "nodeIndex": 3,
+        "name": "HangingTag_StringAnchor"
+      },
+      {
+        "nodeIndex": 4,
+        "name": "__optimized_merged_material_0"
+      },
+      {
+        "nodeIndex": 5,
+        "name": "__optimized_merged_material_1"
+      },
+      {
+        "nodeIndex": 6,
+        "name": "__optimized_merged_material_2"
+      },
+      {
+        "nodeIndex": 7,
+        "name": "__optimized_merged_material_3"
+      },
+      {
+        "nodeIndex": 8,
+        "name": "__optimized_merged_material_4"
+      },
+      {
+        "nodeIndex": 9,
+        "name": "__optimized_merged_material_5"
+      },
+      {
+        "nodeIndex": 10,
+        "name": "__optimized_merged_material_6"
+      }
+    ],
+    "rigging": {
+      "status": "unrigged",
+      "skinCount": 0,
+      "jointCount": 0,
+      "activeSkinCount": 0,
+      "issues": []
+    },
+    "sampledSha256": "be4e360f1c6d09d0ebc7cf10c13c8850f95b49814edf68e159a7fde1745c2826",
+    "animations": [],
+    "warnings": [],
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ],
+    "renderOptions": {
+      "views": [
+        "+Z",
+        "+X",
+        "-Z"
+      ]
+    },
+    "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+    "frames": [
+      {
+        "mesh": ".animation-inspections/check-XqIpr5/0-mesh.png"
+      }
+    ]
+  }
+}

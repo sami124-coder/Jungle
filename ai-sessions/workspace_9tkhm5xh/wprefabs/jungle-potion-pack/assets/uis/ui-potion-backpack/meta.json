@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 4,
+  "resourceId": "ui-potion-backpack",
+  "displayName": "药水背包",
+  "summary": "丛林药水快捷使用栏：治疗、加速、隐身三种药水的数量、快捷键与剩余时间，含生命条、状态标签和顶部提示。"
+}

@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 4,
+  "resourceId": "effect-potion-speed",
+  "displayName": "加速药水特效",
+  "summary": "琥珀金色速度线与脚下旋转光环，1 秒无缝循环，适合持续约 10 秒的加速状态。"
+}

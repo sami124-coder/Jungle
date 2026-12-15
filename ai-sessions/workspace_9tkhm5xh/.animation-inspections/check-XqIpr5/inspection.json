@@ -1,0 +1,78 @@
+{
+  "modelPath": "wprefabs/jungle-potion-pack/assets/models/model-potion-health/package/model.glb",
+  "sourceSha256": "be4e360f1c6d09d0ebc7cf10c13c8850f95b49814edf68e159a7fde1745c2826",
+  "nodeNames": [
+    {
+      "nodeIndex": 0,
+      "name": "HealthPotion"
+    },
+    {
+      "nodeIndex": 1,
+      "name": "PotionVisualPivot"
+    },
+    {
+      "nodeIndex": 2,
+      "name": "HangingTag"
+    },
+    {
+      "nodeIndex": 3,
+      "name": "HangingTag_StringAnchor"
+    },
+    {
+      "nodeIndex": 4,
+      "name": "__optimized_merged_material_0"
+    },
+    {
+      "nodeIndex": 5,
+      "name": "__optimized_merged_material_1"
+    },
+    {
+      "nodeIndex": 6,
+      "name": "__optimized_merged_material_2"
+    },
+    {
+      "nodeIndex": 7,
+      "name": "__optimized_merged_material_3"
+    },
+    {
+      "nodeIndex": 8,
+      "name": "__optimized_merged_material_4"
+    },
+    {
+      "nodeIndex": 9,
+      "name": "__optimized_merged_material_5"
+    },
+    {
+      "nodeIndex": 10,
+      "name": "__optimized_merged_material_6"
+    }
+  ],
+  "rigging": {
+    "status": "unrigged",
+    "skinCount": 0,
+    "jointCount": 0,
+    "activeSkinCount": 0,
+    "issues": []
+  },
+  "sampledSha256": "be4e360f1c6d09d0ebc7cf10c13c8850f95b49814edf68e159a7fde1745c2826",
+  "animations": [],
+  "warnings": [],
+  "views": [
+    "+Z",
+    "+X",
+    "-Z"
+  ],
+  "renderOptions": {
+    "views": [
+      "+Z",
+      "+X",
+      "-Z"
+    ]
+  },
+  "framing": "Source pose and requested samples share mesh bounds; camera is fixed per view.",
+  "frames": [
+    {
+      "mesh": ".animation-inspections/check-XqIpr5/0-mesh.png"
+    }
+  ]
+}

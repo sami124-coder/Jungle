@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "9e05b57d1d994ad3a6bc5e09e246baa953468c5e3c90d1dc77255b04ce11d26a",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "audio.wav",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/uwrk3kww01r0f1j7.wav",
+    "contentHash": "caeeb4caec897c757e0863d7b684f1a66e2387c2c5e991406c556302b761c1cb",
+    "displayName": "加速药水生效"
+  }
+}

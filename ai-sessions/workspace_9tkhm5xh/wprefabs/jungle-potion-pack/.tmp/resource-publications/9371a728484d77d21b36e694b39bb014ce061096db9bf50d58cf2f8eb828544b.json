@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "5c7b40f41442daeeb992d244de093833ee736b334183442ae0e7ab6fb77eab6f",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "effect.wprefab",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/bd6lpyu5sew787lk.wprefab",
+    "contentHash": "612b4754d10cd6f79334b1313290b62ff2fec8685a768a3263f63447be84b990",
+    "displayName": "加速药水特效"
+  }
+}

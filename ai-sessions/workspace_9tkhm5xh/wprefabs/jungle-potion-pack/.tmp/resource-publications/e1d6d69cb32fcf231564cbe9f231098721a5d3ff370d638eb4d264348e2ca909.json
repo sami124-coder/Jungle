@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "inputHash": "e5b06fca764aa467aa73aa7b40d8a8109b224374dc18c512949eee49492fb33a",
+  "receipt": {
+    "schemaVersion": 1,
+    "entry": "audio.wav",
+    "uri": "hamlet-ugc/aigc_editor/dev/unity/MS4wLjABAAAAFsaWD-DWc-U43koc5uWToO3HSS9GFbsH5ug5UTVCo3TvgSKGQQVQcjBcp3rn10xi/jzxmrr7cy07s0077.wav",
+    "contentHash": "db0c47d37d2dbabc47022552c2d0f6495b9e8a932406ebb8aecfb7b8dd18f932",
+    "displayName": "治疗药水生效"
+  }
+}

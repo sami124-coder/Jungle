@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 4,
+  "resourceId": "effect-potion-invisibility",
+  "displayName": "隐身药水特效",
+  "summary": "冷蓝白半透明微光雾气与脚下淡环，1.5 秒无缝循环，克制不遮挡视线，适合 8 秒隐身状态。"
+}
